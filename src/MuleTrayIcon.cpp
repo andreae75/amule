@@ -409,7 +409,8 @@ void CMuleTrayIcon::RebuildMenu()
 	// rebuilds only when state changes; live speeds are in the main window.
 	GtkWidget *menu = gtk_menu_new();
 
-	append_info(menu, MOD_VERSION_LONG);
+	// _DISPLAY, not _LONG: this is UI, so it carries the fork tag.
+	append_info(menu, MOD_VERSION_DISPLAY);
 
 	gtk_menu_shell_append(GTK_MENU_SHELL(menu), gtk_separator_menu_item_new());
 
@@ -779,7 +780,8 @@ wxMenu *CMuleTrayIcon::CreatePopupMenu()
 	wxMenu *traymenu = new wxMenu();
 	traymenu->SetTitle(_("aMule Tray Menu"));
 
-	wxString label = MOD_VERSION_LONG;
+	// _DISPLAY, not _LONG: this is UI, so it carries the fork tag.
+	wxString label = MOD_VERSION_DISPLAY;
 	traymenu->Append(TRAY_MENU_INFO, label);
 	traymenu->AppendSeparator();
 
