@@ -58,3 +58,6 @@ Weblate updates the translations, so do not commit other language files. See [do
 - Say what changes and why, and link the issue.
 - Say what you tested, on which platforms, and what failed or could not run. Do not claim a check you did not run.
 - Read the whole diff once more. Do not commit build output, test profiles, passwords or unrelated files.
+
+<!-- NeRvOuX: notes for the fork -->
+@CLAUDE-NeRvOuX.md
