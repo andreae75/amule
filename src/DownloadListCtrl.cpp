@@ -28,6 +28,8 @@
 #include <protocol/ed2k/ClientSoftware.h>
 #include <common/MenuIDs.h>
 
+#include <wx/utils.h>		// Needed for wxLaunchDefaultApplication
+
 #include <common/Format.h>	// Needed for CFormat
 #include "amule.h"		// Needed for theApp
 #include "amuleDlg.h"		// Needed for CamuleDlg
@@ -607,7 +609,9 @@ void CDownloadListCtrl::OnItemActivated( wxListEvent& evt )
 {
 	CPartFile* file = reinterpret_cast<FileCtrlItem_Struct*>(GetItemData(evt.GetIndex()))->GetFile();
 
-	if ((!file->IsPartFile() || file->IsCompleted()) && file->PreviewAvailable()) {
+	if (!file->IsPartFile() || file->IsCompleted()) {
+		// A finished file opens through its association whatever it is;
+		// PreviewAvailable() only speaks for audio and video.
 		PreviewFile( file );
 	}
 }
@@ -753,7 +757,11 @@ void CDownloadListCtrl::OnMouseRightClick(wxListEvent& evt)
 		view = _("&Open the file");
 	}
 	m_menu->SetLabel(MP_VIEW, view);
-	m_menu->Enable(MP_VIEW, file->PreviewAvailable());
+	// PreviewAvailable() asks whether enough of a video or audio file has
+	// arrived for a player to make sense of it, which is the right question
+	// for a preview and the wrong one for a finished file: that one goes to
+	// the shell, and every kind of file has an association or does not.
+	m_menu->Enable(MP_VIEW, file->IsCompleted() || file->PreviewAvailable());
 
 	FileRatingList ratingList;
 	item->GetFile()->GetRatingAndComments(ratingList);
@@ -1475,6 +1483,28 @@ int CDownloadListCtrl::DrawFileStatusBar(
 
 void CDownloadListCtrl::PreviewFile(CPartFile* file)
 {
+	// A finished download is just a file, so open it the way the desktop
+	// would: hand it to the shell and let the file association pick the
+	// application. The external player below stays for the other half of
+	// this menu entry -- previewing a download still in progress, which
+	// reads a .part file whose extension no association knows about.
+	if (!file->IsPartFile() || file->IsCompleted()) {
+		const CPath fullName = file->GetFullName();
+
+		if (!fullName.FileExists()) {
+			AddLogLineC(CFormat( _("ERROR: Failed to open '%s': the file is not there.") )
+				% file->GetFileName());
+			return;
+		}
+
+		if (!wxLaunchDefaultApplication(fullName.GetRaw())) {
+			AddLogLineC(CFormat( _("ERROR: Failed to open '%s'. Check that this kind of file has an application associated with it.") )
+				% file->GetFileName());
+		}
+
+		return;
+	}
+
 	wxString command;
 	// If no player set in preferences, use mplayer.
 	// And please, do a warning also :P
@@ -1489,20 +1519,11 @@ void CDownloadListCtrl::PreviewFile(CPartFile* file)
 		command = thePrefs::GetVideoPlayer();
 	}
 
-	wxString partFile;	// File name with full path
-	wxString partName;	// File name only, without path
-
-	// Check if we are (pre)viewing a completed file or not
-	if (!file->IsCompleted()) {
-		// Remove the .met and see if out video player specifiation uses the magic string
-		partName = file->GetPartMetFileName().RemoveExt().GetRaw();
-		partFile = thePrefs::GetTempDir().JoinPaths(file->GetPartMetFileName().RemoveExt()).GetRaw();
-	} else {
-		// This is a complete file
-		// FIXME: This is probably not going to work if the filenames are mangled ...
-		partName = file->GetFileName().GetRaw();
-		partFile = file->GetFullName().GetRaw();
-	}
+	// Remove the .met and see if our video player specification uses the magic string.
+	// Only a download still in progress gets here -- a finished one was handed to the
+	// shell above -- so this is always the part file.
+	wxString partName = file->GetPartMetFileName().RemoveExt().GetRaw();	// File name only, without path
+	wxString partFile = thePrefs::GetTempDir().JoinPaths(file->GetPartMetFileName().RemoveExt()).GetRaw();	// File name with full path
 
 	// Compatibility with old behaviour
 	if (!command.Replace("$file", "%PARTFILE")) {
