@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aMule\n"
 "Report-Msgid-Bugs-To: https://github.com/amule-org/amule/issues\n"
-"POT-Creation-Date: 2026-08-02 13:51+0200\n"
+"POT-Creation-Date: 2026-08-08 22:13+0200\n"
 "PO-Revision-Date: 2020-03-04 14:45+0100\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
@@ -203,7 +203,7 @@ msgid "Password set and external connections enabled."
 msgstr "新しい外部接続を認められました"
 
 #: src/amule.cpp:595 src/KadDlg.cpp:183 src/KadDlg.cpp:189
-#: src/PrefsUnifiedDlg.cpp:991 src/SharedFilesCtrl.cpp:331
+#: src/PrefsUnifiedDlg.cpp:974 src/SharedFilesCtrl.cpp:331
 msgid "WARNING"
 msgstr "警告"
 
@@ -509,17 +509,17 @@ msgstr ""
 msgid "ERROR: %s"
 msgstr "エラー： %s"
 
-#: src/amuleDlg.cpp:379
+#: src/amuleDlg.cpp:395
 #, c-format
 msgid "This is aMule %s based on eMule."
 msgstr "これはeMuleに基づいたaMule %s です。"
 
-#: src/amuleDlg.cpp:381
+#: src/amuleDlg.cpp:397
 #, c-format
 msgid "Running on %s"
 msgstr "%s に起動しています"
 
-#: src/amuleDlg.cpp:383
+#: src/amuleDlg.cpp:399
 msgid ""
 "Visit https://github.com/amule-org/amule/releases/latest to check if a new "
 "version is available."
@@ -527,132 +527,132 @@ msgstr ""
 "新しいバージョンの確認はhttps://github.com/amule-org/amule/releases/latest"
 "で。"
 
-#: src/amuleDlg.cpp:409
+#: src/amuleDlg.cpp:425
 msgid "FATAL ERROR: Failed to create Timer"
 msgstr ""
 
-#: src/amuleDlg.cpp:549
+#: src/amuleDlg.cpp:565
 #, fuzzy
 msgid "Transfers"
 msgstr "転送"
 
-#: src/amuleDlg.cpp:550 src/amuleDlg.cpp:1938 src/amuleDlg.cpp:2107
+#: src/amuleDlg.cpp:566 src/amuleDlg.cpp:1963 src/amuleDlg.cpp:2132
 #: src/muuli_wdr.cpp:1402 src/muuli_wdr.cpp:2987
 msgid "Networks"
 msgstr "ネットワーク"
 
-#: src/amuleDlg.cpp:551 src/amuleDlg.cpp:1939 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:567 src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
 msgid "Searches"
 msgstr "検索"
 
-#: src/amuleDlg.cpp:552 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
+#: src/amuleDlg.cpp:568 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
 #: src/Statistics.cpp:864
 msgid "Shared Files"
 msgstr "共有ファイル"
 
-#: src/amuleDlg.cpp:553 src/amuleDlg.cpp:1942 src/muuli_wdr.cpp:2520
+#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2520
 #: src/muuli_wdr.cpp:2945 src/muuli_wdr.cpp:2992
 msgid "Messages"
 msgstr "メッセージ"
 
-#: src/amuleDlg.cpp:554 src/amuleDlg.cpp:1943 src/muuli_wdr.cpp:2993
-#: src/PrefsUnifiedDlg.cpp:295 src/Statistics.cpp:776 src/Statistics.cpp:1073
+#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/PrefsUnifiedDlg.cpp:290 src/Statistics.cpp:776 src/Statistics.cpp:1073
 msgid "Statistics"
 msgstr "統計"
 
-#: src/amuleDlg.cpp:555
+#: src/amuleDlg.cpp:571
 msgid "Kad Routing Table"
 msgstr ""
 
-#: src/amuleDlg.cpp:651
+#: src/amuleDlg.cpp:667
 #, fuzzy
 msgid "&Reset Layout"
 msgstr "ログを再初期化します。"
 
-#: src/amuleDlg.cpp:654
+#: src/amuleDlg.cpp:670
 msgid "&View"
 msgstr ""
 
-#: src/amuleDlg.cpp:914
+#: src/amuleDlg.cpp:930
 #, fuzzy
 msgid "About aMule"
 msgstr "aMuleを表示する"
 
-#: src/amuleDlg.cpp:951 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
+#: src/amuleDlg.cpp:976 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
 #: src/SharedFilePeersListCtrl.cpp:34 src/SourceListCtrl.cpp:33
 #: src/Statistics.cpp:1008
 msgid "Version"
 msgstr "バージョン"
 
-#: src/amuleDlg.cpp:958
+#: src/amuleDlg.cpp:983
 msgid "built against"
 msgstr ""
 
-#: src/amuleDlg.cpp:959
+#: src/amuleDlg.cpp:984
 #, fuzzy
 msgid "running"
 msgstr "走っています"
 
-#: src/amuleDlg.cpp:962
+#: src/amuleDlg.cpp:987
 #, fuzzy
 msgid "Compiler"
 msgstr "完了"
 
-#: src/amuleDlg.cpp:965
+#: src/amuleDlg.cpp:990
 msgid "Built"
 msgstr ""
 
-#: src/amuleDlg.cpp:967
+#: src/amuleDlg.cpp:992
 #, fuzzy
 msgid "Paths"
 msgstr "FTPのパース"
 
-#: src/amuleDlg.cpp:968
+#: src/amuleDlg.cpp:993
 #, fuzzy
 msgid "Configuration"
 msgstr "終了の確認"
 
-#: src/amuleDlg.cpp:969 src/PrefsUnifiedDlg.cpp:1261
+#: src/amuleDlg.cpp:994 src/PrefsUnifiedDlg.cpp:1244
 msgid "Temporary files"
 msgstr "一時ファイル"
 
-#: src/amuleDlg.cpp:970 src/PrefsUnifiedDlg.cpp:1266
+#: src/amuleDlg.cpp:995 src/PrefsUnifiedDlg.cpp:1249
 msgid "Incoming files"
 msgstr "受信ファイル"
 
-#: src/amuleDlg.cpp:972
+#: src/amuleDlg.cpp:997
 #, fuzzy
 msgid "Operating system"
 msgstr "オペレーティング・システム"
 
-#: src/amuleDlg.cpp:982
+#: src/amuleDlg.cpp:1007
 msgid "aMule remote control "
 msgstr "aMuleリモート制御"
 
-#: src/amuleDlg.cpp:988
+#: src/amuleDlg.cpp:1013
 msgid "Snapshot:"
 msgstr "スナップショット："
 
-#: src/amuleDlg.cpp:994
+#: src/amuleDlg.cpp:1019
 msgid ""
 "'All-Platform' p2p client based on eMule \n"
 "\n"
 msgstr ""
 
-#: src/amuleDlg.cpp:995
+#: src/amuleDlg.cpp:1020
 msgid "Website: https://amule-org.github.io \n"
 msgstr ""
 
-#: src/amuleDlg.cpp:996
+#: src/amuleDlg.cpp:1021
 msgid "Forum: https://github.com/amule-org/amule/discussions \n"
 msgstr ""
 
-#: src/amuleDlg.cpp:997
+#: src/amuleDlg.cpp:1022
 #, fuzzy
 msgid "Documentation: https://amule-org.github.io/docs \n"
 msgstr "\t詳しい情報にはhttps://amule-org.github.io/docsを参考してください"
 
-#: src/amuleDlg.cpp:998
+#: src/amuleDlg.cpp:1023
 #, fuzzy
 msgid ""
 "Issues: https://github.com/amule-org/amule/issues \n"
@@ -660,7 +660,7 @@ msgid ""
 msgstr ""
 "バグはhttps://github.com/amule-org/amule/issuesに気楽に報告してください"
 
-#: src/amuleDlg.cpp:999
+#: src/amuleDlg.cpp:1024
 #, fuzzy
 msgid ""
 "Copyright (c) 2003-2026 aMule Team \n"
@@ -669,56 +669,56 @@ msgstr ""
 "  著作権2003-2019、aMuleのチーム\n"
 "\n"
 
-#: src/amuleDlg.cpp:1000
+#: src/amuleDlg.cpp:1025
 msgid "Part of aMule is based on \n"
 msgstr ""
 
-#: src/amuleDlg.cpp:1001
+#: src/amuleDlg.cpp:1026
 msgid "Kademlia: Peer-to-peer routing based on the XOR metric.\n"
 msgstr "Kademliaに基づいています：XORトリックに基づいたP2Pルーティング。\n"
 
-#: src/amuleDlg.cpp:1002
+#: src/amuleDlg.cpp:1027
 msgid " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 msgstr ""
 
-#: src/amuleDlg.cpp:1003
+#: src/amuleDlg.cpp:1028
 msgid "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 msgstr ""
 
-#: src/amuleDlg.cpp:1052
+#: src/amuleDlg.cpp:1077
 msgid "aMule dialog destroyed"
 msgstr ""
 
-#: src/amuleDlg.cpp:1076 src/DataToText.cpp:59 src/IPFilter.cpp:544
+#: src/amuleDlg.cpp:1101 src/DataToText.cpp:59 src/IPFilter.cpp:544
 msgid "Connecting"
 msgstr "接続中"
 
-#: src/amuleDlg.cpp:1205
+#: src/amuleDlg.cpp:1230
 msgid "eD2k: Connecting"
 msgstr ""
 
-#: src/amuleDlg.cpp:1209
+#: src/amuleDlg.cpp:1234
 msgid "eD2k: Disconnected"
 msgstr ""
 
-#: src/amuleDlg.cpp:1215
+#: src/amuleDlg.cpp:1240
 msgid "Kad: Firewalled"
 msgstr "Kad: ファイアウォールされています"
 
-#: src/amuleDlg.cpp:1219
+#: src/amuleDlg.cpp:1244
 msgid "Kad: Connected"
 msgstr "Kad: 接続"
 
-#: src/amuleDlg.cpp:1224
+#: src/amuleDlg.cpp:1249
 msgid "Kad: Connecting"
 msgstr "Kad: 接続中"
 
-#: src/amuleDlg.cpp:1228
+#: src/amuleDlg.cpp:1253
 msgid "Kad: Off"
 msgstr "Kad: オフ"
 
-#: src/amuleDlg.cpp:1275 src/DownloadListCtrl.cpp:425
-#: src/DownloadListCtrl.cpp:663 src/FriendListCtrl.cpp:180
+#: src/amuleDlg.cpp:1300 src/DownloadListCtrl.cpp:427
+#: src/DownloadListCtrl.cpp:667 src/FriendListCtrl.cpp:180
 #: src/muuli_wdr.cpp:681 src/muuli_wdr.cpp:732 src/muuli_wdr.cpp:794
 #: src/muuli_wdr.cpp:846 src/muuli_wdr.cpp:1990 src/muuli_wdr.cpp:2072
 #: src/muuli_wdr.cpp:2656 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
@@ -727,159 +727,159 @@ msgstr "Kad: オフ"
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: src/amuleDlg.cpp:1276
+#: src/amuleDlg.cpp:1301
 msgid "Stop the current connection attempts"
 msgstr "現在の接続試行を中止する"
 
-#: src/amuleDlg.cpp:1281 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
+#: src/amuleDlg.cpp:1306 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
 #: src/muuli_wdr.cpp:2194
 msgid "Disconnect"
 msgstr "切断する"
 
-#: src/amuleDlg.cpp:1282
+#: src/amuleDlg.cpp:1307
 msgid "Disconnect from the currently connected networks"
 msgstr "ネットワークから切断します。"
 
-#: src/amuleDlg.cpp:1287 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
+#: src/amuleDlg.cpp:1312 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
 #: src/muuli_wdr.cpp:2343 src/muuli_wdr.cpp:2653 src/muuli_wdr.cpp:2985
 msgid "Connect"
 msgstr "接続する"
 
-#: src/amuleDlg.cpp:1288
+#: src/amuleDlg.cpp:1313
 msgid "Connect to the currently enabled networks"
 msgstr "ネットワークへ接続します。"
 
-#: src/amuleDlg.cpp:1366
+#: src/amuleDlg.cpp:1391
 #, fuzzy, c-format
 msgid "Up: %.1f%s (%.1f) | Down: %.1f%s (%.1f)"
 msgstr "アップ： %.1f(%.1f) | ダウン： %.1f(%.1f)"
 
-#: src/amuleDlg.cpp:1367 src/amuleDlg.cpp:1368 src/amuleDlg.cpp:1371
-#: src/amuleDlg.cpp:1372 src/amuleDlg.cpp:1383 src/amuleDlg.cpp:1384
+#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
+#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #, fuzzy
 msgid " MB/s"
 msgstr "MB/s"
 
-#: src/amuleDlg.cpp:1367 src/amuleDlg.cpp:1368 src/amuleDlg.cpp:1371
-#: src/amuleDlg.cpp:1372 src/amuleDlg.cpp:1383 src/amuleDlg.cpp:1384
+#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
+#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #: src/utils/wxCas/src/wxcasframe.cpp:1110
 msgid " kB/s"
 msgstr " kB/s"
 
-#: src/amuleDlg.cpp:1370
+#: src/amuleDlg.cpp:1395
 #, fuzzy, c-format
 msgid "Up: %.1f%s | Down: %.1f%s"
 msgstr "アップ： %.1f | ダウン： %.1f"
 
-#: src/amuleDlg.cpp:1400
+#: src/amuleDlg.cpp:1425
 #, c-format
 msgid "aMule (%s | Connected)"
 msgstr "aMule (%s | 接続しています)"
 
-#: src/amuleDlg.cpp:1402
+#: src/amuleDlg.cpp:1427
 #, c-format
 msgid "aMule (%s | Disconnected)"
 msgstr "aMule (%s | 切断しています)"
 
-#: src/amuleDlg.cpp:1450
+#: src/amuleDlg.cpp:1475
 #, fuzzy, c-format
 msgid "Do you really want to exit %s?"
 msgstr "本当にaMuleを終了しますか？"
 
-#: src/amuleDlg.cpp:1451
+#: src/amuleDlg.cpp:1476
 msgid "Exit confirmation"
 msgstr "終了の確認"
 
-#: src/amuleDlg.cpp:1784
+#: src/amuleDlg.cpp:1809
 #, fuzzy
 msgid "Launch Command: "
 msgstr "コマンド： %s"
 
-#: src/amuleDlg.cpp:1804 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
+#: src/amuleDlg.cpp:1829 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
 msgid "- default -"
 msgstr ""
 
-#: src/amuleDlg.cpp:1834
+#: src/amuleDlg.cpp:1859
 #, c-format
 msgid "Skin directory '%s' does not exist"
 msgstr "スキンディレクトリ '%s' は存在しません"
 
-#: src/amuleDlg.cpp:1839
+#: src/amuleDlg.cpp:1864
 #, c-format
 msgid "WARNING: Unable to open skin file '%s' for read"
 msgstr ""
 
-#: src/amuleDlg.cpp:1938 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:1963 src/muuli_wdr.cpp:2987
 msgid "Networks Window"
 msgstr "ネットワークウィンドウ"
 
-#: src/amuleDlg.cpp:1939 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
 msgid "Searches Window"
 msgstr "検索ウィンドウ"
 
-#: src/amuleDlg.cpp:1940 src/DownloadListCtrl.cpp:654 src/muuli_wdr.cpp:379
+#: src/amuleDlg.cpp:1965 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:379
 #: src/muuli_wdr.cpp:1504 src/muuli_wdr.cpp:2989 src/Statistics.cpp:806
 msgid "Downloads"
 msgstr "ダウンロード数"
 
-#: src/amuleDlg.cpp:1940 src/muuli_wdr.cpp:2989
+#: src/amuleDlg.cpp:1965 src/muuli_wdr.cpp:2989
 #, fuzzy
 msgid "Downloads Window"
 msgstr "ダウンロード"
 
-#: src/amuleDlg.cpp:1941 src/muuli_wdr.cpp:2880
+#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2880
 msgid "Shared files"
 msgstr ""
 
-#: src/amuleDlg.cpp:1941 src/muuli_wdr.cpp:2991
+#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2991
 msgid "Shared Files Window"
 msgstr "共有ファイルウィンドウ"
 
-#: src/amuleDlg.cpp:1942 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2992
 msgid "Messages Window"
 msgstr "メッセージウィンドウ"
 
-#: src/amuleDlg.cpp:1943 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
 msgid "Statistics Graph Window"
 msgstr "統計グラフウィインドウ"
 
-#: src/amuleDlg.cpp:1945 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:310
+#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:305
 #: src/utils/wxCas/src/wxcasprefs.cpp:41
 msgid "Preferences"
 msgstr "設定"
 
-#: src/amuleDlg.cpp:1945 src/muuli_wdr.cpp:2995
+#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995
 msgid "Preferences Settings Window"
 msgstr "個人設定ウィンドウ"
 
-#: src/amuleDlg.cpp:1947 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
 msgid "Import"
 msgstr "インポート"
 
-#: src/amuleDlg.cpp:1947 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
 msgid "The partfile importer tool"
 msgstr "部分ファイルをインポートするためのツール"
 
-#: src/amuleDlg.cpp:1949 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
 #: src/utils/aLinkCreator/src/alcframe.cpp:265
 msgid "About"
 msgstr "情報"
 
-#: src/amuleDlg.cpp:1949 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
 msgid "About/Help"
 msgstr "ソフトウェア情報／ヘルプ"
 
-#: src/amuleDlg.cpp:2111
+#: src/amuleDlg.cpp:2136
 msgid "eD2k network"
 msgstr ""
 
-#: src/amuleDlg.cpp:2115
+#: src/amuleDlg.cpp:2140
 msgid "Kad network"
 msgstr "Kadネットワーク"
 
-#: src/amuleDlg.cpp:2115
+#: src/amuleDlg.cpp:2140
 msgid "No network"
 msgstr "ネットワークなし"
 
@@ -967,8 +967,8 @@ msgstr ""
 #: src/ClientDetailDialog.cpp:119 src/ClientDetailDialog.cpp:120
 #: src/ClientDetailDialog.cpp:130 src/DataToText.cpp:52 src/DataToText.cpp:68
 #: src/DataToText.cpp:78 src/DataToText.cpp:114 src/DataToText.cpp:135
-#: src/DownloadListCtrl.cpp:1171 src/DownloadListCtrl.cpp:1184
-#: src/DownloadListCtrl.cpp:1195 src/ExternalConn.cpp:538
+#: src/DownloadListCtrl.cpp:1179 src/DownloadListCtrl.cpp:1192
+#: src/DownloadListCtrl.cpp:1203 src/ExternalConn.cpp:538
 #: src/FileDetailDialog.cpp:183 src/GenericClientListCtrl.cpp:1129
 #: src/GenericClientListCtrl.cpp:1140 src/GenericClientListCtrl.cpp:1150
 #: src/HTTPDownload.cpp:87 src/KadRoutingWnd.cpp:418 src/KnownFile.cpp:986
@@ -1078,7 +1078,7 @@ msgstr "known.metファイル%sを保存する時にIOエラーが発生しま�
 msgid "Enter Captcha"
 msgstr ""
 
-#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:706 src/muuli_wdr.cpp:240
+#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:240
 #: src/SearchListCtrl.cpp:668 src/TransferWnd.cpp:335
 msgid "Category"
 msgstr "カテゴリ"
@@ -1212,7 +1212,7 @@ msgid "Disconnected"
 msgstr "切断"
 
 #: src/ClientDetailDialog.cpp:160 src/ClientDetailDialog.cpp:164
-#: src/DownloadListCtrl.cpp:1111 src/GenericClientListCtrl.cpp:953
+#: src/DownloadListCtrl.cpp:1119 src/GenericClientListCtrl.cpp:953
 #: src/GenericClientListCtrl.cpp:964
 #, c-format
 msgid "%.1f kB/s"
@@ -1316,7 +1316,7 @@ msgstr "ファイル・コメント"
 msgid "Username"
 msgstr "ユーザ名"
 
-#: src/CommentDialogLst.cpp:70 src/DownloadListCtrl.cpp:171
+#: src/CommentDialogLst.cpp:70 src/DownloadListCtrl.cpp:173
 #: src/FileDetailListCtrl.cpp:42 src/SearchListCtrl.cpp:87
 #: src/SharedFilesCtrl.cpp:108
 msgid "File Name"
@@ -1362,19 +1362,19 @@ msgstr "オート [Hi]"
 msgid "Very low"
 msgstr "非常に低い"
 
-#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:657 src/muuli_wdr.cpp:2041
+#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2041
 #: src/ServerListCtrl.cpp:241 src/ServerListCtrl.cpp:404
 #: src/SharedFilesCtrl.cpp:144
 msgid "Low"
 msgstr "低い"
 
-#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:2042
+#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2042
 #: src/ServerListCtrl.cpp:242 src/ServerListCtrl.cpp:405
 #: src/SharedFilesCtrl.cpp:145
 msgid "Normal"
 msgstr "普通"
 
-#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:659 src/muuli_wdr.cpp:2043
+#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2043
 #: src/ServerListCtrl.cpp:243 src/ServerListCtrl.cpp:406
 #: src/SharedFilesCtrl.cpp:146
 msgid "High"
@@ -1491,7 +1491,7 @@ msgstr "ソースシード"
 msgid "Search Result"
 msgstr ""
 
-#: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:174
+#: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:176
 #: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:346
 msgid "Completed"
 msgstr "完成された数"
@@ -1529,63 +1529,63 @@ msgstr "すでにダウンロード中です"
 msgid "Unknown or bad tempfile format."
 msgstr "不明な、または不利なtempfileフォーマット。"
 
-#: src/DownloadListCtrl.cpp:170
+#: src/DownloadListCtrl.cpp:172
 msgid "Part"
 msgstr ""
 
-#: src/DownloadListCtrl.cpp:172 src/PartFileConvertDlg.cpp:95
+#: src/DownloadListCtrl.cpp:174 src/PartFileConvertDlg.cpp:95
 #: src/SearchListCtrl.cpp:88 src/SharedFilesCtrl.cpp:109
 msgid "Size"
 msgstr "サイズ"
 
-#: src/DownloadListCtrl.cpp:173 src/muuli_wdr.cpp:2840
+#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2840
 msgid "Transferred"
 msgstr "転送済み"
 
-#: src/DownloadListCtrl.cpp:175 src/SourceListCtrl.cpp:30
+#: src/DownloadListCtrl.cpp:177 src/SourceListCtrl.cpp:30
 msgid "Speed"
 msgstr "スピード"
 
-#: src/DownloadListCtrl.cpp:176
+#: src/DownloadListCtrl.cpp:178
 msgid "Progress"
 msgstr "進捗状況"
 
-#: src/DownloadListCtrl.cpp:177 src/FileDetailListCtrl.cpp:43
+#: src/DownloadListCtrl.cpp:179 src/FileDetailListCtrl.cpp:43
 #: src/PartFile.cpp:4328 src/SearchListCtrl.cpp:89
 msgid "Sources"
 msgstr "ソース数"
 
-#: src/DownloadListCtrl.cpp:178 src/DownloadListCtrl.cpp:662
+#: src/DownloadListCtrl.cpp:180 src/DownloadListCtrl.cpp:666
 #: src/ServerListCtrl.cpp:99 src/ServerListCtrl.cpp:408
 #: src/SharedFilesCtrl.cpp:111 src/SharedFilesCtrl.cpp:151
 msgid "Priority"
 msgstr "優先度"
 
-#: src/DownloadListCtrl.cpp:179 src/PartFile.cpp:4330 src/SearchListCtrl.cpp:92
+#: src/DownloadListCtrl.cpp:181 src/PartFile.cpp:4330 src/SearchListCtrl.cpp:92
 msgid "Status"
 msgstr "ステータス"
 
-#: src/DownloadListCtrl.cpp:180
+#: src/DownloadListCtrl.cpp:182
 msgid "Time Remaining"
 msgstr "残り時間"
 
-#: src/DownloadListCtrl.cpp:181
+#: src/DownloadListCtrl.cpp:183
 msgid "Last Seen Complete"
 msgstr "最後に全部分を確認した時刻"
 
-#: src/DownloadListCtrl.cpp:182
+#: src/DownloadListCtrl.cpp:184
 msgid "Last Reception"
 msgstr "最後に受信した時刻"
 
-#: src/DownloadListCtrl.cpp:421
+#: src/DownloadListCtrl.cpp:423
 msgid "Are you sure that you wish to delete the selected file?"
 msgstr "本当に選択されたファイルを削除しますか？"
 
-#: src/DownloadListCtrl.cpp:423
+#: src/DownloadListCtrl.cpp:425
 msgid "Are you sure that you wish to delete the selected files?"
 msgstr "本当に選択されたファイルを削除しますか？"
 
-#: src/DownloadListCtrl.cpp:564 src/SharedFilesCtrl.cpp:216
+#: src/DownloadListCtrl.cpp:566 src/SharedFilesCtrl.cpp:216
 #, c-format
 msgid ""
 "Feedback from: %s (%s)\n"
@@ -1594,113 +1594,125 @@ msgstr ""
 "フィードバック:%s (%s)\n"
 "\n"
 
-#: src/DownloadListCtrl.cpp:660 src/muuli_wdr.cpp:2044
+#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2044
 #: src/SharedFilesCtrl.cpp:149
 msgid "Auto"
 msgstr "自動"
 
-#: src/DownloadListCtrl.cpp:664 src/TransferWnd.cpp:376
+#: src/DownloadListCtrl.cpp:668 src/TransferWnd.cpp:376
 msgid "&Stop"
 msgstr "中止する(&S)"
 
-#: src/DownloadListCtrl.cpp:665 src/TransferWnd.cpp:377
+#: src/DownloadListCtrl.cpp:669 src/TransferWnd.cpp:377
 msgid "&Pause"
 msgstr "停止する(&P)"
 
-#: src/DownloadListCtrl.cpp:666 src/TransferWnd.cpp:378
+#: src/DownloadListCtrl.cpp:670 src/TransferWnd.cpp:378
 msgid "&Resume"
 msgstr "再開する(&R)"
 
-#: src/DownloadListCtrl.cpp:667
+#: src/DownloadListCtrl.cpp:671
 msgid "C&lear completed"
 msgstr "完了したものをクリアする(&L)"
 
-#: src/DownloadListCtrl.cpp:673
+#: src/DownloadListCtrl.cpp:677
 msgid "Swap every A4AF to this file now"
 msgstr "すぐにこのファイルの全てのA4AFを交換する"
 
-#: src/DownloadListCtrl.cpp:675
+#: src/DownloadListCtrl.cpp:679
 msgid "Swap every A4AF to this file (Auto)"
 msgstr "このファイルの全てのA4AFを交換する（オート）"
 
-#: src/DownloadListCtrl.cpp:680
+#: src/DownloadListCtrl.cpp:684
 msgid "Swap every A4AF to any other file now"
 msgstr "このファイル以外の全てのA4AFを交換する"
 
-#: src/DownloadListCtrl.cpp:683
+#: src/DownloadListCtrl.cpp:687
 msgid "Extended Options"
 msgstr "拡張オプション"
 
-#: src/DownloadListCtrl.cpp:688 src/DownloadListCtrl.cpp:750
+#: src/DownloadListCtrl.cpp:692 src/DownloadListCtrl.cpp:754
 msgid "Preview"
 msgstr "プレビュー"
 
-#: src/DownloadListCtrl.cpp:689
+#: src/DownloadListCtrl.cpp:693
 msgid "Show file &details"
 msgstr "ファイルの詳細(&D)"
 
-#: src/DownloadListCtrl.cpp:690 src/muuli_wdr.cpp:656
+#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:656
 msgid "Show all comments"
 msgstr "全てのコメントを表示"
 
-#: src/DownloadListCtrl.cpp:695
+#: src/DownloadListCtrl.cpp:699
 msgid "Copy magnet URI to clipboard"
 msgstr "マグネットURIをクリップボードへコピーする"
 
-#: src/DownloadListCtrl.cpp:697 src/SharedFilesCtrl.cpp:176
+#: src/DownloadListCtrl.cpp:701 src/SharedFilesCtrl.cpp:176
 msgid "Copy eD2k &link to clipboard"
 msgstr ""
 
-#: src/DownloadListCtrl.cpp:699 src/SharedFilesCtrl.cpp:183
+#: src/DownloadListCtrl.cpp:703 src/SharedFilesCtrl.cpp:183
 msgid "Copy feedback to clipboard"
 msgstr "フィードバックをクリップボードにコピーする"
 
-#: src/DownloadListCtrl.cpp:710
+#: src/DownloadListCtrl.cpp:714
 msgid "unassign"
 msgstr "割り当てない"
 
-#: src/DownloadListCtrl.cpp:717
+#: src/DownloadListCtrl.cpp:721
 msgid "Assign to category"
 msgstr "カテゴリに割り当てる"
 
-#: src/DownloadListCtrl.cpp:753
+#: src/DownloadListCtrl.cpp:757
 msgid "&Open the file"
 msgstr "ファイルを開く(&O)"
 
-#: src/DownloadListCtrl.cpp:825 src/SharedFilesCtrl.cpp:785
+#: src/DownloadListCtrl.cpp:833 src/SharedFilesCtrl.cpp:785
 msgid "Enter new name for this file:"
 msgstr "このファイルの新しい名前を入力してください："
 
-#: src/DownloadListCtrl.cpp:826 src/SharedFilesCtrl.cpp:786
+#: src/DownloadListCtrl.cpp:834 src/SharedFilesCtrl.cpp:786
 msgid "File rename"
 msgstr "ファイルの改名"
 
-#: src/DownloadListCtrl.cpp:1109 src/GenericClientListCtrl.cpp:951
+#: src/DownloadListCtrl.cpp:1117 src/GenericClientListCtrl.cpp:951
 #: src/GenericClientListCtrl.cpp:962
 #, fuzzy, c-format
 msgid "%.1f MB/s"
 msgstr "%.1f kB/s"
 
-#: src/DownloadListCtrl.cpp:1182 src/DownloadListCtrl.cpp:1193
+#: src/DownloadListCtrl.cpp:1190 src/DownloadListCtrl.cpp:1201
 msgid "%y/%m/%d %H:%M:%S"
 msgstr "%y/%m/%d %H:%M:%S"
 
-#: src/DownloadListCtrl.cpp:1382
+#: src/DownloadListCtrl.cpp:1390
 #, c-format
 msgid "Downloads (%i)"
 msgstr "ダウンロード数（%i）"
 
-#: src/DownloadListCtrl.cpp:1483
+#: src/DownloadListCtrl.cpp:1495
+#, fuzzy, c-format
+msgid "ERROR: Failed to open '%s': the file is not there."
+msgstr "エラー: 部分ファイル '%s' が開けませんでした"
+
+#: src/DownloadListCtrl.cpp:1501
+#, c-format
+msgid ""
+"ERROR: Failed to open '%s'. Check that this kind of file has an application "
+"associated with it."
+msgstr ""
+
+#: src/DownloadListCtrl.cpp:1513
 msgid ""
 "To prevent this warning to show up in every preview,\n"
 "set your preferred video player in preferences (default is mplayer)."
 msgstr ""
 
-#: src/DownloadListCtrl.cpp:1484
+#: src/DownloadListCtrl.cpp:1514
 msgid "File preview"
 msgstr "ファイル・プレビュー"
 
-#: src/DownloadListCtrl.cpp:1532
+#: src/DownloadListCtrl.cpp:1553
 #, c-format
 msgid "ERROR: Failed to execute external media-player! Command: `%s'"
 msgstr "エラー：外部メディア・プレイヤーを実行できませんでした！コマンド: `%s'"
@@ -2539,8 +2551,8 @@ msgstr "ブートストラップするためには正しくないポートです
 msgid "Please fill all fields required"
 msgstr "必要なフィールドをすべて入力してください"
 
-#: src/KadDlg.cpp:193 src/PartFile.cpp:1032 src/PrefsUnifiedDlg.cpp:844
-#: src/PrefsUnifiedDlg.cpp:978 src/PrefsUnifiedDlg.cpp:1121
+#: src/KadDlg.cpp:193 src/PartFile.cpp:1032 src/PrefsUnifiedDlg.cpp:827
+#: src/PrefsUnifiedDlg.cpp:961 src/PrefsUnifiedDlg.cpp:1104
 msgid "Message"
 msgstr "メッセージ"
 
@@ -3252,7 +3264,7 @@ msgstr "完成したダウンロードをクリアします"
 msgid "File sources:"
 msgstr "ソース完了"
 
-#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:288
+#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:283
 msgid "General"
 msgstr "一般"
 
@@ -5332,92 +5344,92 @@ msgstr "利用不可"
 msgid "no options available"
 msgstr ""
 
-#: src/Preferences.cpp:1666
+#: src/Preferences.cpp:1674
 msgid "Invalid category found, skipping"
 msgstr ""
 
-#: src/Preferences.cpp:1848
+#: src/Preferences.cpp:1856
 msgid ""
 "TCP port can't be higher than 65532 due to server UDP socket being TCP+3"
 msgstr ""
 "サーバのUDPソケトがTCP+3であるためTCPポートを65532以上には設定できません"
 
-#: src/Preferences.cpp:1849
+#: src/Preferences.cpp:1857
 #, c-format
 msgid "Default port will be used (%d)"
 msgstr "デフォルトポートを使用します (%d)"
 
-#: src/PrefsUnifiedDlg.cpp:289 src/Statistics.cpp:825
+#: src/PrefsUnifiedDlg.cpp:284 src/Statistics.cpp:825
 msgid "Connection"
 msgstr "接続"
 
-#: src/PrefsUnifiedDlg.cpp:290 src/SearchListCtrl.cpp:93
+#: src/PrefsUnifiedDlg.cpp:285 src/SearchListCtrl.cpp:93
 msgid "Directories"
 msgstr "ディレクトリ"
 
-#: src/PrefsUnifiedDlg.cpp:291 src/Statistics.cpp:851
+#: src/PrefsUnifiedDlg.cpp:286 src/Statistics.cpp:851
 msgid "Servers"
 msgstr "サーバ数"
 
-#: src/PrefsUnifiedDlg.cpp:292 src/ServerListCtrl.cpp:98
+#: src/PrefsUnifiedDlg.cpp:287 src/ServerListCtrl.cpp:98
 msgid "Files"
 msgstr "ファイル"
 
-#: src/PrefsUnifiedDlg.cpp:293
+#: src/PrefsUnifiedDlg.cpp:288
 msgid "Security"
 msgstr "セキュリティ"
 
-#: src/PrefsUnifiedDlg.cpp:294
+#: src/PrefsUnifiedDlg.cpp:289
 msgid "Interface"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:296
+#: src/PrefsUnifiedDlg.cpp:291
 msgid "Proxy"
 msgstr "プロクシ"
 
-#: src/PrefsUnifiedDlg.cpp:297
+#: src/PrefsUnifiedDlg.cpp:292
 msgid "Filters"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:298
+#: src/PrefsUnifiedDlg.cpp:293
 msgid "Remote Controls"
 msgstr "リモート制御"
 
-#: src/PrefsUnifiedDlg.cpp:299
+#: src/PrefsUnifiedDlg.cpp:294
 msgid "Online Signature"
 msgstr "オンライン署名"
 
-#: src/PrefsUnifiedDlg.cpp:300
+#: src/PrefsUnifiedDlg.cpp:295
 msgid "Advanced"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:301
+#: src/PrefsUnifiedDlg.cpp:296
 msgid "Events"
 msgstr "イベント"
 
-#: src/PrefsUnifiedDlg.cpp:303
+#: src/PrefsUnifiedDlg.cpp:298
 msgid "Debugging"
 msgstr "デバッグ"
 
-#: src/PrefsUnifiedDlg.cpp:368
+#: src/PrefsUnifiedDlg.cpp:363
 msgid ""
 "The following variables will be substituted:\n"
 "    %PARTFILE - full path to the file\n"
 "    %PARTNAME - file name only"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:388
+#: src/PrefsUnifiedDlg.cpp:383
 msgid "Tray icon support requires libayatana-appindicator3 at compile time."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:403
+#: src/PrefsUnifiedDlg.cpp:398
 msgid ""
 "Not available on Wayland: the protocol does not report when a window is "
 "minimized, so this option cannot intercept the system minimize button. "
 "Workaround: launch aMule with `GDK_BACKEND=x11` to use XWayland instead."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:443
+#: src/PrefsUnifiedDlg.cpp:438
 msgid ""
 "Do not change these setting unless you know\n"
 "what you are doing, otherwise you can easily\n"
@@ -5433,66 +5445,66 @@ msgstr ""
 "この設定を変更しなくてもaMuleはうまく動いて\n"
 "います。"
 
-#: src/PrefsUnifiedDlg.cpp:504
+#: src/PrefsUnifiedDlg.cpp:499
 #, c-format
 msgid "Failed to connect Cfg to widget with the ID %d and key %s"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:574
+#: src/PrefsUnifiedDlg.cpp:557
 #, c-format
 msgid "Failed to transfer data from Cfg to Widget with the ID %d and key %s"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:605
+#: src/PrefsUnifiedDlg.cpp:588
 msgid "The type of proxy you are connecting to"
 msgstr "接続するプロクシーの種類"
 
-#: src/PrefsUnifiedDlg.cpp:732
+#: src/PrefsUnifiedDlg.cpp:715
 #, c-format
 msgid "Failed to transfer data from Widget to Cfg with the ID %d and key %s"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:805
+#: src/PrefsUnifiedDlg.cpp:788
 msgid ""
 "aMule must be restarted to enable these changes:\n"
 "\n"
 msgstr "この変更点を有効するにはaMuleを再起動しなければなりません：\n"
 
-#: src/PrefsUnifiedDlg.cpp:812
+#: src/PrefsUnifiedDlg.cpp:795
 msgid "- TCP port changed.\n"
 msgstr "- TCPポートを変更しました。\n"
 
-#: src/PrefsUnifiedDlg.cpp:817
+#: src/PrefsUnifiedDlg.cpp:800
 msgid "- UDP port changed.\n"
 msgstr "- UDPポートを変更しました。\n"
 
-#: src/PrefsUnifiedDlg.cpp:822
+#: src/PrefsUnifiedDlg.cpp:805
 #, fuzzy
 msgid "- External connect port changed.\n"
 msgstr "外部接続は終了しました。"
 
-#: src/PrefsUnifiedDlg.cpp:826
+#: src/PrefsUnifiedDlg.cpp:809
 #, fuzzy
 msgid "- External connect acceptance changed.\n"
 msgstr "新しい外部接続を認められました"
 
-#: src/PrefsUnifiedDlg.cpp:830
+#: src/PrefsUnifiedDlg.cpp:813
 #, fuzzy
 msgid "- External connect interface changed.\n"
 msgstr "外部接続は終了しました。"
 
-#: src/PrefsUnifiedDlg.cpp:834
+#: src/PrefsUnifiedDlg.cpp:817
 #, fuzzy
 msgid "- Protocol obfuscation support changed.\n"
 msgstr "プロトコルを難読化する"
 
-#: src/PrefsUnifiedDlg.cpp:843
+#: src/PrefsUnifiedDlg.cpp:826
 msgid ""
 "Your Auto-update server list is empty.\n"
 "'Auto-update server list at startup' will be disabled."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:850
+#: src/PrefsUnifiedDlg.cpp:833
 msgid ""
 "You have enabled external connections but have not specified a password.\n"
 "External connections cannot be enabled unless a valid password is specified."
@@ -5500,31 +5512,31 @@ msgstr ""
 "外部接続を有効にしましたがパスワードを設定していません。\n"
 "有効なパスワードを設定しないと外部接続を可能できません。"
 
-#: src/PrefsUnifiedDlg.cpp:862
+#: src/PrefsUnifiedDlg.cpp:845
 msgid "- Language changed.\n"
 msgstr "- 言語を変更しました。\n"
 
-#: src/PrefsUnifiedDlg.cpp:867
+#: src/PrefsUnifiedDlg.cpp:850
 msgid "- Temp folder changed.\n"
 msgstr "- 一時フォルダを変更しました。\n"
 
-#: src/PrefsUnifiedDlg.cpp:876
+#: src/PrefsUnifiedDlg.cpp:859
 #, fuzzy
 msgid "- Colour scheme changed.\n"
 msgstr "- TCPポートを変更しました。\n"
 
-#: src/PrefsUnifiedDlg.cpp:881
+#: src/PrefsUnifiedDlg.cpp:864
 #, fuzzy
 msgid "- ED2K network enabled.\n"
 msgstr "全てのネットワークが無効になっています。"
 
-#: src/PrefsUnifiedDlg.cpp:973
+#: src/PrefsUnifiedDlg.cpp:956
 msgid ""
 "Both eD2k and Kad network are disabled.\n"
 "You won't be able to connect until you enable at least one of them."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:977
+#: src/PrefsUnifiedDlg.cpp:960
 msgid ""
 "Kad will not start if your UDP port is disabled.\n"
 "Enable UDP port or disable Kad."
@@ -5532,7 +5544,7 @@ msgstr ""
 "UDPポートが無効になっているとKadは開始できません。\n"
 "UDPポートを有効にするか、またはKadを無効にしてください。"
 
-#: src/PrefsUnifiedDlg.cpp:990
+#: src/PrefsUnifiedDlg.cpp:973
 msgid ""
 "\n"
 "You MUST restart aMule now.\n"
@@ -5542,22 +5554,22 @@ msgstr ""
 "必ず早急にaMuleを再起動してください。\n"
 "今すぐに再起動しなければ、挙動がおかしくなる可能性があります。\n"
 
-#: src/PrefsUnifiedDlg.cpp:1053
+#: src/PrefsUnifiedDlg.cpp:1036
 msgid ""
 "Could not register aMule for autostart at login. The autostart store may be "
 "read-only."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1054
+#: src/PrefsUnifiedDlg.cpp:1037
 msgid "Could not remove the autostart-at-login entry."
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1055
+#: src/PrefsUnifiedDlg.cpp:1038
 #, fuzzy
 msgid "Autostart"
 msgstr "オートリフレッシュを開始しました"
 
-#: src/PrefsUnifiedDlg.cpp:1120
+#: src/PrefsUnifiedDlg.cpp:1103
 msgid ""
 "Your Auto-update servers list is in blank.\n"
 "Please fill in at least one URL to point to a valid server.met file.\n"
@@ -5567,33 +5579,33 @@ msgstr ""
 "せめて一つのURLを入力して、有効なserver.metファイルを指定してください。\n"
 "このチェックボクスの近くの\"表\"ボタンをクリックして、URLを入力してください。"
 
-#: src/PrefsUnifiedDlg.cpp:1271
+#: src/PrefsUnifiedDlg.cpp:1254
 msgid "Online Signatures"
 msgstr "オンライン署名"
 
-#: src/PrefsUnifiedDlg.cpp:1284
+#: src/PrefsUnifiedDlg.cpp:1267
 #, c-format
 msgid "Choose a folder for %s"
 msgstr " %s のためのフォルダを選択する"
 
-#: src/PrefsUnifiedDlg.cpp:1304
+#: src/PrefsUnifiedDlg.cpp:1287
 msgid "Browse for videoplayer"
 msgstr "ビデオプレイヤーを選択する"
 
-#: src/PrefsUnifiedDlg.cpp:1308
+#: src/PrefsUnifiedDlg.cpp:1291
 msgid "Select browser"
 msgstr "ブラウザを選択する"
 
-#: src/PrefsUnifiedDlg.cpp:1314
+#: src/PrefsUnifiedDlg.cpp:1297
 #, c-format
 msgid "Executable%s"
 msgstr "実行ファイル%s"
 
-#: src/PrefsUnifiedDlg.cpp:1335
+#: src/PrefsUnifiedDlg.cpp:1318
 msgid "Edit server list"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1336
+#: src/PrefsUnifiedDlg.cpp:1319
 msgid ""
 "Add here URL's to download server.met files.\n"
 "Only one url on each line."
@@ -5601,112 +5613,112 @@ msgstr ""
 "server.metファイルをダウンロードするURLをここに追加してください。\n"
 "一行にひとつのURLのみです。"
 
-#: src/PrefsUnifiedDlg.cpp:1395 src/PrefsUnifiedDlg.cpp:1414
+#: src/PrefsUnifiedDlg.cpp:1378 src/PrefsUnifiedDlg.cpp:1397
 #, c-format
 msgid "Update delay: %d second"
 msgid_plural "Update delay: %d seconds"
 msgstr[0] "アップデート遅延時間： %d 秒"
 
-#: src/PrefsUnifiedDlg.cpp:1402
+#: src/PrefsUnifiedDlg.cpp:1385
 #, c-format
 msgid "Time for average graph: %d minute"
 msgid_plural "Time for average graph: %d minutes"
 msgstr[0] "平均グラフの時間： %d 分"
 
-#: src/PrefsUnifiedDlg.cpp:1408
+#: src/PrefsUnifiedDlg.cpp:1391
 #, c-format
 msgid "Connections Graph Scale: %d"
 msgstr "接続グラフスケール： %d"
 
-#: src/PrefsUnifiedDlg.cpp:1420
+#: src/PrefsUnifiedDlg.cpp:1403
 #, c-format
 msgid "File Buffer Size: %d byte"
 msgid_plural "File Buffer Size: %d bytes"
 msgstr[0] "ファイルバッファサイズ： %d バイト"
 
-#: src/PrefsUnifiedDlg.cpp:1426
+#: src/PrefsUnifiedDlg.cpp:1409
 #, c-format
 msgid "Upload Queue Size: %d client"
 msgid_plural "Upload Queue Size: %d clients"
 msgstr[0] "アップロードキューサイズ： %d クライアント"
 
-#: src/PrefsUnifiedDlg.cpp:1433
+#: src/PrefsUnifiedDlg.cpp:1416
 #, c-format
 msgid "Server connection refresh interval: %d minute"
 msgid_plural "Server connection refresh interval: %d minutes"
 msgstr[0] "サーバ接続リフレッシュ遅延時間： %d 分"
 
-#: src/PrefsUnifiedDlg.cpp:1435
+#: src/PrefsUnifiedDlg.cpp:1418
 msgid "Server connection refresh interval: Disabled"
 msgstr "サーバ接続リフレッシュ遅延時間： 無効"
 
-#: src/PrefsUnifiedDlg.cpp:1480
+#: src/PrefsUnifiedDlg.cpp:1463
 #, fuzzy
 msgid "disabled"
 msgstr "無効にする"
 
-#: src/PrefsUnifiedDlg.cpp:1503
+#: src/PrefsUnifiedDlg.cpp:1486
 #, fuzzy, c-format
 msgid "Execute command on '%s' event"
 msgstr " `%s' イベントにコマンドを実行する"
 
-#: src/PrefsUnifiedDlg.cpp:1506
+#: src/PrefsUnifiedDlg.cpp:1489
 msgid "Enable command execution on core"
 msgstr "コアにコマンドを実行することを有効にする"
 
-#: src/PrefsUnifiedDlg.cpp:1514
+#: src/PrefsUnifiedDlg.cpp:1497
 msgid "Core command:"
 msgstr "コアコマンド："
 
-#: src/PrefsUnifiedDlg.cpp:1523
+#: src/PrefsUnifiedDlg.cpp:1506
 msgid "Enable command execution on GUI"
 msgstr "GUIにコマンドを実行することを有効にする"
 
-#: src/PrefsUnifiedDlg.cpp:1531
+#: src/PrefsUnifiedDlg.cpp:1514
 msgid "GUI command:"
 msgstr "GUIコマンド："
 
-#: src/PrefsUnifiedDlg.cpp:1540
+#: src/PrefsUnifiedDlg.cpp:1523
 msgid "The following variables will be replaced:"
 msgstr "次の変数は置換されます："
 
-#: src/PrefsUnifiedDlg.cpp:1702
+#: src/PrefsUnifiedDlg.cpp:1685
 msgid ""
 "The following folders look like system or sensitive locations:\n"
 "\n"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1707
+#: src/PrefsUnifiedDlg.cpp:1690
 msgid ""
 "Sharing them recursively will publish every file underneath on the eD2k/Kad "
 "networks. Do you really want to do this?"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1709
+#: src/PrefsUnifiedDlg.cpp:1692
 #, fuzzy
 msgid "Confirm shared folders"
 msgstr "共有ファイルを再ロードする"
 
-#: src/PrefsUnifiedDlg.cpp:1742
+#: src/PrefsUnifiedDlg.cpp:1725
 #, fuzzy
 msgid "Reloading shared files…"
 msgstr "共有ファイルを再ロードする"
 
-#: src/PrefsUnifiedDlg.cpp:1743
+#: src/PrefsUnifiedDlg.cpp:1726
 msgid "Scanning for subdirectories…"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1744
+#: src/PrefsUnifiedDlg.cpp:1727
 #, fuzzy
 msgid "Updating shared folders"
 msgstr "一時フォルダを読み中です"
 
-#: src/PrefsUnifiedDlg.cpp:1773
+#: src/PrefsUnifiedDlg.cpp:1756
 #, c-format
 msgid "Scanned %u directories…"
 msgstr ""
 
-#: src/PrefsUnifiedDlg.cpp:1823
+#: src/PrefsUnifiedDlg.cpp:1806
 #, fuzzy, c-format
 msgid "Reloading shared files: %u files scanned"
 msgstr "共有ファイル・リストを再ロードします。"
