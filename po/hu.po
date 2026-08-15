@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aMule\n"
 "Report-Msgid-Bugs-To: https://github.com/amule-org/amule/issues\n"
-"POT-Creation-Date: 2026-08-08 22:13+0200\n"
+"POT-Creation-Date: 2026-08-15 07:51+0200\n"
 "PO-Revision-Date: 2021-02-01 22:01+0100\n"
 "Last-Translator: Dévai Tamás <gonosztopi@amule.org>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -516,17 +516,17 @@ msgstr "Pid fájl létrehozása nem lehetséges"
 msgid "ERROR: %s"
 msgstr "HIBA: %s"
 
-#: src/amuleDlg.cpp:395
+#: src/amuleDlg.cpp:398
 #, c-format
 msgid "This is aMule %s based on eMule."
 msgstr "Ez az aMule %s, az eMule alapján."
 
-#: src/amuleDlg.cpp:397
+#: src/amuleDlg.cpp:400
 #, c-format
 msgid "Running on %s"
 msgstr "%s-en fut"
 
-#: src/amuleDlg.cpp:399
+#: src/amuleDlg.cpp:402
 msgid ""
 "Visit https://github.com/amule-org/amule/releases/latest to check if a new "
 "version is available."
@@ -534,115 +534,123 @@ msgstr ""
 "Új verzióért látogasd meg a https://github.com/amule-org/amule/releases/"
 "latest oldalt."
 
-#: src/amuleDlg.cpp:425
+#: src/amuleDlg.cpp:428
 msgid "FATAL ERROR: Failed to create Timer"
 msgstr "VÉGZETES HIBA: Időzítő létrehozása sikertelen"
 
-#: src/amuleDlg.cpp:565
+#: src/amuleDlg.cpp:568
 #, fuzzy
 msgid "Transfers"
 msgstr "Átvitel"
 
-#: src/amuleDlg.cpp:566 src/amuleDlg.cpp:1963 src/amuleDlg.cpp:2132
-#: src/muuli_wdr.cpp:1402 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:2011 src/amuleDlg.cpp:2180
+#: src/muuli_wdr.cpp:1406 src/muuli_wdr.cpp:3000
 msgid "Networks"
 msgstr "Hálózatok"
 
-#: src/amuleDlg.cpp:567 src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches"
 msgstr "Keresések"
 
-#: src/amuleDlg.cpp:568 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
+#: src/amuleDlg.cpp:571 src/muuli_wdr.cpp:3004 src/SharedFilesCtrl.cpp:141
 #: src/Statistics.cpp:864
 msgid "Shared Files"
 msgstr "Megosztott fájlok"
 
-#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2520
-#: src/muuli_wdr.cpp:2945 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:572 src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:2533
+#: src/muuli_wdr.cpp:2958 src/muuli_wdr.cpp:3005
 msgid "Messages"
 msgstr "Üzenetek"
 
-#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:573 src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 #: src/PrefsUnifiedDlg.cpp:290 src/Statistics.cpp:776 src/Statistics.cpp:1073
 msgid "Statistics"
 msgstr "Statisztikák"
 
-#: src/amuleDlg.cpp:571
+#: src/amuleDlg.cpp:574
 msgid "Kad Routing Table"
 msgstr ""
 
-#: src/amuleDlg.cpp:667
+#: src/amuleDlg.cpp:670
 #, fuzzy
 msgid "&Reset Layout"
 msgstr "Napló törlése."
 
-#: src/amuleDlg.cpp:670
+#: src/amuleDlg.cpp:673
+msgid "&Import a playlist..."
+msgstr ""
+
+#: src/amuleDlg.cpp:676
 msgid "&View"
 msgstr ""
 
-#: src/amuleDlg.cpp:930
+#: src/amuleDlg.cpp:677
+msgid "&Tools"
+msgstr ""
+
+#: src/amuleDlg.cpp:978
 #, fuzzy
 msgid "About aMule"
 msgstr "aMule megjelenítése"
 
-#: src/amuleDlg.cpp:976 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
+#: src/amuleDlg.cpp:1024 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
 #: src/SharedFilePeersListCtrl.cpp:34 src/SourceListCtrl.cpp:33
 #: src/Statistics.cpp:1008
 msgid "Version"
 msgstr "Verzió"
 
-#: src/amuleDlg.cpp:983
+#: src/amuleDlg.cpp:1031
 msgid "built against"
 msgstr ""
 
-#: src/amuleDlg.cpp:984
+#: src/amuleDlg.cpp:1032
 #, fuzzy
 msgid "running"
 msgstr "Fut"
 
-#: src/amuleDlg.cpp:987
+#: src/amuleDlg.cpp:1035
 #, fuzzy
 msgid "Compiler"
 msgstr "Kész"
 
-#: src/amuleDlg.cpp:990
+#: src/amuleDlg.cpp:1038
 msgid "Built"
 msgstr ""
 
-#: src/amuleDlg.cpp:992
+#: src/amuleDlg.cpp:1040
 #, fuzzy
 msgid "Paths"
 msgstr "FTP útvonal"
 
-#: src/amuleDlg.cpp:993
+#: src/amuleDlg.cpp:1041
 #, fuzzy
 msgid "Configuration"
 msgstr ""
 "\n"
 "EC beállítások"
 
-#: src/amuleDlg.cpp:994 src/PrefsUnifiedDlg.cpp:1244
+#: src/amuleDlg.cpp:1042 src/PrefsUnifiedDlg.cpp:1244
 msgid "Temporary files"
 msgstr "az Ideiglenes fájloknak"
 
-#: src/amuleDlg.cpp:995 src/PrefsUnifiedDlg.cpp:1249
+#: src/amuleDlg.cpp:1043 src/PrefsUnifiedDlg.cpp:1249
 msgid "Incoming files"
 msgstr "Bejövő fájlok"
 
-#: src/amuleDlg.cpp:997
+#: src/amuleDlg.cpp:1045
 #, fuzzy
 msgid "Operating system"
 msgstr "Operációs rendszer"
 
-#: src/amuleDlg.cpp:1007
+#: src/amuleDlg.cpp:1055
 msgid "aMule remote control "
 msgstr "aMule távoli vezérlő "
 
-#: src/amuleDlg.cpp:1013
+#: src/amuleDlg.cpp:1061
 msgid "Snapshot:"
 msgstr "Pillanatkép:"
 
-#: src/amuleDlg.cpp:1019
+#: src/amuleDlg.cpp:1067
 msgid ""
 "'All-Platform' p2p client based on eMule \n"
 "\n"
@@ -650,27 +658,27 @@ msgstr ""
 "'Minden-platform' p2p ügyfél az eMule alapján \n"
 "\n"
 
-#: src/amuleDlg.cpp:1020
+#: src/amuleDlg.cpp:1068
 msgid "Website: https://amule-org.github.io \n"
 msgstr "Honlap: https://amule-org.github.io \n"
 
-#: src/amuleDlg.cpp:1021
+#: src/amuleDlg.cpp:1069
 msgid "Forum: https://github.com/amule-org/amule/discussions \n"
 msgstr "Fórum: https://github.com/amule-org/amule/discussions \n"
 
-#: src/amuleDlg.cpp:1022
+#: src/amuleDlg.cpp:1070
 #, fuzzy
 msgid "Documentation: https://amule-org.github.io/docs \n"
 msgstr "Honlap: https://amule-org.github.io \n"
 
-#: src/amuleDlg.cpp:1023
+#: src/amuleDlg.cpp:1071
 #, fuzzy
 msgid ""
 "Issues: https://github.com/amule-org/amule/issues \n"
 "\n"
 msgstr "Fórum: https://github.com/amule-org/amule/discussions \n"
 
-#: src/amuleDlg.cpp:1024
+#: src/amuleDlg.cpp:1072
 #, fuzzy
 msgid ""
 "Copyright (c) 2003-2026 aMule Team \n"
@@ -679,215 +687,215 @@ msgstr ""
 "Copyright (c) 2003-2026 aMule Team \n"
 "\n"
 
-#: src/amuleDlg.cpp:1025
+#: src/amuleDlg.cpp:1073
 msgid "Part of aMule is based on \n"
 msgstr "Az aMule részben a következőn alapul: \n"
 
-#: src/amuleDlg.cpp:1026
+#: src/amuleDlg.cpp:1074
 msgid "Kademlia: Peer-to-peer routing based on the XOR metric.\n"
 msgstr "Kademlia: Egyenrangú útvonal-megállapítás a XOR metrika alapján.\n"
 
-#: src/amuleDlg.cpp:1027
+#: src/amuleDlg.cpp:1075
 msgid " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 msgstr " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 
-#: src/amuleDlg.cpp:1028
+#: src/amuleDlg.cpp:1076
 msgid "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 msgstr ""
 "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 
-#: src/amuleDlg.cpp:1077
+#: src/amuleDlg.cpp:1125
 msgid "aMule dialog destroyed"
 msgstr "aMule dialógus elpusztítva"
 
-#: src/amuleDlg.cpp:1101 src/DataToText.cpp:59 src/IPFilter.cpp:544
+#: src/amuleDlg.cpp:1149 src/DataToText.cpp:59 src/IPFilter.cpp:544
 msgid "Connecting"
 msgstr "Kapcsolódás"
 
-#: src/amuleDlg.cpp:1230
+#: src/amuleDlg.cpp:1278
 msgid "eD2k: Connecting"
 msgstr "eD2K: Kapcsolódás"
 
-#: src/amuleDlg.cpp:1234
+#: src/amuleDlg.cpp:1282
 msgid "eD2k: Disconnected"
 msgstr "eD2k: Szétkapcsolva"
 
-#: src/amuleDlg.cpp:1240
+#: src/amuleDlg.cpp:1288
 msgid "Kad: Firewalled"
 msgstr "Kad: Tűzfal mögött"
 
-#: src/amuleDlg.cpp:1244
+#: src/amuleDlg.cpp:1292
 msgid "Kad: Connected"
 msgstr "Kad: Csatlakozva"
 
-#: src/amuleDlg.cpp:1249
+#: src/amuleDlg.cpp:1297
 msgid "Kad: Connecting"
 msgstr "Kad: Kapcsolódás"
 
-#: src/amuleDlg.cpp:1253
+#: src/amuleDlg.cpp:1301
 msgid "Kad: Off"
 msgstr "Kad: Nincs kapcsolat"
 
-#: src/amuleDlg.cpp:1300 src/DownloadListCtrl.cpp:427
+#: src/amuleDlg.cpp:1348 src/DownloadListCtrl.cpp:427
 #: src/DownloadListCtrl.cpp:667 src/FriendListCtrl.cpp:180
-#: src/muuli_wdr.cpp:681 src/muuli_wdr.cpp:732 src/muuli_wdr.cpp:794
-#: src/muuli_wdr.cpp:846 src/muuli_wdr.cpp:1990 src/muuli_wdr.cpp:2072
-#: src/muuli_wdr.cpp:2656 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
+#: src/muuli_wdr.cpp:685 src/muuli_wdr.cpp:736 src/muuli_wdr.cpp:798
+#: src/muuli_wdr.cpp:850 src/muuli_wdr.cpp:2003 src/muuli_wdr.cpp:2085
+#: src/muuli_wdr.cpp:2669 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
 #: src/ServerListCtrl.cpp:552 src/TransferWnd.cpp:375
 #: src/utils/wxCas/src/wxcasprefs.cpp:266
 msgid "Cancel"
 msgstr "Mégsem"
 
-#: src/amuleDlg.cpp:1301
+#: src/amuleDlg.cpp:1349
 msgid "Stop the current connection attempts"
 msgstr "Aktuális kapcsolódási kísérletek leállítása"
 
-#: src/amuleDlg.cpp:1306 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
-#: src/muuli_wdr.cpp:2194
+#: src/amuleDlg.cpp:1354 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
+#: src/muuli_wdr.cpp:2207
 msgid "Disconnect"
 msgstr "Szétkapcsolás"
 
-#: src/amuleDlg.cpp:1307
+#: src/amuleDlg.cpp:1355
 msgid "Disconnect from the currently connected networks"
 msgstr "Leválaszt az éppen kapcsolódott hálózatokról."
 
-#: src/amuleDlg.cpp:1312 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
-#: src/muuli_wdr.cpp:2343 src/muuli_wdr.cpp:2653 src/muuli_wdr.cpp:2985
+#: src/amuleDlg.cpp:1360 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
+#: src/muuli_wdr.cpp:2356 src/muuli_wdr.cpp:2666 src/muuli_wdr.cpp:2998
 msgid "Connect"
 msgstr "Kapcsolatfelvétel"
 
-#: src/amuleDlg.cpp:1313
+#: src/amuleDlg.cpp:1361
 msgid "Connect to the currently enabled networks"
 msgstr "Kapcsolódás a pillanatnyilag engedélyezett hálózatokhoz."
 
-#: src/amuleDlg.cpp:1391
+#: src/amuleDlg.cpp:1439
 #, c-format
 msgid "Up: %.1f%s (%.1f) | Down: %.1f%s (%.1f)"
 msgstr "Fel: %.1f%s (%.1f) | Le: %.1f%s (%.1f)"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 msgid " MB/s"
 msgstr " MB/s"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #: src/utils/wxCas/src/wxcasframe.cpp:1110
 msgid " kB/s"
 msgstr " kB/s"
 
-#: src/amuleDlg.cpp:1395
+#: src/amuleDlg.cpp:1443
 #, c-format
 msgid "Up: %.1f%s | Down: %.1f%s"
 msgstr "Fel: %.1f%s | Le: %.1f%s"
 
-#: src/amuleDlg.cpp:1425
+#: src/amuleDlg.cpp:1473
 #, c-format
 msgid "aMule (%s | Connected)"
 msgstr "aMule (%s | Kapcsolódva)"
 
-#: src/amuleDlg.cpp:1427
+#: src/amuleDlg.cpp:1475
 #, c-format
 msgid "aMule (%s | Disconnected)"
 msgstr "aMule (%s | Nincs kapcsolat)"
 
-#: src/amuleDlg.cpp:1475
+#: src/amuleDlg.cpp:1523
 #, c-format
 msgid "Do you really want to exit %s?"
 msgstr "Biztos, hogy ki szeretnél lépni a(z) %s alkalmazásból?"
 
-#: src/amuleDlg.cpp:1476
+#: src/amuleDlg.cpp:1524
 msgid "Exit confirmation"
 msgstr "Kilépés megerősítése"
 
-#: src/amuleDlg.cpp:1809
+#: src/amuleDlg.cpp:1857
 msgid "Launch Command: "
 msgstr "Parancs futtatása: "
 
-#: src/amuleDlg.cpp:1829 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
+#: src/amuleDlg.cpp:1877 src/muuli_wdr.cpp:1777 src/Preferences.cpp:847
 msgid "- default -"
 msgstr "- alapértelmezett -"
 
-#: src/amuleDlg.cpp:1859
+#: src/amuleDlg.cpp:1907
 #, c-format
 msgid "Skin directory '%s' does not exist"
 msgstr "A(z) '%s' felület könyvtár nem létezik"
 
-#: src/amuleDlg.cpp:1864
+#: src/amuleDlg.cpp:1912
 #, c-format
 msgid "WARNING: Unable to open skin file '%s' for read"
 msgstr "FIGYELEM: Nem tudom a(z) '%s' felület fáljt megnyitni olvasásra"
 
-#: src/amuleDlg.cpp:1963 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:2011 src/muuli_wdr.cpp:3000
 msgid "Networks Window"
 msgstr "Hálózatok ablaka"
 
-#: src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches Window"
 msgstr "Keresés ablaka"
 
-#: src/amuleDlg.cpp:1965 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:379
-#: src/muuli_wdr.cpp:1504 src/muuli_wdr.cpp:2989 src/Statistics.cpp:806
+#: src/amuleDlg.cpp:2013 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:383
+#: src/muuli_wdr.cpp:1508 src/muuli_wdr.cpp:3002 src/Statistics.cpp:806
 msgid "Downloads"
 msgstr "Letöltések"
 
-#: src/amuleDlg.cpp:1965 src/muuli_wdr.cpp:2989
+#: src/amuleDlg.cpp:2013 src/muuli_wdr.cpp:3002
 msgid "Downloads Window"
 msgstr "Letöltések ablaka"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2880
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:2893
 msgid "Shared files"
 msgstr "Megosztott fájlok"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2991
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:3004
 msgid "Shared Files Window"
 msgstr "Megosztott fájlok ablaka"
 
-#: src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:3005
 msgid "Messages Window"
 msgstr "Üzenetek ablaka"
 
-#: src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 msgid "Statistics Graph Window"
 msgstr "Statisztikai grafikonok ablaka"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:305
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008 src/PrefsUnifiedDlg.cpp:305
 #: src/utils/wxCas/src/wxcasprefs.cpp:41
 msgid "Preferences"
 msgstr "Beállítások"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008
 msgid "Preferences Settings Window"
 msgstr "Tulajdonságok beállításának ablaka"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "Import"
 msgstr "Importálás"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "The partfile importer tool"
 msgstr "A részfájl importáló eszköz"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 #: src/utils/aLinkCreator/src/alcframe.cpp:265
 msgid "About"
 msgstr "Névjegy"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 msgid "About/Help"
 msgstr "Névjegy/Súgó"
 
-#: src/amuleDlg.cpp:2136
+#: src/amuleDlg.cpp:2184
 msgid "eD2k network"
 msgstr "eD2k hálózat"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "Kad network"
 msgstr "Kad hálózat"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "No network"
 msgstr "Nincs hálózat"
 
@@ -1087,7 +1095,7 @@ msgstr "Hiba a %s fájl mentése közben: %s"
 msgid "Enter Captcha"
 msgstr "Captcha megadása"
 
-#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:240
+#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:244
 #: src/SearchListCtrl.cpp:668 src/TransferWnd.cpp:335
 msgid "Category"
 msgstr "Kategória"
@@ -1346,7 +1354,7 @@ msgstr "Értékelés"
 msgid "Comment"
 msgstr "Megjegyzés"
 
-#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:756
+#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:760
 msgid "No comments"
 msgstr "Nincs megjegyzés"
 
@@ -1380,19 +1388,19 @@ msgstr "Auto [Ma]"
 msgid "Very low"
 msgstr "Nagyon alacsony"
 
-#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2041
+#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2054
 #: src/ServerListCtrl.cpp:241 src/ServerListCtrl.cpp:404
 #: src/SharedFilesCtrl.cpp:144
 msgid "Low"
 msgstr "Alacsony"
 
-#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2042
+#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2055
 #: src/ServerListCtrl.cpp:242 src/ServerListCtrl.cpp:405
 #: src/SharedFilesCtrl.cpp:145
 msgid "Normal"
 msgstr "Normál"
 
-#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2043
+#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2056
 #: src/ServerListCtrl.cpp:243 src/ServerListCtrl.cpp:406
 #: src/SharedFilesCtrl.cpp:146
 msgid "High"
@@ -1424,7 +1432,7 @@ msgid "On Queue"
 msgstr "Várólistások"
 
 #: src/DataToText.cpp:63 src/libs/ec/cpp/ECSpecialTags.cpp:53
-#: src/OtherFunctions.cpp:631 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
+#: src/OtherFunctions.cpp:632 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
 msgid "Downloading"
 msgstr "Letöltés alatt"
 
@@ -1484,8 +1492,8 @@ msgstr "Helyi kiszolgáló"
 msgid "Remote Server"
 msgstr "Távoli kiszolgáló"
 
-#: src/DataToText.cpp:128 src/muuli_wdr.cpp:204 src/muuli_wdr.cpp:2773
-#: src/SearchDlg.cpp:110 src/TextClient.cpp:813
+#: src/DataToText.cpp:128 src/muuli_wdr.cpp:206 src/muuli_wdr.cpp:2786
+#: src/PlaylistImportDlg.cpp:212 src/SearchDlg.cpp:112 src/TextClient.cpp:813
 msgid "Kad"
 msgstr "Kad"
 
@@ -1510,7 +1518,7 @@ msgid "Search Result"
 msgstr "Keresés eredménye"
 
 #: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:176
-#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:346
+#: src/OtherFunctions.cpp:630 src/TransferWnd.cpp:346
 msgid "Completed"
 msgstr "Befejezett"
 
@@ -1552,11 +1560,12 @@ msgid "Part"
 msgstr "Rész"
 
 #: src/DownloadListCtrl.cpp:174 src/PartFileConvertDlg.cpp:95
-#: src/SearchListCtrl.cpp:88 src/SharedFilesCtrl.cpp:109
+#: src/PlaylistImportDlg.cpp:195 src/SearchListCtrl.cpp:88
+#: src/SharedFilesCtrl.cpp:109
 msgid "Size"
 msgstr "Méret"
 
-#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2840
+#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2853
 msgid "Transferred"
 msgstr "Átmásolva"
 
@@ -1569,7 +1578,8 @@ msgid "Progress"
 msgstr "Folyamatjelző"
 
 #: src/DownloadListCtrl.cpp:179 src/FileDetailListCtrl.cpp:43
-#: src/PartFile.cpp:4328 src/SearchListCtrl.cpp:89
+#: src/PartFile.cpp:4328 src/PlaylistImportDlg.cpp:196
+#: src/SearchListCtrl.cpp:89
 msgid "Sources"
 msgstr "Források"
 
@@ -1612,7 +1622,7 @@ msgstr ""
 "Visszajelzés %s-től (%s):\n"
 "\n"
 
-#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2044
+#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2057
 #: src/SharedFilesCtrl.cpp:149
 msgid "Auto"
 msgstr "Automatikus"
@@ -1657,7 +1667,7 @@ msgstr "Előnézet"
 msgid "Show file &details"
 msgstr "Fájl &részleteinek megjelenítése"
 
-#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:656
+#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:660
 msgid "Show all comments"
 msgstr "Összes megjegyzés megjelenítése"
 
@@ -2295,7 +2305,7 @@ msgstr ""
 msgid "CRITICAL - no client on StartChatSession"
 msgstr "KRITIKUS - nincsen kliens a StartChatSession-en"
 
-#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2408 src/muuli_wdr.cpp:2921
+#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2421 src/muuli_wdr.cpp:2934
 msgid "Friends"
 msgstr "Barátok"
 
@@ -2606,7 +2616,8 @@ msgstr "IP-cím"
 msgid "TCP port"
 msgstr "TCP port:"
 
-#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:198 src/SearchListCtrl.cpp:90
+#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:200
+#: src/PlaylistImportDlg.cpp:207 src/SearchListCtrl.cpp:90
 #: src/SharedFilesCtrl.cpp:110
 msgid "Type"
 msgstr "Típus"
@@ -2624,7 +2635,7 @@ msgstr ""
 msgid "The Kad routing table is only available with a local core."
 msgstr ""
 
-#: src/KadRoutingWnd.cpp:373
+#: src/KadRoutingWnd.cpp:373 src/PlaylistImportDlg.cpp:630
 #, fuzzy
 msgid "Kad is not running."
 msgstr "Kad-csomópontok futó"
@@ -2693,7 +2704,7 @@ msgstr "Megosztási arány"
 msgid "Uploaded"
 msgstr "Feltöltve"
 
-#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2824
+#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2837
 msgid "Requested"
 msgstr "Kért"
 
@@ -2743,17 +2754,17 @@ msgstr "Befejezés"
 msgid "Complete"
 msgstr "Kész"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:633
+#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:634
 #: src/PartFile.cpp:4272 src/TransferWnd.cpp:350
 msgid "Paused"
 msgstr "Szüneteltetve"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:632
+#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:633
 #: src/PartFile.cpp:4275 src/TransferWnd.cpp:349
 msgid "Erroneous"
 msgstr "Hibás"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:630
+#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:631
 #: src/PartFile.cpp:4284 src/TransferWnd.cpp:347
 msgid "Waiting"
 msgstr "Várakozik"
@@ -2846,8 +2857,8 @@ msgstr ""
 msgid "Copy selection to clipboard"
 msgstr "eD2k hivatkozás másolása a vágólapra"
 
-#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:765 src/muuli_wdr.cpp:1181
-#: src/muuli_wdr.cpp:2728 src/muuli_wdr.cpp:2961
+#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:769 src/muuli_wdr.cpp:1185
+#: src/muuli_wdr.cpp:2741 src/muuli_wdr.cpp:2974 src/PlaylistImportDlg.cpp:254
 msgid "Close"
 msgstr "Bezár"
 
@@ -2864,7 +2875,7 @@ msgstr "Másolás"
 msgid "Paste"
 msgstr "Beillesztés"
 
-#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:345 src/muuli_wdr.cpp:707
+#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:349 src/muuli_wdr.cpp:711
 #: src/utils/aLinkCreator/src/alcframe.cpp:146
 msgid "Clear"
 msgstr "Törlés"
@@ -2962,8 +2973,8 @@ msgid "Exit"
 msgstr "Kilépés"
 
 #: src/MuleTrayIcon.cpp:572 src/MuleTrayIcon.cpp:1026 src/MuleTrayIcon.cpp:1047
-#: src/muuli_wdr.cpp:1324 src/muuli_wdr.cpp:1332 src/muuli_wdr.cpp:1339
-#: src/muuli_wdr.cpp:1648 src/muuli_wdr.cpp:1654 src/OtherFunctions.cpp:94
+#: src/muuli_wdr.cpp:1328 src/muuli_wdr.cpp:1336 src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1652 src/muuli_wdr.cpp:1658 src/OtherFunctions.cpp:95
 #: src/StatisticsDlg.cpp:101 src/StatisticsDlg.cpp:103
 msgid "kB/s"
 msgstr "kB/s"
@@ -3068,22 +3079,22 @@ msgstr "Összes letöltés: %s"
 msgid "Total UL: %s"
 msgstr "Összes feltöltés: %s"
 
-#: src/muuli_wdr.cpp:97
+#: src/muuli_wdr.cpp:99
 msgid "eD2k Link: "
 msgstr "eD2k hivatkozás: "
 
-#: src/muuli_wdr.cpp:102
+#: src/muuli_wdr.cpp:104
 msgid "Commit"
 msgstr "Végrehajt"
 
-#: src/muuli_wdr.cpp:103
+#: src/muuli_wdr.cpp:105
 msgid ""
 "Click here to add the eD2k link in the text control to your download queue."
 msgstr ""
 "Kattints ide, hogy a szövegbeviteli mezőben található eD2k hivatkozást "
 "hozzáadd a letöltési sorhoz."
 
-#: src/muuli_wdr.cpp:109
+#: src/muuli_wdr.cpp:111
 msgid ""
 "Events are displayed here. For a complete list of events, refer to the log "
 "in the Servers-tab."
@@ -3091,19 +3102,19 @@ msgstr ""
 "Itt kerülnek megjelenítésre az események. A teljes eseménylistáért nézd meg "
 "a naplót a kiszolgáló-fülön."
 
-#: src/muuli_wdr.cpp:112
+#: src/muuli_wdr.cpp:114
 msgid "Loading ..."
 msgstr "Betöltés..."
 
-#: src/muuli_wdr.cpp:119
+#: src/muuli_wdr.cpp:121
 msgid "Number of users on the server you are connected to ..."
 msgstr "Felhasználók száma azon a kiszolgálón, amelyre kapcsolódott ..."
 
-#: src/muuli_wdr.cpp:122
+#: src/muuli_wdr.cpp:124
 msgid "Users: 0"
 msgstr "Felhasználók: 0"
 
-#: src/muuli_wdr.cpp:123
+#: src/muuli_wdr.cpp:125
 msgid ""
 "Users connected to the current server and an estimate of the total number of "
 "users."
@@ -3111,11 +3122,11 @@ msgstr ""
 "Felhasználó van kapcsolódva az aktuális kiszolgálóhoz és egy becslés az "
 "összes felhasználó számát illetően."
 
-#: src/muuli_wdr.cpp:131
+#: src/muuli_wdr.cpp:133
 msgid "Up: 0.0 | Down: 0.0"
 msgstr "Fel: 0.0 | Le: 0.0"
 
-#: src/muuli_wdr.cpp:132
+#: src/muuli_wdr.cpp:134
 msgid ""
 "Current average upload and download rates. If enabled the numbers in the "
 "braces signify the overhead from client communication."
@@ -3123,7 +3134,7 @@ msgstr ""
 "Aktuális feltöltési és letöltési arány átlaga. Ha engedélyezed, kapcsos "
 "zárójelben jeleníti meg a kliens-kommunikáció többletterhelését."
 
-#: src/muuli_wdr.cpp:139
+#: src/muuli_wdr.cpp:141
 msgid ""
 "Displays the connected status and active transfers. Red arrows signifies "
 "that you are currently not connected, yellow arrows signify that you have "
@@ -3135,288 +3146,298 @@ msgstr ""
 "alacsony ID-d van (tűzfali) és a zöld nyilak pedig, hogy magas ID-d van "
 "(optimális kapcsolódási típus)."
 
-#: src/muuli_wdr.cpp:142
+#: src/muuli_wdr.cpp:144
 msgid "Not Connected ..."
 msgstr "Nincs csatlakozva ..."
 
-#: src/muuli_wdr.cpp:143
+#: src/muuli_wdr.cpp:145
 msgid "Currently connected server."
 msgstr "Jelenleg csatlakozott kiszolgáló."
 
-#: src/muuli_wdr.cpp:186
+#: src/muuli_wdr.cpp:188
 msgid "Search"
 msgstr "Keresés"
 
-#: src/muuli_wdr.cpp:192
+#: src/muuli_wdr.cpp:194
 msgid "Name:"
 msgstr "Név:"
 
-#: src/muuli_wdr.cpp:202 src/SearchDlg.cpp:109
+#: src/muuli_wdr.cpp:204 src/PlaylistImportDlg.cpp:210 src/SearchDlg.cpp:111
 msgid "Local"
 msgstr "Helyi"
 
-#: src/muuli_wdr.cpp:203
+#: src/muuli_wdr.cpp:205 src/PlaylistImportDlg.cpp:211
 msgid "Global"
 msgstr "Globális"
 
-#: src/muuli_wdr.cpp:210
+#: src/muuli_wdr.cpp:212
 msgid "Extended Parameters"
 msgstr "Kibővített paraméterek"
 
-#: src/muuli_wdr.cpp:214
+#: src/muuli_wdr.cpp:216
 msgid "Filtering"
 msgstr "Szűrés"
 
-#: src/muuli_wdr.cpp:223
+#: src/muuli_wdr.cpp:225
 msgid "File Type"
 msgstr "Fájltípus"
 
-#: src/muuli_wdr.cpp:227 src/OtherFunctions.cpp:196
+#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:197
 msgid "Any"
 msgstr "Akármelyik"
 
-#: src/muuli_wdr.cpp:228 src/OtherFunctions.cpp:161
+#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:162
 msgid "Archives"
 msgstr "Archívált fájlok"
 
-#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:154 src/OtherFunctions.cpp:636
+#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:155 src/OtherFunctions.cpp:637
 #: src/TransferWnd.cpp:357
 msgid "Audio"
 msgstr "Zene"
 
-#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:168 src/OtherFunctions.cpp:638
+#: src/muuli_wdr.cpp:232
+#, fuzzy
+msgid "Audio (HD)"
+msgstr "Zene"
+
+#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:169 src/OtherFunctions.cpp:639
 #: src/TransferWnd.cpp:359
 msgid "CD-Images"
 msgstr "CD-Image"
 
-#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:175 src/OtherFunctions.cpp:639
+#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:176 src/OtherFunctions.cpp:640
 #: src/TransferWnd.cpp:360
 msgid "Pictures"
 msgstr "Képek"
 
-#: src/muuli_wdr.cpp:232 src/OtherFunctions.cpp:189
+#: src/muuli_wdr.cpp:235 src/OtherFunctions.cpp:190
 msgid "Programs"
 msgstr "Programok"
 
-#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:182
+#: src/muuli_wdr.cpp:236 src/OtherFunctions.cpp:183
 msgid "Texts"
 msgstr "Dokumentumok"
 
-#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:147
+#: src/muuli_wdr.cpp:237 src/OtherFunctions.cpp:148
 msgid "Videos"
 msgstr "Filmek"
 
-#: src/muuli_wdr.cpp:247
+#: src/muuli_wdr.cpp:238
+#, fuzzy
+msgid "Videos (HD)"
+msgstr "Filmek"
+
+#: src/muuli_wdr.cpp:251
 msgid "Extension"
 msgstr "Kiterjesztés"
 
-#: src/muuli_wdr.cpp:251
+#: src/muuli_wdr.cpp:255
 msgid "Min Size"
 msgstr "Min. méret"
 
-#: src/muuli_wdr.cpp:259 src/muuli_wdr.cpp:278
+#: src/muuli_wdr.cpp:263 src/muuli_wdr.cpp:282
 msgid "Bytes"
 msgstr "bájt"
 
-#: src/muuli_wdr.cpp:260 src/muuli_wdr.cpp:279
+#: src/muuli_wdr.cpp:264 src/muuli_wdr.cpp:283
 msgid "KB"
 msgstr "KB"
 
-#: src/muuli_wdr.cpp:261 src/muuli_wdr.cpp:280 src/muuli_wdr.cpp:1536
-#: src/OtherFunctions.cpp:65
+#: src/muuli_wdr.cpp:265 src/muuli_wdr.cpp:284 src/muuli_wdr.cpp:1540
+#: src/OtherFunctions.cpp:66
 msgid "MB"
 msgstr "MB"
 
-#: src/muuli_wdr.cpp:262 src/muuli_wdr.cpp:281 src/OtherFunctions.cpp:67
+#: src/muuli_wdr.cpp:266 src/muuli_wdr.cpp:285 src/OtherFunctions.cpp:68
 msgid "GB"
 msgstr "GB"
 
-#: src/muuli_wdr.cpp:270
+#: src/muuli_wdr.cpp:274
 msgid "Max Size"
 msgstr "Max. méret"
 
-#: src/muuli_wdr.cpp:289
+#: src/muuli_wdr.cpp:293
 msgid "Availability"
 msgstr "Elérhetőség"
 
-#: src/muuli_wdr.cpp:299
+#: src/muuli_wdr.cpp:303
 msgid "Filter:"
 msgstr "Szűrő:"
 
-#: src/muuli_wdr.cpp:305
+#: src/muuli_wdr.cpp:309
 msgid "Filter Results"
 msgstr "Eredmények szűrése"
 
-#: src/muuli_wdr.cpp:309
+#: src/muuli_wdr.cpp:313
 msgid "Invert Result"
 msgstr "Eredmény megfordítása"
 
-#: src/muuli_wdr.cpp:313
+#: src/muuli_wdr.cpp:317
 msgid "Hide Known Files"
 msgstr "Ismert fájlok elrejtése"
 
-#: src/muuli_wdr.cpp:319 src/utils/aLinkCreator/src/alcframe.cpp:223
+#: src/muuli_wdr.cpp:323 src/utils/aLinkCreator/src/alcframe.cpp:223
 msgid "Start"
 msgstr "Indít"
 
-#: src/muuli_wdr.cpp:324
+#: src/muuli_wdr.cpp:328
 msgid "More"
 msgstr "Több"
 
-#: src/muuli_wdr.cpp:325
+#: src/muuli_wdr.cpp:329
 msgid ""
 "Ask already-responded Kad peers to widen the search. Each click queries the "
 "next-closest peer for more contacts (KADEMLIA_FIND_VALUE_MORE), surfacing "
 "additional file matches that the search's initial alpha frontier missed."
 msgstr ""
 
-#: src/muuli_wdr.cpp:330
+#: src/muuli_wdr.cpp:334 src/PlaylistImportDlg.cpp:249
 msgid "Stop"
 msgstr "Leállít"
 
-#: src/muuli_wdr.cpp:335 src/muuli_wdr.cpp:1318 src/SearchListCtrl.cpp:666
+#: src/muuli_wdr.cpp:339 src/muuli_wdr.cpp:1322 src/SearchListCtrl.cpp:666
 msgid "Download"
 msgstr "Letöltés"
 
-#: src/muuli_wdr.cpp:340
+#: src/muuli_wdr.cpp:344
 msgid "Reset Fields"
 msgstr "Mezők törlése"
 
-#: src/muuli_wdr.cpp:350
+#: src/muuli_wdr.cpp:354
 msgid "Results"
 msgstr "Eredmények"
 
-#: src/muuli_wdr.cpp:376
+#: src/muuli_wdr.cpp:380
 msgid "Clears completed downloads"
 msgstr "Befejeződött letöltések törlése"
 
-#: src/muuli_wdr.cpp:415
+#: src/muuli_wdr.cpp:419
 msgid "File sources:"
 msgstr "Fájl források:"
 
-#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:283
+#: src/muuli_wdr.cpp:470 src/muuli_wdr.cpp:1021 src/PrefsUnifiedDlg.cpp:283
 msgid "General"
 msgstr "Általános"
 
-#: src/muuli_wdr.cpp:471
+#: src/muuli_wdr.cpp:475
 msgid "Full Name :"
 msgstr "Teljes név :"
 
-#: src/muuli_wdr.cpp:474 src/muuli_wdr.cpp:482 src/muuli_wdr.cpp:490
-#: src/muuli_wdr.cpp:502 src/muuli_wdr.cpp:510 src/muuli_wdr.cpp:518
-#: src/muuli_wdr.cpp:535 src/muuli_wdr.cpp:543 src/muuli_wdr.cpp:551
-#: src/muuli_wdr.cpp:559 src/muuli_wdr.cpp:567 src/muuli_wdr.cpp:575
-#: src/muuli_wdr.cpp:583 src/muuli_wdr.cpp:593 src/muuli_wdr.cpp:600
-#: src/muuli_wdr.cpp:622 src/muuli_wdr.cpp:630 src/muuli_wdr.cpp:638
-#: src/muuli_wdr.cpp:1032 src/muuli_wdr.cpp:1035 src/muuli_wdr.cpp:1047
-#: src/muuli_wdr.cpp:1054 src/muuli_wdr.cpp:1059 src/muuli_wdr.cpp:1066
-#: src/muuli_wdr.cpp:1071 src/muuli_wdr.cpp:1078 src/muuli_wdr.cpp:1083
-#: src/muuli_wdr.cpp:1090 src/muuli_wdr.cpp:1102 src/muuli_wdr.cpp:1112
-#: src/muuli_wdr.cpp:1119 src/muuli_wdr.cpp:1124 src/muuli_wdr.cpp:1131
-#: src/muuli_wdr.cpp:1136 src/muuli_wdr.cpp:1143 src/muuli_wdr.cpp:1157
-#: src/muuli_wdr.cpp:1164 src/muuli_wdr.cpp:1169 src/muuli_wdr.cpp:1176
-#: src/muuli_wdr.cpp:2826 src/muuli_wdr.cpp:2834 src/muuli_wdr.cpp:2842
+#: src/muuli_wdr.cpp:478 src/muuli_wdr.cpp:486 src/muuli_wdr.cpp:494
+#: src/muuli_wdr.cpp:506 src/muuli_wdr.cpp:514 src/muuli_wdr.cpp:522
+#: src/muuli_wdr.cpp:539 src/muuli_wdr.cpp:547 src/muuli_wdr.cpp:555
+#: src/muuli_wdr.cpp:563 src/muuli_wdr.cpp:571 src/muuli_wdr.cpp:579
+#: src/muuli_wdr.cpp:587 src/muuli_wdr.cpp:597 src/muuli_wdr.cpp:604
+#: src/muuli_wdr.cpp:626 src/muuli_wdr.cpp:634 src/muuli_wdr.cpp:642
+#: src/muuli_wdr.cpp:1036 src/muuli_wdr.cpp:1039 src/muuli_wdr.cpp:1051
+#: src/muuli_wdr.cpp:1058 src/muuli_wdr.cpp:1063 src/muuli_wdr.cpp:1070
+#: src/muuli_wdr.cpp:1075 src/muuli_wdr.cpp:1082 src/muuli_wdr.cpp:1087
+#: src/muuli_wdr.cpp:1094 src/muuli_wdr.cpp:1106 src/muuli_wdr.cpp:1116
+#: src/muuli_wdr.cpp:1123 src/muuli_wdr.cpp:1128 src/muuli_wdr.cpp:1135
+#: src/muuli_wdr.cpp:1140 src/muuli_wdr.cpp:1147 src/muuli_wdr.cpp:1161
+#: src/muuli_wdr.cpp:1168 src/muuli_wdr.cpp:1173 src/muuli_wdr.cpp:1180
+#: src/muuli_wdr.cpp:2839 src/muuli_wdr.cpp:2847 src/muuli_wdr.cpp:2855
 msgid "N/A"
 msgstr "N/A"
 
-#: src/muuli_wdr.cpp:480
+#: src/muuli_wdr.cpp:484
 msgid "met-File :"
 msgstr "met-fájl :"
 
-#: src/muuli_wdr.cpp:488
+#: src/muuli_wdr.cpp:492
 msgid "Hash :"
 msgstr "Tördelőalgoritmus (hash) :"
 
-#: src/muuli_wdr.cpp:500
+#: src/muuli_wdr.cpp:504
 msgid "Filesize :"
 msgstr "Fájlméret :"
 
-#: src/muuli_wdr.cpp:508
+#: src/muuli_wdr.cpp:512
 msgid "Partfilestatus :"
 msgstr "Fájlrész állapot :"
 
-#: src/muuli_wdr.cpp:516
+#: src/muuli_wdr.cpp:520
 msgid "Last seen complete :"
 msgstr "Utoljára teljesnek látott :"
 
-#: src/muuli_wdr.cpp:524 src/Statistics.cpp:783
+#: src/muuli_wdr.cpp:528 src/Statistics.cpp:783
 msgid "Transfer"
 msgstr "Átvitel"
 
-#: src/muuli_wdr.cpp:533
+#: src/muuli_wdr.cpp:537
 msgid "Found Sources :"
 msgstr "Forrás találatok :"
 
-#: src/muuli_wdr.cpp:541
+#: src/muuli_wdr.cpp:545
 msgid "Transferring Sources :"
 msgstr "Átviteli források :"
 
-#: src/muuli_wdr.cpp:549
+#: src/muuli_wdr.cpp:553
 msgid "Filepart-Count :"
 msgstr "Fájlrész-számláló :"
 
-#: src/muuli_wdr.cpp:557
+#: src/muuli_wdr.cpp:561
 msgid "Available :"
 msgstr "Elérhető :"
 
-#: src/muuli_wdr.cpp:565
+#: src/muuli_wdr.cpp:569
 msgid "Datarate :"
 msgstr "Adatráta :"
 
-#: src/muuli_wdr.cpp:573
+#: src/muuli_wdr.cpp:577
 msgid "Download Active Time: "
 msgstr "Aktív letöltési idő: "
 
-#: src/muuli_wdr.cpp:581
+#: src/muuli_wdr.cpp:585
 msgid "Transferred :"
 msgstr "Átmásolva :"
 
-#: src/muuli_wdr.cpp:589
+#: src/muuli_wdr.cpp:593
 msgid "Completed Size :"
 msgstr "Teljes méret :"
 
-#: src/muuli_wdr.cpp:611
+#: src/muuli_wdr.cpp:615
 msgid "Intelligent Corruption Handling"
 msgstr "Intelligens Sérülés Kezelés"
 
-#: src/muuli_wdr.cpp:620
+#: src/muuli_wdr.cpp:624
 msgid "Lost to corruption :"
 msgstr "Sérülés miatt elveszett :"
 
-#: src/muuli_wdr.cpp:628
+#: src/muuli_wdr.cpp:632
 msgid "Gained by compression :"
 msgstr "Tömörítéssel nyert :"
 
-#: src/muuli_wdr.cpp:636
+#: src/muuli_wdr.cpp:640
 msgid "Packages saved by I.C.H. :"
 msgstr "I.S.K.-val megmentett csomagok :"
 
-#: src/muuli_wdr.cpp:644
+#: src/muuli_wdr.cpp:648
 msgid "File Names"
 msgstr "Fájl nevek"
 
-#: src/muuli_wdr.cpp:652
+#: src/muuli_wdr.cpp:656
 msgid "Takeover"
 msgstr "Átvétel"
 
-#: src/muuli_wdr.cpp:659
+#: src/muuli_wdr.cpp:663
 msgid "Cleanup"
 msgstr "Kitisztítás"
 
-#: src/muuli_wdr.cpp:673 src/muuli_wdr.cpp:729
+#: src/muuli_wdr.cpp:677 src/muuli_wdr.cpp:733
 msgid "Apply"
 msgstr "Alkalmaz"
 
-#: src/muuli_wdr.cpp:677
+#: src/muuli_wdr.cpp:681
 msgid "Ok"
 msgstr "Ok"
 
-#: src/muuli_wdr.cpp:699
+#: src/muuli_wdr.cpp:703
 msgid "Comment/Rate file (Text will be visible to all users)"
 msgstr ""
 "Megjegyzés/Értékelés ehhez a fájlhoz (ezt az összes felhasználó látni fogja)"
 
-#: src/muuli_wdr.cpp:705
+#: src/muuli_wdr.cpp:709
 msgid ""
 "For a film you can say its length, its story, language ...\\n\\nand if it's "
 "a fake, you can tell that to other users of aMule."
@@ -3424,291 +3445,291 @@ msgstr ""
 "Megadhatod egy film hosszát, történetét, nyelvét...\\n\\nés ha a fájl hamis, "
 "elmondhatod ezt a többi aMule felhasználónak."
 
-#: src/muuli_wdr.cpp:713
+#: src/muuli_wdr.cpp:717
 msgid "File Quality"
 msgstr "Fájl minősítése"
 
-#: src/muuli_wdr.cpp:718 src/OtherFunctions.cpp:216 src/OtherFunctions.cpp:222
+#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:217 src/OtherFunctions.cpp:223
 msgid "Not rated"
 msgstr "Nincs értékelve"
 
-#: src/muuli_wdr.cpp:719 src/OtherFunctions.cpp:217
+#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:218
 msgid "Invalid / Corrupt / Fake"
 msgstr "Érvénytelen / Sérült / Hamis"
 
-#: src/muuli_wdr.cpp:720 src/OtherFunctions.cpp:218
+#: src/muuli_wdr.cpp:724 src/OtherFunctions.cpp:219
 msgid "Poor"
 msgstr "Gyenge"
 
-#: src/muuli_wdr.cpp:721 src/OtherFunctions.cpp:219
+#: src/muuli_wdr.cpp:725 src/OtherFunctions.cpp:220
 msgid "Fair"
 msgstr "Korrekt"
 
-#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:220
+#: src/muuli_wdr.cpp:726 src/OtherFunctions.cpp:221
 msgid "Good"
 msgstr "Jó"
 
-#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:221
+#: src/muuli_wdr.cpp:727 src/OtherFunctions.cpp:222
 msgid "Excellent"
 msgstr "Kitűnő"
 
-#: src/muuli_wdr.cpp:726
+#: src/muuli_wdr.cpp:730
 msgid "Choose the file rating or advice users if the file is invalid ..."
 msgstr ""
 "Értékeld a fájlt minőségét vagy adj tanácsot a többi felhasználónak, ha a "
 "fájl érvénytelen ..."
 
-#: src/muuli_wdr.cpp:763
+#: src/muuli_wdr.cpp:767
 msgid "Refresh"
 msgstr "Frissít"
 
-#: src/muuli_wdr.cpp:786
+#: src/muuli_wdr.cpp:790
 msgid "Downloading, please wait ..."
 msgstr "Letöltés folyamatban, kis türelmet ..."
 
-#: src/muuli_wdr.cpp:790
+#: src/muuli_wdr.cpp:794
 msgid "Unknown size"
 msgstr "Ismeretlen méret"
 
-#: src/muuli_wdr.cpp:811
+#: src/muuli_wdr.cpp:815
 msgid "Required Information"
 msgstr "Kötelező adatok"
 
-#: src/muuli_wdr.cpp:816
+#: src/muuli_wdr.cpp:820
 msgid "IP Address :"
 msgstr "IP-cím :"
 
-#: src/muuli_wdr.cpp:820
+#: src/muuli_wdr.cpp:824
 msgid "Port :"
 msgstr "Port :"
 
-#: src/muuli_wdr.cpp:826
+#: src/muuli_wdr.cpp:830
 msgid "Additional Information"
 msgstr "Kiegészítő adatok"
 
-#: src/muuli_wdr.cpp:831
+#: src/muuli_wdr.cpp:835
 msgid "Username :"
 msgstr "User név :"
 
-#: src/muuli_wdr.cpp:835
+#: src/muuli_wdr.cpp:839
 msgid "Userhash :"
 msgstr "Userhash :"
 
-#: src/muuli_wdr.cpp:843 src/muuli_wdr.cpp:2189
+#: src/muuli_wdr.cpp:847 src/muuli_wdr.cpp:2202
 #: src/utils/aLinkCreator/src/alcframe.cpp:139
 msgid "Add"
 msgstr "Hozzáad"
 
-#: src/muuli_wdr.cpp:886
+#: src/muuli_wdr.cpp:890
 msgid "Download-Speed"
 msgstr "Letöltési sebesség"
 
-#: src/muuli_wdr.cpp:902 src/muuli_wdr.cpp:939 src/muuli_wdr.cpp:2287
+#: src/muuli_wdr.cpp:906 src/muuli_wdr.cpp:943 src/muuli_wdr.cpp:2300
 msgid "Current"
 msgstr "Aktuális"
 
-#: src/muuli_wdr.cpp:910 src/muuli_wdr.cpp:947 src/muuli_wdr.cpp:2295
+#: src/muuli_wdr.cpp:914 src/muuli_wdr.cpp:951 src/muuli_wdr.cpp:2308
 msgid "Running average"
 msgstr "Futásátlag"
 
-#: src/muuli_wdr.cpp:918 src/muuli_wdr.cpp:955 src/muuli_wdr.cpp:2303
+#: src/muuli_wdr.cpp:922 src/muuli_wdr.cpp:959 src/muuli_wdr.cpp:2316
 msgid "Session average"
 msgstr "Munkafolyamatok átlaga"
 
-#: src/muuli_wdr.cpp:923
+#: src/muuli_wdr.cpp:927
 msgid "Upload-Speed"
 msgstr "Feltöltési sebesség"
 
-#: src/muuli_wdr.cpp:960
+#: src/muuli_wdr.cpp:964
 msgid "Connections"
 msgstr "Kapcsolatok"
 
-#: src/muuli_wdr.cpp:976 src/muuli_wdr.cpp:1673
+#: src/muuli_wdr.cpp:980 src/muuli_wdr.cpp:1677
 msgid "Active downloads"
 msgstr "Aktív letöltések"
 
-#: src/muuli_wdr.cpp:984
+#: src/muuli_wdr.cpp:988
 msgid "Active connections (1:1)"
 msgstr "Aktív kapcsolatok (1:1)"
 
-#: src/muuli_wdr.cpp:992 src/muuli_wdr.cpp:1674
+#: src/muuli_wdr.cpp:996 src/muuli_wdr.cpp:1678
 msgid "Active uploads"
 msgstr "Aktív feltöltések"
 
-#: src/muuli_wdr.cpp:997
+#: src/muuli_wdr.cpp:1001
 msgid "Statistics Tree"
 msgstr "Statisztika fa"
 
-#: src/muuli_wdr.cpp:1024
+#: src/muuli_wdr.cpp:1028
 msgid "Username:"
 msgstr "Felhasználó neve:"
 
-#: src/muuli_wdr.cpp:1026
+#: src/muuli_wdr.cpp:1030
 msgid "Userhash:"
 msgstr "Felhasználói hash:"
 
-#: src/muuli_wdr.cpp:1045
+#: src/muuli_wdr.cpp:1049
 msgid "Client software:"
 msgstr "Kliensszoftver:"
 
-#: src/muuli_wdr.cpp:1052
+#: src/muuli_wdr.cpp:1056
 msgid "Client version:"
 msgstr "Kliensverzió:"
 
-#: src/muuli_wdr.cpp:1057 src/ServerWnd.cpp:263
+#: src/muuli_wdr.cpp:1061 src/ServerWnd.cpp:263
 msgid "IP address:"
 msgstr "IP-cím:"
 
-#: src/muuli_wdr.cpp:1064
+#: src/muuli_wdr.cpp:1068
 msgid "User ID:"
 msgstr "Felhasználó ID:"
 
-#: src/muuli_wdr.cpp:1069
+#: src/muuli_wdr.cpp:1073
 msgid "Server IP:"
 msgstr "Kiszolgáló IP:"
 
-#: src/muuli_wdr.cpp:1076
+#: src/muuli_wdr.cpp:1080
 msgid "Server name:"
 msgstr "Kiszolgáló neve:"
 
-#: src/muuli_wdr.cpp:1081
+#: src/muuli_wdr.cpp:1085
 msgid "Obfuscation:"
 msgstr "Zavarás:"
 
-#: src/muuli_wdr.cpp:1088
+#: src/muuli_wdr.cpp:1092
 msgid "Kad:"
 msgstr "Kad:"
 
-#: src/muuli_wdr.cpp:1095
+#: src/muuli_wdr.cpp:1099
 msgid "Transfers to client"
 msgstr "Átvitel a kliensnek"
 
-#: src/muuli_wdr.cpp:1100
+#: src/muuli_wdr.cpp:1104
 msgid "Current request:"
 msgstr "Aktuális kérés:"
 
-#: src/muuli_wdr.cpp:1110
+#: src/muuli_wdr.cpp:1114
 msgid "Average upload rate:"
 msgstr "Átlagos feltöltési arány:"
 
-#: src/muuli_wdr.cpp:1117
+#: src/muuli_wdr.cpp:1121
 msgid "Average download rate:"
 msgstr "Átlagos letöltési arány:"
 
-#: src/muuli_wdr.cpp:1122
+#: src/muuli_wdr.cpp:1126
 msgid "Uploaded (session):"
 msgstr "Feltöltve (ebben a szakaszban):"
 
-#: src/muuli_wdr.cpp:1129
+#: src/muuli_wdr.cpp:1133
 msgid "Downloaded (session):"
 msgstr "Letöltve (ebben a szakaszban):"
 
-#: src/muuli_wdr.cpp:1134
+#: src/muuli_wdr.cpp:1138
 msgid "Uploaded (total):"
 msgstr "Feltöltve (összesen):"
 
-#: src/muuli_wdr.cpp:1141
+#: src/muuli_wdr.cpp:1145
 msgid "Downloaded (total):"
 msgstr "Letöltve (összesen):"
 
-#: src/muuli_wdr.cpp:1148
+#: src/muuli_wdr.cpp:1152
 msgid "Scores"
 msgstr "Eredmények"
 
-#: src/muuli_wdr.cpp:1155
+#: src/muuli_wdr.cpp:1159
 msgid "DL/UP modifier:"
 msgstr "Le/Fel módosító:"
 
-#: src/muuli_wdr.cpp:1162
+#: src/muuli_wdr.cpp:1166
 msgid "Secure ident:"
 msgstr "Biztonsági azonosító:"
 
-#: src/muuli_wdr.cpp:1167
+#: src/muuli_wdr.cpp:1171
 msgid "Queue rank:"
 msgstr "Várólista helyezés:"
 
-#: src/muuli_wdr.cpp:1174
+#: src/muuli_wdr.cpp:1178
 msgid "Queue score:"
 msgstr "Feltöltési várólista pontszám:"
 
-#: src/muuli_wdr.cpp:1198
+#: src/muuli_wdr.cpp:1202
 msgid "Nick"
 msgstr "Becenév"
 
-#: src/muuli_wdr.cpp:1201
+#: src/muuli_wdr.cpp:1205
 msgid "https://amule-org.github.io - the multi-platform Mule"
 msgstr "https://amule-org.github.io - a multi-platform Mule"
 
-#: src/muuli_wdr.cpp:1202
+#: src/muuli_wdr.cpp:1206
 msgid "This is the name that other users will see when connecting to you."
 msgstr ""
 "Ezt a nevet fogja a többi felhasználó látni, amikor kapcsolódnak hozzád."
 
-#: src/muuli_wdr.cpp:1208
+#: src/muuli_wdr.cpp:1212
 msgid "Language: "
 msgstr "Nyelv: "
 
-#: src/muuli_wdr.cpp:1209 src/muuli_wdr.cpp:1256 src/muuli_wdr.cpp:1260
-#: src/muuli_wdr.cpp:1263
+#: src/muuli_wdr.cpp:1213 src/muuli_wdr.cpp:1260 src/muuli_wdr.cpp:1264
+#: src/muuli_wdr.cpp:1267
 msgid "The delay before showing tool-tips."
 msgstr "Késleltetés a tool-tippek előtt."
 
-#: src/muuli_wdr.cpp:1214
+#: src/muuli_wdr.cpp:1218
 msgid "This specifies the language used on controls."
 msgstr "Ez határozza meg a nyelvet, amelyet az irányításhoz használ."
 
-#: src/muuli_wdr.cpp:1217
+#: src/muuli_wdr.cpp:1221
 msgid "Check for new version at startup"
 msgstr "Indításkor új verzió keresése"
 
-#: src/muuli_wdr.cpp:1218
+#: src/muuli_wdr.cpp:1222
 msgid "Enabling this will make aMule check for new version at startup"
 msgstr "Engedélyezve indításnál az aMule új verziót fog keresni."
 
-#: src/muuli_wdr.cpp:1225
+#: src/muuli_wdr.cpp:1229
 msgid "Start aMule automatically when I log in"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1226
+#: src/muuli_wdr.cpp:1230
 msgid ""
 "Registers a per-user autostart entry with the OS so aMule launches at login. "
 "If you move the aMule binary, launch aMule once manually afterwards to "
 "refresh the entry."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1229
+#: src/muuli_wdr.cpp:1233
 msgid "Start minimized"
 msgstr "Indítás minimalizálva"
 
-#: src/muuli_wdr.cpp:1230
+#: src/muuli_wdr.cpp:1234
 msgid "Enabling this makes aMule minimize itself upon start."
 msgstr "Engedélyezve indításnál minimalizálni fogja magát az aMule."
 
-#: src/muuli_wdr.cpp:1233
+#: src/muuli_wdr.cpp:1237
 msgid "Prompt on exit"
 msgstr "Figyelmeztetés kilépéskor"
 
-#: src/muuli_wdr.cpp:1235
+#: src/muuli_wdr.cpp:1239
 msgid "Makes aMule prompt before exiting."
 msgstr "Figyelmeztessen az aMule bezárása előtt."
 
-#: src/muuli_wdr.cpp:1238
+#: src/muuli_wdr.cpp:1242
 msgid "Enable Tray Icon"
 msgstr "Tálca ikon engedélyezése"
 
-#: src/muuli_wdr.cpp:1239
+#: src/muuli_wdr.cpp:1243
 msgid "This Enables/Disables the system tray (or taskbar) icon."
 msgstr "Ez engedélyezi/tiltja a tálca ikont."
 
-#: src/muuli_wdr.cpp:1242
+#: src/muuli_wdr.cpp:1246
 msgid "Hide application window when close button is pressed"
 msgstr "Az alkalmazás ablakának elrejtése a bezárás gomb megnyomásakor"
 
-#: src/muuli_wdr.cpp:1245
+#: src/muuli_wdr.cpp:1249
 msgid "Minimize to Tray Icon"
 msgstr "Minimalizálás a rendszer tálcára"
 
-#: src/muuli_wdr.cpp:1246
+#: src/muuli_wdr.cpp:1250
 msgid ""
 "Enabling this will make aMule minimize to the System Tray, rather than the "
 "taskbar."
@@ -3716,11 +3737,11 @@ msgstr ""
 "Engedélyezve az aMule a rendszer tálcára fogja magát minimalizálni a tálca "
 "helyett."
 
-#: src/muuli_wdr.cpp:1249
+#: src/muuli_wdr.cpp:1253
 msgid "Show notifications when finished downloading"
 msgstr "Értesítések megjelenítése a letöltés befejezésekor"
 
-#: src/muuli_wdr.cpp:1250
+#: src/muuli_wdr.cpp:1254
 msgid ""
 "Enabling this will make aMule to show notifications when finished "
 "downloading."
@@ -3728,19 +3749,19 @@ msgstr ""
 "Ezt engedélyezve az aMule értesítéseket fog megjeleníteni a befejezett "
 "letöltésekről."
 
-#: src/muuli_wdr.cpp:1255
+#: src/muuli_wdr.cpp:1259
 msgid "Tooltip delay time: "
 msgstr "Szóbuborék késési idő: "
 
-#: src/muuli_wdr.cpp:1262
+#: src/muuli_wdr.cpp:1266
 msgid "seconds"
 msgstr "másodperc"
 
-#: src/muuli_wdr.cpp:1266
+#: src/muuli_wdr.cpp:1270
 msgid "Browser Selection"
 msgstr "Böngésző kiválasztása"
 
-#: src/muuli_wdr.cpp:1272
+#: src/muuli_wdr.cpp:1276
 msgid ""
 "Enter your browser name here. Leave this field empty to use the system "
 "default browser."
@@ -3748,78 +3769,78 @@ msgstr ""
 "Írd ide a böngésződ nevét. Hagyd üresen, hogy a rendszer alapértelmezett "
 "böngészőjéhez."
 
-#: src/muuli_wdr.cpp:1275 src/muuli_wdr.cpp:1292 src/muuli_wdr.cpp:1569
-#: src/muuli_wdr.cpp:1581 src/muuli_wdr.cpp:2502
+#: src/muuli_wdr.cpp:1279 src/muuli_wdr.cpp:1296 src/muuli_wdr.cpp:1573
+#: src/muuli_wdr.cpp:1585 src/muuli_wdr.cpp:2515
 #: src/utils/aLinkCreator/src/alcframe.cpp:136
 #: src/utils/wxCas/src/wxcasprefs.cpp:56 src/utils/wxCas/src/wxcasprefs.cpp:131
 msgid "Browse"
 msgstr "Tallóz"
 
-#: src/muuli_wdr.cpp:1279
+#: src/muuli_wdr.cpp:1283
 msgid "Open in new tab if possible"
 msgstr "Megnyitás új fülön, ha lehetséges"
 
-#: src/muuli_wdr.cpp:1281
+#: src/muuli_wdr.cpp:1285
 msgid "Open the web page in a new tab instead of in a new window when possible"
 msgstr "Weboldal megnyitása új fülön új ablak helyett, ha lehetséges"
 
-#: src/muuli_wdr.cpp:1285
+#: src/muuli_wdr.cpp:1289
 msgid "Video Player"
 msgstr "Videólejátszó"
 
-#: src/muuli_wdr.cpp:1312
+#: src/muuli_wdr.cpp:1316
 msgid "Bandwidth limits"
 msgstr "Sávszélesség korlátok"
 
-#: src/muuli_wdr.cpp:1326
+#: src/muuli_wdr.cpp:1330
 msgid "Upload"
 msgstr "Feltöltés"
 
-#: src/muuli_wdr.cpp:1334
+#: src/muuli_wdr.cpp:1338
 msgid "Slot Allocation"
 msgstr "Slot kiosztás"
 
-#: src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1347
 msgid "Ports"
 msgstr "Portok"
 
-#: src/muuli_wdr.cpp:1349
+#: src/muuli_wdr.cpp:1353
 msgid "Standard TCP Port "
 msgstr "Szabvány TCP port "
 
-#: src/muuli_wdr.cpp:1353
+#: src/muuli_wdr.cpp:1357
 msgid "This is the standard eD2k port and cannot be disabled."
 msgstr "Ez a szabvány eD2k port és nem lehet letiltani."
 
-#: src/muuli_wdr.cpp:1356
+#: src/muuli_wdr.cpp:1360
 msgid "UDP port for server requests (TCP+3):"
 msgstr "UDP port a kiszolgáló kérésekhez (TCP+3):"
 
-#: src/muuli_wdr.cpp:1358
+#: src/muuli_wdr.cpp:1362
 msgid "4665"
 msgstr "4665"
 
-#: src/muuli_wdr.cpp:1361
+#: src/muuli_wdr.cpp:1365
 msgid "Extended UDP port (Kad / global search) "
 msgstr "Bővített UDP port (Kad / globális keresés) "
 
-#: src/muuli_wdr.cpp:1365
+#: src/muuli_wdr.cpp:1369
 msgid "This UDP port is used for extended eD2k requests and Kad network"
 msgstr "Ezt az UDP portot a bővített eD2k kérések és a Kad hálózat használja"
 
-#: src/muuli_wdr.cpp:1368
+#: src/muuli_wdr.cpp:1372
 msgid "Enable UPnP for router port forwarding"
 msgstr "UPnP engedélyezése a router port továbbításhoz"
 
-#: src/muuli_wdr.cpp:1372
+#: src/muuli_wdr.cpp:1376
 msgid "UPnP TCP Port (Optional):"
 msgstr "UPnP TCP port (nem kötelező):"
 
-#: src/muuli_wdr.cpp:1382
+#: src/muuli_wdr.cpp:1386
 msgid "Bind local address to IP (empty for any):"
 msgstr "Lokális cím IP-hez csatolása (mindet ha üres):"
 
-#: src/muuli_wdr.cpp:1385
+#: src/muuli_wdr.cpp:1389
 msgid ""
 "Advanced users only: If you have multiple network interfaces, enter the "
 "address of the interface to which aMule should be bound."
@@ -3827,115 +3848,115 @@ msgstr ""
 "Csak haladó felhasználóknak: Ha több hálózati kártyád van, írd ide a címet, "
 "amelyhez az aMule kötve legyen."
 
-#: src/muuli_wdr.cpp:1391
+#: src/muuli_wdr.cpp:1395
 msgid "Max sources per downloading file:"
 msgstr "Max források letöltési fájlonként:"
 
-#: src/muuli_wdr.cpp:1395
+#: src/muuli_wdr.cpp:1399
 msgid "Max simultaneous connections:"
 msgstr "Max egyidejű kapcsolatok:"
 
-#: src/muuli_wdr.cpp:1405
+#: src/muuli_wdr.cpp:1409
 msgid "Kademlia"
 msgstr "Kademlia"
 
-#: src/muuli_wdr.cpp:1408 src/muuli_wdr.cpp:2768
+#: src/muuli_wdr.cpp:1412 src/muuli_wdr.cpp:2781
 msgid "ED2K"
 msgstr "ED2K"
 
-#: src/muuli_wdr.cpp:1415
+#: src/muuli_wdr.cpp:1419
 msgid "Autoconnect on startup"
 msgstr "Automatikus kapcsolódás induláskor"
 
-#: src/muuli_wdr.cpp:1418
+#: src/muuli_wdr.cpp:1422
 msgid "Reconnect on loss"
 msgstr "Kapcsolódás megismétlése megszakadt kapcsolat esetén"
 
-#: src/muuli_wdr.cpp:1440
+#: src/muuli_wdr.cpp:1444
 msgid "Remove dead server after"
 msgstr "Halott kiszolgálók eltávolítása"
 
-#: src/muuli_wdr.cpp:1444
+#: src/muuli_wdr.cpp:1448
 msgid "retries"
 msgstr "próbálkozás után"
 
-#: src/muuli_wdr.cpp:1449
+#: src/muuli_wdr.cpp:1453
 msgid "Auto-update server list at startup"
 msgstr "Kiszolgáló lista automatikus frissítése indításkor"
 
-#: src/muuli_wdr.cpp:1452
+#: src/muuli_wdr.cpp:1456
 msgid "List"
 msgstr "Lista"
 
-#: src/muuli_wdr.cpp:1455
+#: src/muuli_wdr.cpp:1459
 msgid "Update server list when connecting to a server"
 msgstr "Kiszolgáló lista frissítése kiszolgálóhoz való kapcsolódáskor"
 
-#: src/muuli_wdr.cpp:1458
+#: src/muuli_wdr.cpp:1462
 msgid "Update server list when a client connects"
 msgstr "Kiszolgáló lista frissítése amikor egy ügyfél kapcsolódik"
 
-#: src/muuli_wdr.cpp:1461
+#: src/muuli_wdr.cpp:1465
 msgid "Use priority system"
 msgstr "Prioritási rendszer használata"
 
-#: src/muuli_wdr.cpp:1465
+#: src/muuli_wdr.cpp:1469
 msgid "Use smart LowID check on connect"
 msgstr "Intelligens LowID ellenőrzés használata kapcsolódáskor"
 
-#: src/muuli_wdr.cpp:1469
+#: src/muuli_wdr.cpp:1473
 msgid "Safe connect"
 msgstr "Biztonságos kapcsolódás"
 
-#: src/muuli_wdr.cpp:1473
+#: src/muuli_wdr.cpp:1477
 msgid "Autoconnect to servers in static list only"
 msgstr "Automatikus kapcsolódás kizárólag az állandó kiszolgálókhoz"
 
-#: src/muuli_wdr.cpp:1476
+#: src/muuli_wdr.cpp:1480
 msgid "Set manually added servers to High Priority"
 msgstr "A kézileg hozzáadott kiszolgálók Magas Prioritással történő felvétele"
 
-#: src/muuli_wdr.cpp:1494
+#: src/muuli_wdr.cpp:1498
 msgid "Intelligent Corruption Handling (I.C.H.)"
 msgstr "Intelligens Sérülés Kezelő (I.S.K.)"
 
-#: src/muuli_wdr.cpp:1497
+#: src/muuli_wdr.cpp:1501
 msgid "Enable"
 msgstr "Engedélyezés"
 
-#: src/muuli_wdr.cpp:1500
+#: src/muuli_wdr.cpp:1504
 msgid "Advanced I.C.H. trusts every hash (not recommended)"
 msgstr "Feljett I.S.K. megbízzon minden hash-ben (nem ajánlott)"
 
-#: src/muuli_wdr.cpp:1507
+#: src/muuli_wdr.cpp:1511
 msgid "Add files to download in pause mode"
 msgstr "Fájlok felvétele szüneteltetett módban"
 
-#: src/muuli_wdr.cpp:1509
+#: src/muuli_wdr.cpp:1513
 msgid "Add files to download with auto priority"
 msgstr "Új letöltések felvétele automatikus prioritással"
 
-#: src/muuli_wdr.cpp:1512
+#: src/muuli_wdr.cpp:1516
 msgid "Try to download first and last chunks first"
 msgstr "Előszőr az első és utolsó adatelemet próbálja meg letölteni"
 
-#: src/muuli_wdr.cpp:1515
+#: src/muuli_wdr.cpp:1519
 msgid "Start next paused file when a file completes"
 msgstr "Következő szüneteltetett fájl indítása amikor egy letöltés befejeződik"
 
-#: src/muuli_wdr.cpp:1518
+#: src/muuli_wdr.cpp:1522
 msgid "From the same category"
 msgstr "Ugyanabból a kategóriából"
 
-#: src/muuli_wdr.cpp:1520
+#: src/muuli_wdr.cpp:1524
 msgid "In alphabetic order"
 msgstr "Betűrendi sorrendben"
 
-#: src/muuli_wdr.cpp:1522
+#: src/muuli_wdr.cpp:1526
 msgid "Preallocate disk space for new files"
 msgstr "Lemezterület helyfogalalás az új fájloknak"
 
-#: src/muuli_wdr.cpp:1523
+#: src/muuli_wdr.cpp:1527
 msgid ""
 "For new files preallocates disk space for the whole file, thus reduces "
 "fragmentation"
@@ -3943,37 +3964,37 @@ msgstr ""
 "Az új fájlok számára előre lefoglalja a lemezterületet, így csökkentve a "
 "töredezettséget"
 
-#: src/muuli_wdr.cpp:1528
+#: src/muuli_wdr.cpp:1532
 msgid "Stop downloads when free disk space reaches "
 msgstr "Letöltések megállítása amikor a szabad hely kevesebb mint "
 
-#: src/muuli_wdr.cpp:1529
+#: src/muuli_wdr.cpp:1533
 msgid "Select this if you want aMule to check your disk space"
 msgstr ""
 "Jelöld be, ha azt szeretnéd, hogy az aMule ellenőrizze a szabad "
 "lemezterületet"
 
-#: src/muuli_wdr.cpp:1533
+#: src/muuli_wdr.cpp:1537
 msgid "Enter here the min disk space desired."
 msgstr "Add meg a kívánt min. szabad lemezterületet."
 
-#: src/muuli_wdr.cpp:1539
+#: src/muuli_wdr.cpp:1543
 msgid "Save 10 sources on rare files (< 20 sources)"
 msgstr "Mentsen el 10 forrást ritka fájloknál (< 20 forrás)"
 
-#: src/muuli_wdr.cpp:1543 src/Statistics.cpp:785
+#: src/muuli_wdr.cpp:1547 src/Statistics.cpp:785
 msgid "Uploads"
 msgstr "Feltöltések"
 
-#: src/muuli_wdr.cpp:1546
+#: src/muuli_wdr.cpp:1550
 msgid "Add new shared files with auto priority"
 msgstr "Új megosztott fájl felvétele automatikus prioritással"
 
-#: src/muuli_wdr.cpp:1563
+#: src/muuli_wdr.cpp:1567
 msgid "Destination folder for downloads"
 msgstr "Célkönyvtár a letöltéseknek"
 
-#: src/muuli_wdr.cpp:1567
+#: src/muuli_wdr.cpp:1571
 msgid ""
 "Completed downloads are stored here. All files in this folder are "
 "automatically shared with other peers.\n"
@@ -3981,269 +4002,269 @@ msgid ""
 "aMule-only sub-folder."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1570
+#: src/muuli_wdr.cpp:1574
 msgid ""
 "Pick the folder where completed downloads will be stored. All files in that "
 "folder will be shared with other peers."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1574
+#: src/muuli_wdr.cpp:1578
 msgid "(All files in this folder are shared with other peers)"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1576
+#: src/muuli_wdr.cpp:1580
 msgid "Folder for temporary download files"
 msgstr "Könyvtár az ideiglenes letöltési fájloknak"
 
-#: src/muuli_wdr.cpp:1584
+#: src/muuli_wdr.cpp:1588
 msgid "Shared folders"
 msgstr "Megosztott mappák"
 
-#: src/muuli_wdr.cpp:1587
+#: src/muuli_wdr.cpp:1591
 msgid "(Right click on folder icon for recursive share)"
 msgstr "(Jobb klikk az mappa ikonra az összes alatta levő mappát is megosztja)"
 
-#: src/muuli_wdr.cpp:1593
+#: src/muuli_wdr.cpp:1597
 msgid "Share hidden files"
 msgstr "Rejtett fájlok megosztása"
 
-#: src/muuli_wdr.cpp:1599
+#: src/muuli_wdr.cpp:1603
 msgid "Automatically rescan shared folders for changes"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1605
+#: src/muuli_wdr.cpp:1609
 msgid "Follow symbolic links in shared folders"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1624
+#: src/muuli_wdr.cpp:1628
 msgid "Graphs"
 msgstr "Grafikonok"
 
-#: src/muuli_wdr.cpp:1627 src/muuli_wdr.cpp:1689
+#: src/muuli_wdr.cpp:1631 src/muuli_wdr.cpp:1693
 msgid "Update delay : 5 secs"
 msgstr "Frissítés késleltetés: 5 mp"
 
-#: src/muuli_wdr.cpp:1631
+#: src/muuli_wdr.cpp:1635
 msgid "Time for average graph: 100 mins"
 msgstr "Grafikon átlagos ideje: 100 perc"
 
-#: src/muuli_wdr.cpp:1635
+#: src/muuli_wdr.cpp:1639
 msgid "Connections Graph Scale: 100 "
 msgstr "Kapcsolatok grafikon skálája: 100 "
 
-#: src/muuli_wdr.cpp:1642
+#: src/muuli_wdr.cpp:1646
 msgid "Download graph scale:"
 msgstr "Letöltési grafikon méretaránya:"
 
-#: src/muuli_wdr.cpp:1650
+#: src/muuli_wdr.cpp:1654
 msgid "Upload graph scale:"
 msgstr "Feltöltési grafikon méretaránya:"
 
-#: src/muuli_wdr.cpp:1660
+#: src/muuli_wdr.cpp:1664
 #, fuzzy
 msgid "Colors: "
 msgstr "Színek: "
 
-#: src/muuli_wdr.cpp:1664
+#: src/muuli_wdr.cpp:1668
 msgid "Background"
 msgstr "Háttér"
 
-#: src/muuli_wdr.cpp:1665
+#: src/muuli_wdr.cpp:1669
 msgid "Grid"
 msgstr "Rács"
 
-#: src/muuli_wdr.cpp:1666
+#: src/muuli_wdr.cpp:1670
 msgid "Download current"
 msgstr "Aktuális letöltés"
 
-#: src/muuli_wdr.cpp:1667
+#: src/muuli_wdr.cpp:1671
 msgid "Download running average"
 msgstr "Letöltési futás átlaga"
 
-#: src/muuli_wdr.cpp:1668
+#: src/muuli_wdr.cpp:1672
 msgid "Download session average"
 msgstr "Letöltési folyamatok átlaga"
 
-#: src/muuli_wdr.cpp:1669
+#: src/muuli_wdr.cpp:1673
 msgid "Upload current"
 msgstr "Aktuális feltöltés"
 
-#: src/muuli_wdr.cpp:1670
+#: src/muuli_wdr.cpp:1674
 msgid "Upload running average"
 msgstr "Feltöltési futás átlaga"
 
-#: src/muuli_wdr.cpp:1671
+#: src/muuli_wdr.cpp:1675
 msgid "Upload session average"
 msgstr "Feltöltési folyamatok átlaga"
 
-#: src/muuli_wdr.cpp:1672
+#: src/muuli_wdr.cpp:1676
 msgid "Active connections"
 msgstr "Aktív kapcsolatok"
 
-#: src/muuli_wdr.cpp:1675
+#: src/muuli_wdr.cpp:1679
 #, fuzzy
 msgid "Systray Icon Speed Bar"
 msgstr "Sebességmérő a rendszertálcán"
 
-#: src/muuli_wdr.cpp:1676
+#: src/muuli_wdr.cpp:1680
 msgid "Kad-nodes current"
 msgstr "Kad-csomópontok aktuális"
 
-#: src/muuli_wdr.cpp:1677
+#: src/muuli_wdr.cpp:1681
 msgid "Kad-nodes running"
 msgstr "Kad-csomópontok futó"
 
-#: src/muuli_wdr.cpp:1678
+#: src/muuli_wdr.cpp:1682
 msgid "Kad-nodes session"
 msgstr "Kad-csomópontok folyamat"
 
-#: src/muuli_wdr.cpp:1682 src/muuli_wdr.cpp:2062
+#: src/muuli_wdr.cpp:1686 src/muuli_wdr.cpp:2075
 msgid "Select"
 msgstr "Kiválaszt"
 
-#: src/muuli_wdr.cpp:1686
+#: src/muuli_wdr.cpp:1690
 msgid "Tree"
 msgstr "Fa"
 
-#: src/muuli_wdr.cpp:1696
+#: src/muuli_wdr.cpp:1700
 msgid "Number of Client Versions shown (0=unlimited)"
 msgstr "Megjelenített ügyfél verziók száma (0=mind)"
 
-#: src/muuli_wdr.cpp:1721
+#: src/muuli_wdr.cpp:1725
 msgid "!!! WARNING !!!"
 msgstr "!!! FIGYELEM !!!"
 
-#: src/muuli_wdr.cpp:1733
+#: src/muuli_wdr.cpp:1737
 msgid "Max new connections / 5 secs"
 msgstr "Max új kapcsolat / 5 mp"
 
-#: src/muuli_wdr.cpp:1738
+#: src/muuli_wdr.cpp:1742
 msgid "File Buffer Size: 240000 bytes"
 msgstr "Fájl buffer méret: 240000 bájt"
 
-#: src/muuli_wdr.cpp:1742
+#: src/muuli_wdr.cpp:1746
 msgid "Upload Queue Size: 5000 clients"
 msgstr "Feltöltők várólistájának nagysága: 5000 kliens"
 
-#: src/muuli_wdr.cpp:1746
+#: src/muuli_wdr.cpp:1750
 msgid "Server connection refresh interval: Disable"
 msgstr "Kiszolgáló kapcsolat frissítési gyakorisága: Tiltva"
 
-#: src/muuli_wdr.cpp:1750
+#: src/muuli_wdr.cpp:1754
 msgid "Disable computer's timed standby mode"
 msgstr "Számítógép időzített készenléti állapotának hatástalanítása"
 
-#: src/muuli_wdr.cpp:1769
+#: src/muuli_wdr.cpp:1773
 msgid "Skin to use: "
 msgstr "Használt felület: "
 
-#: src/muuli_wdr.cpp:1781
+#: src/muuli_wdr.cpp:1785
 #, fuzzy
 msgid "Colour scheme: "
 msgstr "Színek: "
 
-#: src/muuli_wdr.cpp:1788 src/utils/wxCas/src/wxcasframe.cpp:142
+#: src/muuli_wdr.cpp:1792 src/utils/wxCas/src/wxcasframe.cpp:142
 msgid "System"
 msgstr "Rendszer"
 
-#: src/muuli_wdr.cpp:1789
+#: src/muuli_wdr.cpp:1793
 msgid "Light"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1790
+#: src/muuli_wdr.cpp:1794
 msgid "Dark"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1793
+#: src/muuli_wdr.cpp:1806
 msgid ""
 "Menus and some native controls keep the system colours; the lists, panels "
 "and graphs follow this setting."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1796
+#: src/muuli_wdr.cpp:1809
 msgid "Show \"Fast eD2k Links Handler\" in every window."
 msgstr "A \"Gyors eD2k hivatkozás kezelő\" mutatása minden ablakban."
 
-#: src/muuli_wdr.cpp:1799
+#: src/muuli_wdr.cpp:1812
 msgid "Show extended info on categories tabs"
 msgstr "Kibővített infók megjelenítése a kategória füleken"
 
-#: src/muuli_wdr.cpp:1802
+#: src/muuli_wdr.cpp:1815
 msgid "Show application version on title"
 msgstr "Az alkalmazás verziójának megjelenítése a címsorban"
 
-#: src/muuli_wdr.cpp:1804
+#: src/muuli_wdr.cpp:1817
 msgid "Show transfer rates on title"
 msgstr "Átviteli ráták megjelenítése a címsorban"
 
-#: src/muuli_wdr.cpp:1806
+#: src/muuli_wdr.cpp:1819
 msgid "Before application name"
 msgstr "Az alkalmazás neve előtt"
 
-#: src/muuli_wdr.cpp:1808
+#: src/muuli_wdr.cpp:1821
 msgid "After application name"
 msgstr "Az alkalmazás neve után"
 
-#: src/muuli_wdr.cpp:1811
+#: src/muuli_wdr.cpp:1824
 msgid "Show overhead bandwidth"
 msgstr "Többletterhelés sávszélességének mutatása"
 
-#: src/muuli_wdr.cpp:1815
+#: src/muuli_wdr.cpp:1828
 msgid "Vertical toolbar orientation"
 msgstr "Függőleges eszköztár elrendezés"
 
-#: src/muuli_wdr.cpp:1822
+#: src/muuli_wdr.cpp:1835
 #, fuzzy
 msgid "Show a flag for clients"
 msgstr "Kliensek országzászlajainak megjelenítése"
 
-#: src/muuli_wdr.cpp:1823
+#: src/muuli_wdr.cpp:1836
 msgid ""
 "Every peer flies the same colours. There is no country lookup in this build."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1825
+#: src/muuli_wdr.cpp:1838
 msgid "Download Queue Files"
 msgstr "Letöltendő fájlok várakozási sora"
 
-#: src/muuli_wdr.cpp:1828
+#: src/muuli_wdr.cpp:1841
 msgid "Show progress percentage"
 msgstr "Százalékos arány mutatása"
 
-#: src/muuli_wdr.cpp:1834
+#: src/muuli_wdr.cpp:1847
 msgid "Show progress bar"
 msgstr "Folyamatjelző csík mutatása"
 
-#: src/muuli_wdr.cpp:1837
+#: src/muuli_wdr.cpp:1850
 msgid "Flat"
 msgstr "Lapos"
 
-#: src/muuli_wdr.cpp:1841
+#: src/muuli_wdr.cpp:1854
 msgid "Round"
 msgstr "Gömbölyű"
 
-#: src/muuli_wdr.cpp:1844
+#: src/muuli_wdr.cpp:1857
 msgid "Auto-sort files (high CPU)"
 msgstr "Fájlok automatikus rendezése (erős CPU)"
 
-#: src/muuli_wdr.cpp:1846
+#: src/muuli_wdr.cpp:1859
 msgid "aMule will sort the columns in your download list automatically"
 msgstr ""
 "Az aMule automatikusan rendezni fogja az oszlopokat a letöltési listádban"
 
-#: src/muuli_wdr.cpp:1863
+#: src/muuli_wdr.cpp:1876
 msgid "External Connection Parameters"
 msgstr "Külső kapcsolatok jellemzői"
 
-#: src/muuli_wdr.cpp:1866
+#: src/muuli_wdr.cpp:1879
 msgid "Accept external connections"
 msgstr "Külső kapcsolat elfogadása"
 
-#: src/muuli_wdr.cpp:1873
+#: src/muuli_wdr.cpp:1886
 msgid "IP of the listening interface:"
 msgstr "Hallgató interfész IP-je:"
 
-#: src/muuli_wdr.cpp:1876
+#: src/muuli_wdr.cpp:1889
 msgid ""
 "Enter here a valid ip in the a.b.c.d format for the listening EC interface. "
 "An empty field or 0.0.0.0 will mean any interface."
@@ -4251,115 +4272,115 @@ msgstr ""
 "Adjon meg itt egy érvényes IP címet a.b.c.d formában az EC hallgató "
 "interfésznek. Üres mező vagy 0.0.0.0 jelentése: bármelyik interfész."
 
-#: src/muuli_wdr.cpp:1882 src/muuli_wdr.cpp:1928
+#: src/muuli_wdr.cpp:1895 src/muuli_wdr.cpp:1941
 msgid "TCP port:"
 msgstr "TCP port:"
 
-#: src/muuli_wdr.cpp:1888
+#: src/muuli_wdr.cpp:1901
 msgid "Enable UPnP port forwarding on the EC port"
 msgstr "UPnP port továbbítás engedélyezése az EC porton"
 
-#: src/muuli_wdr.cpp:1892 src/muuli_wdr.cpp:2640
+#: src/muuli_wdr.cpp:1905 src/muuli_wdr.cpp:2653
 #: src/utils/wxCas/src/wxcasprefs.cpp:188
 msgid "Password"
 msgstr "Jelszó"
 
-#: src/muuli_wdr.cpp:1898
+#: src/muuli_wdr.cpp:1911
 msgid "Web server parameters"
 msgstr "Web kiszolgáló paraméterek"
 
-#: src/muuli_wdr.cpp:1901
+#: src/muuli_wdr.cpp:1914
 msgid "Run webserver on startup"
 msgstr "Webkiszolgáló indítása induláskor"
 
-#: src/muuli_wdr.cpp:1907
+#: src/muuli_wdr.cpp:1920
 msgid "Web template"
 msgstr "Web minta"
 
-#: src/muuli_wdr.cpp:1912
+#: src/muuli_wdr.cpp:1925
 msgid "Full rights password"
 msgstr "Admin jelszó"
 
-#: src/muuli_wdr.cpp:1916
+#: src/muuli_wdr.cpp:1929
 msgid "Enable Low rights User"
 msgstr "Vendég felhasználó engedélyezése"
 
-#: src/muuli_wdr.cpp:1921
+#: src/muuli_wdr.cpp:1934
 msgid "Low rights password"
 msgstr "Vendég jelszó"
 
-#: src/muuli_wdr.cpp:1935
+#: src/muuli_wdr.cpp:1948
 msgid "Enable UPnP port forwarding of the web server port"
 msgstr "A web kiszolgáló port UPnP továbbításának engedélyezése"
 
-#: src/muuli_wdr.cpp:1940
+#: src/muuli_wdr.cpp:1953
 msgid "Web server UPnP TCP port (Optional)"
 msgstr "Web szerver UPnP TCP port (nem kötelező)"
 
-#: src/muuli_wdr.cpp:1948
+#: src/muuli_wdr.cpp:1961
 msgid "Page Refresh Time (in secs)"
 msgstr "Oldal frissítésének időzítése (mp múlva)"
 
-#: src/muuli_wdr.cpp:1955
+#: src/muuli_wdr.cpp:1968
 msgid "Enable Gzip compression"
 msgstr "Gzip tömörítés engedélyezése"
 
-#: src/muuli_wdr.cpp:1986 src/muuli_wdr.cpp:2069 src/ServerWnd.cpp:232
+#: src/muuli_wdr.cpp:1999 src/muuli_wdr.cpp:2082 src/ServerWnd.cpp:232
 #: src/ServerWnd.cpp:237
 msgid "OK"
 msgstr "OK"
 
-#: src/muuli_wdr.cpp:1988
+#: src/muuli_wdr.cpp:2001
 msgid "Click here to apply any changes made to the preferences."
 msgstr "Kattints ide a beállítási módosítások alkalmazásához."
 
-#: src/muuli_wdr.cpp:1991
+#: src/muuli_wdr.cpp:2004
 msgid "Reset any changes made to the preferences."
 msgstr "Beállítási módosítások figyelmen kívül hagyása."
 
-#: src/muuli_wdr.cpp:2013
+#: src/muuli_wdr.cpp:2026
 msgid "Title :"
 msgstr "Cím :"
 
-#: src/muuli_wdr.cpp:2020
+#: src/muuli_wdr.cpp:2033
 msgid "Comment :"
 msgstr "Megjegyzés:"
 
-#: src/muuli_wdr.cpp:2027
+#: src/muuli_wdr.cpp:2040
 msgid "Incoming Dir :"
 msgstr "Bejövő Mappa :"
 
-#: src/muuli_wdr.cpp:2036
+#: src/muuli_wdr.cpp:2049
 msgid "Change priority for new assigned files :"
 msgstr "Újonnan hozzárendelt fájlok prioritásának változtatása :"
 
-#: src/muuli_wdr.cpp:2040
+#: src/muuli_wdr.cpp:2053
 msgid "Don't change"
 msgstr "Ne változzon"
 
-#: src/muuli_wdr.cpp:2052
+#: src/muuli_wdr.cpp:2065
 msgid "Select color for this Category (currently selected) :"
 msgstr "Válassz színt ehhez a kategóriához (jelenleg kiválasztva) :"
 
-#: src/muuli_wdr.cpp:2117 src/muuli_wdr.cpp:2139
+#: src/muuli_wdr.cpp:2130 src/muuli_wdr.cpp:2152
 #: src/utils/wxCas/src/wxcasframe.cpp:133
 #: src/utils/wxCas/src/wxcasframe.cpp:137
 msgid "Reset"
 msgstr "Töröl"
 
-#: src/muuli_wdr.cpp:2118 src/muuli_wdr.cpp:2140
+#: src/muuli_wdr.cpp:2131 src/muuli_wdr.cpp:2153
 msgid "Click this button to reset the log."
 msgstr "Kattints erre a gombra a logfájl visszaállításához."
 
-#: src/muuli_wdr.cpp:2160
+#: src/muuli_wdr.cpp:2173
 msgid "Click on this button to update the servers list from URL ..."
 msgstr "Kattints erre a gombra a kiszolgálólista frissítéséhez  ..."
 
-#: src/muuli_wdr.cpp:2164
+#: src/muuli_wdr.cpp:2177
 msgid "Server list"
 msgstr "Kiszolgálók listája"
 
-#: src/muuli_wdr.cpp:2168
+#: src/muuli_wdr.cpp:2181
 msgid ""
 "Enter the url to a server.met file here and press the button to the left to "
 "update the list of known servers."
@@ -4367,55 +4388,55 @@ msgstr ""
 "Adj meg egy címet a server.met fájlhoz és nyomd meg a baloldali gombot az "
 "ismert kiszolgálók listájának frissítéséhez."
 
-#: src/muuli_wdr.cpp:2173
+#: src/muuli_wdr.cpp:2186
 msgid "Add server manually: Name"
 msgstr "Kiszolgáló hozzáadása kézzel: Név"
 
-#: src/muuli_wdr.cpp:2176
+#: src/muuli_wdr.cpp:2189
 msgid "Enter the name of the new server here"
 msgstr "Add meg az új kiszolgáló nevét"
 
-#: src/muuli_wdr.cpp:2178 src/ServerWnd.cpp:188
+#: src/muuli_wdr.cpp:2191 src/ServerWnd.cpp:188
 msgid "IP:Port"
 msgstr "IP:Port"
 
-#: src/muuli_wdr.cpp:2181
+#: src/muuli_wdr.cpp:2194
 msgid "Enter the IP of the server here, using the x.x.x.x format."
 msgstr "Itt add meg a kiszolgálók IP-jét, használd az x.x.x.x formát."
 
-#: src/muuli_wdr.cpp:2187
+#: src/muuli_wdr.cpp:2200
 msgid "Enter the port of the server here."
 msgstr "Add meg a kiszolgáló portját."
 
-#: src/muuli_wdr.cpp:2190
+#: src/muuli_wdr.cpp:2203
 msgid "Add manually a server (fill fields to the left before) ..."
 msgstr "Kiszolgáló felvétel kézzel (töltsd ki a baloldali mezőket először) ..."
 
-#: src/muuli_wdr.cpp:2219
+#: src/muuli_wdr.cpp:2232
 msgid "aMule Log"
 msgstr "aMule Napló"
 
-#: src/muuli_wdr.cpp:2223
+#: src/muuli_wdr.cpp:2236
 msgid "Server Info"
 msgstr "Kiszolgáló Infó"
 
-#: src/muuli_wdr.cpp:2227
+#: src/muuli_wdr.cpp:2240
 msgid "ED2K Info"
 msgstr "ED2K infó"
 
-#: src/muuli_wdr.cpp:2231
+#: src/muuli_wdr.cpp:2244
 msgid "Kad Info"
 msgstr "Kad infó"
 
-#: src/muuli_wdr.cpp:2259
+#: src/muuli_wdr.cpp:2272
 msgid "Click on this button to update the nodes list from URL ..."
 msgstr "Kattints erre a gombra a csomópont-lista frissítéséhez URL-ből ..."
 
-#: src/muuli_wdr.cpp:2263
+#: src/muuli_wdr.cpp:2276
 msgid "Nodes (0)"
 msgstr "Csomópontok (0)"
 
-#: src/muuli_wdr.cpp:2267
+#: src/muuli_wdr.cpp:2280
 msgid ""
 "Enter the url to a nodes.dat file here and press the button to the left to "
 "update the list of known nodes."
@@ -4423,39 +4444,39 @@ msgstr ""
 "Adj meg egy címet a nodes.dat fájlhoz és nyomd meg a baloldali gombot az "
 "ismert csomópontok listájának frissítéséhez."
 
-#: src/muuli_wdr.cpp:2270
+#: src/muuli_wdr.cpp:2283
 msgid "Nodes stats"
 msgstr "Csomópont statisztikák"
 
-#: src/muuli_wdr.cpp:2310
+#: src/muuli_wdr.cpp:2323
 msgid "Bootstrap"
 msgstr "Rendszerbetöltés"
 
-#: src/muuli_wdr.cpp:2313
+#: src/muuli_wdr.cpp:2326
 msgid "New node"
 msgstr "Új csomópont (node)"
 
-#: src/muuli_wdr.cpp:2318
+#: src/muuli_wdr.cpp:2331
 msgid "IP:"
 msgstr "IP:"
 
-#: src/muuli_wdr.cpp:2338
+#: src/muuli_wdr.cpp:2351
 msgid "Port:"
 msgstr "Port:"
 
-#: src/muuli_wdr.cpp:2349
+#: src/muuli_wdr.cpp:2362
 msgid "Bootstrap from known clients"
 msgstr "Indítás ismert kliensektől"
 
-#: src/muuli_wdr.cpp:2352
+#: src/muuli_wdr.cpp:2365
 msgid "Disconnect Kad"
 msgstr "Leválasztás a Kad-ról"
 
-#: src/muuli_wdr.cpp:2386
+#: src/muuli_wdr.cpp:2399
 msgid "Use Secure User Identification"
 msgstr "Biztonságos azonosítás használata"
 
-#: src/muuli_wdr.cpp:2388
+#: src/muuli_wdr.cpp:2401
 msgid ""
 "It is recommended to enable this option. You will not receive credits if SUI "
 "is not enabled."
@@ -4463,15 +4484,15 @@ msgstr ""
 "Ajánlott ezt az opciót engedélyezni. Nem fogsz kreditet kapni, ha nincs "
 "engedélyezve."
 
-#: src/muuli_wdr.cpp:2390
+#: src/muuli_wdr.cpp:2403
 msgid "Protocol Obfuscation"
 msgstr "Protokoll zavarás"
 
-#: src/muuli_wdr.cpp:2393
+#: src/muuli_wdr.cpp:2406
 msgid "Support Protocol Obfuscation"
 msgstr "Protokoll zavarás támogatása"
 
-#: src/muuli_wdr.cpp:2395
+#: src/muuli_wdr.cpp:2408
 msgid ""
 "This option enabled Protocol Obfuscation, and makes aMule accept obfuscated "
 "connections from other clients."
@@ -4479,11 +4500,11 @@ msgstr ""
 "Ez az opció engedélyezi a protokoll zavarást, és az aMule elfogad zavart "
 "kapcsolatokat más ügyfelektől."
 
-#: src/muuli_wdr.cpp:2397
+#: src/muuli_wdr.cpp:2410
 msgid "Use obfuscation for outgoing connections"
 msgstr "Kimenő kapcsolatok zavarása"
 
-#: src/muuli_wdr.cpp:2399
+#: src/muuli_wdr.cpp:2412
 msgid ""
 "This option makes aMule use Protocol Obfuscation when connecting other "
 "clients/servers."
@@ -4491,11 +4512,11 @@ msgstr ""
 "Ez az opció engedélyezi a protokoll zavarást, amikor más ügyfelekhez/"
 "kiszolgálókhoz kapcsolódik az aMule."
 
-#: src/muuli_wdr.cpp:2401
+#: src/muuli_wdr.cpp:2414
 msgid "Accept only obfuscated connections"
 msgstr "Csak zavart kapcsolatok elfogadása"
 
-#: src/muuli_wdr.cpp:2402
+#: src/muuli_wdr.cpp:2415
 msgid ""
 "This option makes aMule only accept obfuscated connections. You will have "
 "less sources, but all your traffic will be obfuscated"
@@ -4503,80 +4524,80 @@ msgstr ""
 "Ezen opció hatására az aMule csak zavart kapcsolatokat fog elfogadni. "
 "Kevesebb forrásod lesz, de a teljes forgalom zavart lesz"
 
-#: src/muuli_wdr.cpp:2407
+#: src/muuli_wdr.cpp:2420
 msgid "Everybody"
 msgstr "Mindenki"
 
-#: src/muuli_wdr.cpp:2409
+#: src/muuli_wdr.cpp:2422
 msgid "No one"
 msgstr "Senki"
 
-#: src/muuli_wdr.cpp:2411
+#: src/muuli_wdr.cpp:2424
 msgid "Who can see my shared files:"
 msgstr "Ki láthatja a megosztott fájljaimat:"
 
-#: src/muuli_wdr.cpp:2412
+#: src/muuli_wdr.cpp:2425
 msgid "Select who can request to view a list of your shared files."
 msgstr "Válaszd ki, hogy kik kérdezhetik le megosztott fájlaid listáját."
 
-#: src/muuli_wdr.cpp:2414
+#: src/muuli_wdr.cpp:2427
 msgid "IP-Filtering"
 msgstr "IP-szűrés"
 
-#: src/muuli_wdr.cpp:2421
+#: src/muuli_wdr.cpp:2434
 msgid "Filter clients"
 msgstr "Kliensek szűrése"
 
-#: src/muuli_wdr.cpp:2423
+#: src/muuli_wdr.cpp:2436
 msgid ""
 "Enable filtering of the client IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "A ~/.aMule/ipfilter.dat állományban IP-jű kliensek szűrésének engedélyezése."
 
-#: src/muuli_wdr.cpp:2425
+#: src/muuli_wdr.cpp:2438
 msgid "Filter servers"
 msgstr "Kiszolgálók szűrése"
 
-#: src/muuli_wdr.cpp:2427
+#: src/muuli_wdr.cpp:2440
 msgid ""
 "Enable filtering of the server IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "A ~/.aMule/ipfilter.dat állományban IP-jű kiszolgálók szűrésének "
 "engedélyezése."
 
-#: src/muuli_wdr.cpp:2431
+#: src/muuli_wdr.cpp:2444
 msgid "Reload List"
 msgstr "Lista újratöltése"
 
-#: src/muuli_wdr.cpp:2432
+#: src/muuli_wdr.cpp:2445
 msgid "Reload the list of IPs to filter from the file ~/.aMule/ipfilter.dat"
 msgstr "IP-k listájának újratöltése a ~/.aMule/ipfilter.dat fájlból"
 
-#: src/muuli_wdr.cpp:2438
+#: src/muuli_wdr.cpp:2451
 msgid "URL:"
 msgstr "URL:"
 
-#: src/muuli_wdr.cpp:2442
+#: src/muuli_wdr.cpp:2455
 msgid "Update now"
 msgstr "Frissítés most"
 
-#: src/muuli_wdr.cpp:2445
+#: src/muuli_wdr.cpp:2458
 msgid "Auto-update ipfilter at startup"
 msgstr "IP szűrő automatikus letöltése indításkor"
 
-#: src/muuli_wdr.cpp:2449
+#: src/muuli_wdr.cpp:2462
 msgid "Filtering Level:"
 msgstr "Szűrési szint:"
 
-#: src/muuli_wdr.cpp:2455
+#: src/muuli_wdr.cpp:2468
 msgid "Always filter LAN IPs"
 msgstr "Mindig szűrje ki a LAN IP-ket"
 
-#: src/muuli_wdr.cpp:2458
+#: src/muuli_wdr.cpp:2471
 msgid "Paranoid handling of non-matching IPs"
 msgstr "A nem-megegyező IP-k paranoid kezelése"
 
-#: src/muuli_wdr.cpp:2460
+#: src/muuli_wdr.cpp:2473
 msgid ""
 "Rejects packet if the client ip is different from the ip where the packet is "
 "received from. Use with caution."
@@ -4584,11 +4605,11 @@ msgstr ""
 "Eldobja a csomagot, ha a kliens IP különbözik az IP-től, ahonnan a csomag "
 "jött. Óvatosan használd."
 
-#: src/muuli_wdr.cpp:2462
+#: src/muuli_wdr.cpp:2475
 msgid "Use system-wide ipfilter.dat if available"
 msgstr "Rendszer-szintű ipfilter.dat használatának engedélyezése"
 
-#: src/muuli_wdr.cpp:2463
+#: src/muuli_wdr.cpp:2476
 #, fuzzy
 msgid ""
 "If there's no local ipfilter.dat found, allow usage of a system-wide "
@@ -4597,11 +4618,11 @@ msgstr ""
 "Ha nem talál helyi ipfilter.dat-ot, akkor a rendszerszintű IP szűrő állomány "
 "használatát engedi."
 
-#: src/muuli_wdr.cpp:2480
+#: src/muuli_wdr.cpp:2493
 msgid "Enable Online-Signature"
 msgstr "Online-aláírás engedélyezése"
 
-#: src/muuli_wdr.cpp:2482
+#: src/muuli_wdr.cpp:2495
 msgid ""
 "Enables the writing of the OS file, which can be used by external apps to "
 "create signatures and the like."
@@ -4609,219 +4630,219 @@ msgstr ""
 "Az online-aláírás fájl írásának engedélyezése, amit külső alkalmazások "
 "használhatnak fel aláírások létrehozásához és így tovább."
 
-#: src/muuli_wdr.cpp:2486
+#: src/muuli_wdr.cpp:2499
 msgid "Update Frequency (Secs):"
 msgstr "Frissítési gyakoriság (mp):"
 
-#: src/muuli_wdr.cpp:2489
+#: src/muuli_wdr.cpp:2502
 msgid "Change the frequency (in seconds) of Online Signature updates."
 msgstr "Online aláírás frissítési gyakoriságának módosítása (mp-ben)."
 
-#: src/muuli_wdr.cpp:2497
+#: src/muuli_wdr.cpp:2510
 msgid "Save online signature file in: "
 msgstr "Online aláírási fájl kimentési helye: "
 
-#: src/muuli_wdr.cpp:2503
+#: src/muuli_wdr.cpp:2516
 msgid ""
 "Click here to select the directory containing the the Online Signature files."
 msgstr "Kattints ide az online aláírást tartalmazó könyvtár kiválasztásához."
 
-#: src/muuli_wdr.cpp:2523
+#: src/muuli_wdr.cpp:2536
 msgid "Filter incoming messages (except current chat):"
 msgstr "Bejövő üzenetek kiszűrése (kivéve az aktuális csevegés):"
 
-#: src/muuli_wdr.cpp:2525
+#: src/muuli_wdr.cpp:2538
 msgid "Filter all messages"
 msgstr "Összes üzenet szűrése"
 
-#: src/muuli_wdr.cpp:2527
+#: src/muuli_wdr.cpp:2540
 msgid "Filter messages from people not on your friend list"
 msgstr "Barát listában nem szereplőktől érkező üzenetek kiszűrése"
 
-#: src/muuli_wdr.cpp:2529
+#: src/muuli_wdr.cpp:2542
 msgid "Filter messages from unknown clients"
 msgstr "Ismeretlen kliensektől érkező üzenetek kiszűrése"
 
-#: src/muuli_wdr.cpp:2531
+#: src/muuli_wdr.cpp:2544
 msgid "Filter messages containing (use ',' as separator):"
 msgstr ""
 "A következő(ke)t tartalmazó üzenetek kiszűrése (elválasztónak ','-t "
 "használj):"
 
-#: src/muuli_wdr.cpp:2534 src/muuli_wdr.cpp:2545
+#: src/muuli_wdr.cpp:2547 src/muuli_wdr.cpp:2558
 msgid "add here the words amule should filter and block messages including it"
 msgstr ""
 "Azon szavak felvétele, amelyeket az amule-nak ki kellene szűrni és blokkolni "
 "az ezeket tartalmazó üzeneteket"
 
-#: src/muuli_wdr.cpp:2536
+#: src/muuli_wdr.cpp:2549
 msgid "Show received messages in the log"
 msgstr "A kapott üzenetek megjelenítése a naplóban"
 
-#: src/muuli_wdr.cpp:2539
+#: src/muuli_wdr.cpp:2552
 msgid "Comments"
 msgstr "Megjegyzések"
 
-#: src/muuli_wdr.cpp:2542
+#: src/muuli_wdr.cpp:2555
 msgid "Filter comments containing (use ',' as separator):"
 msgstr "Megjegyzések kiszűrése, melyek tartalmazzák (',' az elválasztó):"
 
-#: src/muuli_wdr.cpp:2565
+#: src/muuli_wdr.cpp:2578
 msgid "Enable authentication"
 msgstr "Hitelesítés engedélyezése"
 
-#: src/muuli_wdr.cpp:2566
+#: src/muuli_wdr.cpp:2579
 msgid "Enable/disable username/password authentication"
 msgstr "Felhasználói név/jelszó hitelesítés engedélyezése/tiltása"
 
-#: src/muuli_wdr.cpp:2569
+#: src/muuli_wdr.cpp:2582
 msgid "Username: "
 msgstr "Felhasználói név: "
 
-#: src/muuli_wdr.cpp:2572
+#: src/muuli_wdr.cpp:2585
 msgid "The username to use to connect to the proxy"
 msgstr "Felhasználói név a proxy kapcsolathoz"
 
-#: src/muuli_wdr.cpp:2574
+#: src/muuli_wdr.cpp:2587
 msgid "Password:"
 msgstr "Jelszó:"
 
-#: src/muuli_wdr.cpp:2577
+#: src/muuli_wdr.cpp:2590
 msgid "The password to use to connect to the proxy"
 msgstr "Jelszó a proxy kapcsolathoz"
 
-#: src/muuli_wdr.cpp:2579
+#: src/muuli_wdr.cpp:2592
 msgid "Enable Proxy"
 msgstr "Proxy engedélyezése"
 
-#: src/muuli_wdr.cpp:2580
+#: src/muuli_wdr.cpp:2593
 msgid "Enable/disable proxy support"
 msgstr "Proxy támogatás engedélyezése/tiltása"
 
-#: src/muuli_wdr.cpp:2583
+#: src/muuli_wdr.cpp:2596
 msgid "Proxy type:"
 msgstr "Proxy típusa:"
 
-#: src/muuli_wdr.cpp:2594
+#: src/muuli_wdr.cpp:2607
 msgid "Proxy host:"
 msgstr "Proxy host:"
 
-#: src/muuli_wdr.cpp:2597
+#: src/muuli_wdr.cpp:2610
 msgid "The proxy host name"
 msgstr "A proxy host neve"
 
-#: src/muuli_wdr.cpp:2599
+#: src/muuli_wdr.cpp:2612
 msgid "Proxy port:"
 msgstr "Proxy port:"
 
-#: src/muuli_wdr.cpp:2602
+#: src/muuli_wdr.cpp:2615
 msgid "The proxy port"
 msgstr "A proxy port"
 
-#: src/muuli_wdr.cpp:2621
+#: src/muuli_wdr.cpp:2634
 msgid "Connect to:"
 msgstr "Kapcsolódás ehhez:"
 
-#: src/muuli_wdr.cpp:2630
+#: src/muuli_wdr.cpp:2643
 msgid "Login to remote amule"
 msgstr "Bejeletkezés a távoli amule-ra"
 
-#: src/muuli_wdr.cpp:2635
+#: src/muuli_wdr.cpp:2648
 msgid "User name"
 msgstr "Felhasználói név"
 
-#: src/muuli_wdr.cpp:2646
+#: src/muuli_wdr.cpp:2659
 msgid "Remember those settings"
 msgstr "Emlékezzen ezekre a beállításokra"
 
-#: src/muuli_wdr.cpp:2649
+#: src/muuli_wdr.cpp:2662
 #, fuzzy
 msgid "Force ZLIB compression"
 msgstr "Gzip tömörítés használata"
 
-#: src/muuli_wdr.cpp:2673
+#: src/muuli_wdr.cpp:2686
 msgid "Enable Verbose Debug-Logging."
 msgstr "Bőbeszédű hiba-naplózás engedélyezése."
 
-#: src/muuli_wdr.cpp:2675
+#: src/muuli_wdr.cpp:2688
 msgid "Only to Logfile"
 msgstr "Csak napló fájlba"
 
-#: src/muuli_wdr.cpp:2677
+#: src/muuli_wdr.cpp:2690
 msgid "Message Categories:"
 msgstr "Üzenet kategóriák:"
 
-#: src/muuli_wdr.cpp:2701 src/PartFileConvertDlg.cpp:155
+#: src/muuli_wdr.cpp:2714 src/PartFileConvertDlg.cpp:155
 msgid "Waiting..."
 msgstr "Várakozás..."
 
-#: src/muuli_wdr.cpp:2721
+#: src/muuli_wdr.cpp:2734
 msgid "Add imports"
 msgstr "Importálandók hozzáadása"
 
-#: src/muuli_wdr.cpp:2724
+#: src/muuli_wdr.cpp:2737
 msgid "Retry selected"
 msgstr "Kijelöltek újrapróbálása"
 
-#: src/muuli_wdr.cpp:2726
+#: src/muuli_wdr.cpp:2739
 msgid "Remove selected"
 msgstr "Kijelöltek eltávolítása"
 
-#: src/muuli_wdr.cpp:2789
+#: src/muuli_wdr.cpp:2802
 msgid "Event Types"
 msgstr "Esemény típusok"
 
-#: src/muuli_wdr.cpp:2808
+#: src/muuli_wdr.cpp:2821
 msgid "Statistics and queued clients for selected file(s) : Session / All time"
 msgstr ""
 "Statisztikák és várakozó kliensek a kiválasztott fájl(ok)hoz: Folyamat / "
 "Valaha"
 
-#: src/muuli_wdr.cpp:2832
+#: src/muuli_wdr.cpp:2845
 msgid "Active Uploads"
 msgstr "Aktív feltöltések"
 
-#: src/muuli_wdr.cpp:2846
+#: src/muuli_wdr.cpp:2859
 msgid "Percent of total files"
 msgstr "Összes fájl százalékaként"
 
-#: src/muuli_wdr.cpp:2885
+#: src/muuli_wdr.cpp:2898
 msgid "All files"
 msgstr "Összes fájl"
 
-#: src/muuli_wdr.cpp:2886
+#: src/muuli_wdr.cpp:2899
 msgid "Selected files"
 msgstr "Kiválasztott fájlok"
 
-#: src/muuli_wdr.cpp:2887
+#: src/muuli_wdr.cpp:2900
 msgid "Active uploads only"
 msgstr "Csak aktív feltöltések"
 
-#: src/muuli_wdr.cpp:2889
+#: src/muuli_wdr.cpp:2902
 msgid "Show Clients for"
 msgstr "Kliensek megjelenítése ehhez:"
 
-#: src/muuli_wdr.cpp:2891
+#: src/muuli_wdr.cpp:2904
 msgid "Reload:"
 msgstr "Újratöltés:"
 
-#: src/muuli_wdr.cpp:2895
+#: src/muuli_wdr.cpp:2908
 msgid "Reload your shared files"
 msgstr "Megosztott fájlok frissítése"
 
-#: src/muuli_wdr.cpp:2957
+#: src/muuli_wdr.cpp:2970
 msgid "Send"
 msgstr "Küldés"
 
-#: src/muuli_wdr.cpp:2958
+#: src/muuli_wdr.cpp:2971
 msgid "Sends the specified message."
 msgstr "Megadott üzenet küldése."
 
-#: src/muuli_wdr.cpp:2962
+#: src/muuli_wdr.cpp:2975
 msgid "Close this chat-session."
 msgstr "Csevegési folyamat bezárása."
 
-#: src/muuli_wdr.cpp:2985
+#: src/muuli_wdr.cpp:2998
 msgid "Connect to any server and/or Kad"
 msgstr "Kapcsolódás bármelyik kiszolgálóhoz és/vagy a Kad-hoz"
 
@@ -4830,93 +4851,93 @@ msgstr "Kapcsolódás bármelyik kiszolgálóhoz és/vagy a Kad-hoz"
 msgid "Disabled [%s]"
 msgstr "Tiltva [%s]"
 
-#: src/OtherFunctions.cpp:61
+#: src/OtherFunctions.cpp:62
 msgid "byte"
 msgid_plural "bytes"
 msgstr[0] "bájt"
 
-#: src/OtherFunctions.cpp:63
+#: src/OtherFunctions.cpp:64
 msgid "kB"
 msgstr "kB"
 
-#: src/OtherFunctions.cpp:69
+#: src/OtherFunctions.cpp:70
 msgid "TB"
 msgstr "TB"
 
-#: src/OtherFunctions.cpp:79
+#: src/OtherFunctions.cpp:80
 msgid "k"
 msgstr "k"
 
-#: src/OtherFunctions.cpp:81
+#: src/OtherFunctions.cpp:82
 msgid "M"
 msgstr "M"
 
-#: src/OtherFunctions.cpp:83
+#: src/OtherFunctions.cpp:84
 msgid "G"
 msgstr "G"
 
-#: src/OtherFunctions.cpp:85
+#: src/OtherFunctions.cpp:86
 msgid "T"
 msgstr "T"
 
-#: src/OtherFunctions.cpp:92
+#: src/OtherFunctions.cpp:93
 msgid "byte/sec"
 msgid_plural "bytes/sec"
 msgstr[0] "bájt/mp"
 
-#: src/OtherFunctions.cpp:96
+#: src/OtherFunctions.cpp:97
 msgid "MB/s"
 msgstr "MB/s"
 
-#: src/OtherFunctions.cpp:105 src/OtherFunctions.cpp:108
+#: src/OtherFunctions.cpp:106 src/OtherFunctions.cpp:109
 msgid "secs"
 msgstr "mp"
 
-#: src/OtherFunctions.cpp:112
+#: src/OtherFunctions.cpp:113
 msgid "mins"
 msgstr "perc"
 
-#: src/OtherFunctions.cpp:115 src/OtherFunctions.cpp:119
+#: src/OtherFunctions.cpp:116 src/OtherFunctions.cpp:120
 msgid "hours"
 msgstr "óra"
 
-#: src/OtherFunctions.cpp:118
+#: src/OtherFunctions.cpp:119
 msgid "Days"
 msgstr "nap"
 
-#: src/OtherFunctions.cpp:626
+#: src/OtherFunctions.cpp:627
 msgid "all"
 msgstr "mind"
 
-#: src/OtherFunctions.cpp:627
+#: src/OtherFunctions.cpp:628
 msgid "all others"
 msgstr "összes egyéb"
 
-#: src/OtherFunctions.cpp:628 src/TransferWnd.cpp:345
+#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:345
 msgid "Incomplete"
 msgstr "Befejezetlen"
 
-#: src/OtherFunctions.cpp:634 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
+#: src/OtherFunctions.cpp:635 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
 msgid "Stopped"
 msgstr "Megállítva"
 
-#: src/OtherFunctions.cpp:635 src/TransferWnd.cpp:356
+#: src/OtherFunctions.cpp:636 src/TransferWnd.cpp:356
 msgid "Video"
 msgstr "Film"
 
-#: src/OtherFunctions.cpp:637 src/TransferWnd.cpp:358
+#: src/OtherFunctions.cpp:638 src/TransferWnd.cpp:358
 msgid "Archive"
 msgstr "Archívált"
 
-#: src/OtherFunctions.cpp:640 src/TransferWnd.cpp:361
+#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:361
 msgid "Text"
 msgstr "Szöveg"
 
-#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:352
+#: src/OtherFunctions.cpp:642 src/TransferWnd.cpp:352
 msgid "Active"
 msgstr "Aktív"
 
-#: src/OtherFunctions.cpp:1059
+#: src/OtherFunctions.cpp:1071
 #, c-format
 msgid "Using config dir: %s"
 msgstr "Konfigurációk könyvtára: %s"
@@ -4964,7 +4985,7 @@ msgstr "Új letöltés hozzáadása és az új részfájl mentése"
 msgid "Import partfiles"
 msgstr "Részfájlok importálása"
 
-#: src/PartFileConvertDlg.cpp:94
+#: src/PartFileConvertDlg.cpp:94 src/PlaylistImportDlg.cpp:193
 msgid "State"
 msgstr "Állapot"
 
@@ -5204,6 +5225,236 @@ msgstr "Letöltve"
 #, c-format
 msgid "ERROR: Failed to open partfile '%s'"
 msgstr "HIBA: A(z) '%s' részfájl megnyitása sikertelen."
+
+#: src/Playlist.cpp:310
+msgid "No list of tracks was found in this file."
+msgstr ""
+
+#: src/Playlist.cpp:339
+msgid "This playlist holds no track with a title."
+msgstr ""
+
+#: src/Playlist.cpp:356
+msgid "The file could not be opened."
+msgstr ""
+
+#: src/Playlist.cpp:364
+msgid "The file could not be read as UTF-8 text."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:131 src/PlaylistImportDlg.cpp:593
+#: src/PlaylistImportDlg.cpp:630 src/PlaylistImportDlg.cpp:636
+#, fuzzy
+msgid "Import a playlist"
+msgstr "Részfájlok importálása"
+
+#: src/PlaylistImportDlg.cpp:157
+msgid "Choose a playlist file to begin."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:158
+msgid ""
+"Choose a playlist file to begin. This build has no tick boxes, so the "
+"highlighted rows are the ones that get downloaded."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:176
+msgid "Playlist:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:181
+#, fuzzy
+msgid "Browse..."
+msgstr "Tallóz"
+
+#: src/PlaylistImportDlg.cpp:190
+msgid "#"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:191
+#, fuzzy
+msgid "Title"
+msgstr "Cím :"
+
+#: src/PlaylistImportDlg.cpp:192
+msgid "Artist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:194
+msgid "Best match"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:219
+msgid "Seconds per track:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:227
+msgid ""
+"A global search does not stop when it has found something: it asks every "
+"server it knows, one every 750 ms. This is how long a track is given before "
+"the queue moves on."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:232
+#, fuzzy
+msgid "Category:"
+msgstr "Kategória"
+
+#: src/PlaylistImportDlg.cpp:235 src/SearchDlg.cpp:711
+#: src/SearchListCtrl.cpp:669
+msgid "Main"
+msgstr "Alap"
+
+#: src/PlaylistImportDlg.cpp:244
+msgid "Tick all found"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:247
+#, fuzzy
+msgid "Start searching"
+msgstr "Keresési figyelmeztetés"
+
+#: src/PlaylistImportDlg.cpp:252
+#, fuzzy
+msgid "Download ticked"
+msgstr "Letöltve"
+
+#: src/PlaylistImportDlg.cpp:341
+msgid "Search for this track by hand..."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:349
+msgid "Tick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:351
+msgid "Untick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:355
+msgid "Tick all found\tCtrl+A"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:356
+msgid "Tick none"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:357
+#, fuzzy
+msgid "Invert the ticks"
+msgstr "Eredmény megfordítása"
+
+#: src/PlaylistImportDlg.cpp:384
+msgid ""
+"The search panel is ready, but this import is using the one search the "
+"network allows. Stop it to search by hand."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:463 src/PlaylistImportDlg.cpp:536
+#, fuzzy
+msgid "waiting"
+msgstr "Várakozik"
+
+#: src/PlaylistImportDlg.cpp:526
+#, fuzzy
+msgid "queued"
+msgstr "Várólistán"
+
+#: src/PlaylistImportDlg.cpp:528
+#, fuzzy
+msgid "found"
+msgstr "Gömbölyű"
+
+#: src/PlaylistImportDlg.cpp:530
+msgid "already have"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:532
+#, fuzzy
+msgid "not found"
+msgstr "Fájl nem található."
+
+#: src/PlaylistImportDlg.cpp:534 src/PlaylistImportDlg.cpp:709
+#, fuzzy
+msgid "searching..."
+msgstr "Tördelőalgoritmizálás..."
+
+#: src/PlaylistImportDlg.cpp:580
+msgid "Choose a playlist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:581
+msgid "Playlist files (*.json)|*.json|All files (*.*)|*.*"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:592
+#, c-format
+msgid ""
+"This playlist could not be read:\n"
+"\n"
+"%s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:611
+#, c-format
+msgid "\"%s\": %u track. Only lossless files will be kept."
+msgid_plural "\"%s\": %u tracks. Only lossless files will be kept."
+msgstr[0] ""
+
+#: src/PlaylistImportDlg.cpp:635
+#, fuzzy
+msgid "Not connected to an eD2k server."
+msgstr "Újracsatlakozás a kiszolgálóhoz"
+
+#: src/PlaylistImportDlg.cpp:667
+msgid "Done."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:698
+#, c-format
+msgid "Playlist import: %s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:712
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s"
+msgstr "PartFile mentése %u a(z) %u-ból"
+
+#: src/PlaylistImportDlg.cpp:826
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s (%ds of %ds)"
+msgstr "PartFile mentése %u a(z) %u-ból"
+
+#: src/PlaylistImportDlg.cpp:856
+#, fuzzy
+msgid "Stopped."
+msgstr "Megállítva"
+
+#: src/PlaylistImportDlg.cpp:880
+#, c-format
+msgid "%s %u of %u tracks have a lossless candidate."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:885
+#, c-format
+msgid "%u was skipped: aMule already has it."
+msgid_plural "%u were skipped: aMule already has them."
+msgstr[0] ""
+
+#: src/PlaylistImportDlg.cpp:928
+msgid "Nothing was ticked, so nothing was queued."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:932
+#, fuzzy, c-format
+msgid "%u track sent to the download queue."
+msgid_plural "%u tracks sent to the download queue."
+msgstr[0] "Letöltési várósor megmutatása."
+
+#: src/PlaylistImportDlg.cpp:942
+#, fuzzy
+msgid "Closed."
+msgstr "Bezár"
 
 #: src/Preferences.cpp:633
 msgid "System default"
@@ -5756,37 +6007,33 @@ msgstr ""
 msgid "Reloading shared files: %u files scanned"
 msgstr "A megosztott fájlok listájának újratöltése."
 
-#: src/SearchDlg.cpp:282
+#: src/SearchDlg.cpp:291
 msgid "It's impossible to search when both eD2k and Kademlia are disabled."
 msgstr "Nem lehet keresni, ha az eD2k és a Kademlia hálózat is le van tiltva."
 
-#: src/SearchDlg.cpp:283
+#: src/SearchDlg.cpp:292
 msgid "Search error"
 msgstr "Keresési hiba"
 
-#: src/SearchDlg.cpp:432
+#: src/SearchDlg.cpp:441
 msgid "Kad search: requested wider results from one more peer."
 msgstr ""
 
-#: src/SearchDlg.cpp:438
+#: src/SearchDlg.cpp:447
 msgid ""
 "Kad search: no peer left to reask for more results (cap reached or no "
 "responses yet)."
 msgstr ""
 
-#: src/SearchDlg.cpp:543
+#: src/SearchDlg.cpp:589
 msgid "Min size must be smaller than max size. Max size ignored."
 msgstr ""
 "A minimum méretnek kisebbnek kell lennie a maximum méretnél. Maximum méret "
 "figyelmen kívül hagyva."
 
-#: src/SearchDlg.cpp:544 src/SearchDlg.cpp:603
+#: src/SearchDlg.cpp:590 src/SearchDlg.cpp:651
 msgid "Search warning"
 msgstr "Keresési figyelmeztetés"
-
-#: src/SearchDlg.cpp:663 src/SearchListCtrl.cpp:669
-msgid "Main"
-msgstr "Alap"
 
 #: src/SearchList.cpp:313
 msgid "Kad search can't be done if Kad is not running"
@@ -7231,7 +7478,7 @@ msgid ""
 "\n"
 "Optional filters can be added before, after, or interleaved with\n"
 "the search keyword(s):\n"
-"    --type <Audio|Video|Image|Doc|Pro|Arc|Iso>\n"
+"    --type <Audio|AudioHD|Video|VideoHD|Image|Doc|Pro|Arc|Iso>\n"
 "    --extension <ext>      (alias: --ext)\n"
 "    --avail <N>            minimum number of sources\n"
 "    --min-size <N[KMG]>    smallest file size; K=1024, M=K*1024, G=M*1024\n"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aMule\n"
 "Report-Msgid-Bugs-To: https://github.com/amule-org/amule/issues\n"
-"POT-Creation-Date: 2026-08-08 22:13+0200\n"
+"POT-Creation-Date: 2026-08-15 07:51+0200\n"
 "PO-Revision-Date: 2020-03-04 12:31+0100\n"
 "Last-Translator: Tapio Rantala <tapio.rantala@iki.fi>\n"
 "Language-Team: aMule Team <https://github.com/amule-org/amule>\n"
@@ -519,17 +519,17 @@ msgstr "Ei voitu luoda prosessinumerotiedostoa"
 msgid "ERROR: %s"
 msgstr "VIRHE: %s"
 
-#: src/amuleDlg.cpp:395
+#: src/amuleDlg.cpp:398
 #, c-format
 msgid "This is aMule %s based on eMule."
 msgstr "Tämä on aMule %s ja pohjautuu eMuleen."
 
-#: src/amuleDlg.cpp:397
+#: src/amuleDlg.cpp:400
 #, c-format
 msgid "Running on %s"
 msgstr "Käynnissä %s"
 
-#: src/amuleDlg.cpp:399
+#: src/amuleDlg.cpp:402
 msgid ""
 "Visit https://github.com/amule-org/amule/releases/latest to check if a new "
 "version is available."
@@ -537,115 +537,123 @@ msgstr ""
 "Vieraile nettisivulla https://github.com/amule-org/amule/releases/latest "
 "tarkistaaksi uuden version saatavuuden."
 
-#: src/amuleDlg.cpp:425
+#: src/amuleDlg.cpp:428
 msgid "FATAL ERROR: Failed to create Timer"
 msgstr "KRIITTINEN VIRHE: Ajastimen luominen epäonnistui"
 
-#: src/amuleDlg.cpp:565
+#: src/amuleDlg.cpp:568
 #, fuzzy
 msgid "Transfers"
 msgstr "Siirto"
 
-#: src/amuleDlg.cpp:566 src/amuleDlg.cpp:1963 src/amuleDlg.cpp:2132
-#: src/muuli_wdr.cpp:1402 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:2011 src/amuleDlg.cpp:2180
+#: src/muuli_wdr.cpp:1406 src/muuli_wdr.cpp:3000
 msgid "Networks"
 msgstr "Verkot"
 
-#: src/amuleDlg.cpp:567 src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches"
 msgstr "Haut"
 
-#: src/amuleDlg.cpp:568 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
+#: src/amuleDlg.cpp:571 src/muuli_wdr.cpp:3004 src/SharedFilesCtrl.cpp:141
 #: src/Statistics.cpp:864
 msgid "Shared Files"
 msgstr "Jaetut tiedostot"
 
-#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2520
-#: src/muuli_wdr.cpp:2945 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:572 src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:2533
+#: src/muuli_wdr.cpp:2958 src/muuli_wdr.cpp:3005
 msgid "Messages"
 msgstr "Viestit"
 
-#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:573 src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 #: src/PrefsUnifiedDlg.cpp:290 src/Statistics.cpp:776 src/Statistics.cpp:1073
 msgid "Statistics"
 msgstr "Tilastot"
 
-#: src/amuleDlg.cpp:571
+#: src/amuleDlg.cpp:574
 msgid "Kad Routing Table"
 msgstr ""
 
-#: src/amuleDlg.cpp:667
+#: src/amuleDlg.cpp:670
 #, fuzzy
 msgid "&Reset Layout"
 msgstr "Nollaa loki."
 
-#: src/amuleDlg.cpp:670
+#: src/amuleDlg.cpp:673
+msgid "&Import a playlist..."
+msgstr ""
+
+#: src/amuleDlg.cpp:676
 msgid "&View"
 msgstr ""
 
-#: src/amuleDlg.cpp:930
+#: src/amuleDlg.cpp:677
+msgid "&Tools"
+msgstr ""
+
+#: src/amuleDlg.cpp:978
 #, fuzzy
 msgid "About aMule"
 msgstr "Näytä aMule"
 
-#: src/amuleDlg.cpp:976 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
+#: src/amuleDlg.cpp:1024 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
 #: src/SharedFilePeersListCtrl.cpp:34 src/SourceListCtrl.cpp:33
 #: src/Statistics.cpp:1008
 msgid "Version"
 msgstr "Versio"
 
-#: src/amuleDlg.cpp:983
+#: src/amuleDlg.cpp:1031
 msgid "built against"
 msgstr ""
 
-#: src/amuleDlg.cpp:984
+#: src/amuleDlg.cpp:1032
 #, fuzzy
 msgid "running"
 msgstr "Käynnissä"
 
-#: src/amuleDlg.cpp:987
+#: src/amuleDlg.cpp:1035
 #, fuzzy
 msgid "Compiler"
 msgstr "Valmis"
 
-#: src/amuleDlg.cpp:990
+#: src/amuleDlg.cpp:1038
 msgid "Built"
 msgstr ""
 
-#: src/amuleDlg.cpp:992
+#: src/amuleDlg.cpp:1040
 #, fuzzy
 msgid "Paths"
 msgstr "FTP-kansiopolku"
 
-#: src/amuleDlg.cpp:993
+#: src/amuleDlg.cpp:1041
 #, fuzzy
 msgid "Configuration"
 msgstr ""
 "\n"
 "Etäyhteyksien asetukset"
 
-#: src/amuleDlg.cpp:994 src/PrefsUnifiedDlg.cpp:1244
+#: src/amuleDlg.cpp:1042 src/PrefsUnifiedDlg.cpp:1244
 msgid "Temporary files"
 msgstr "Väliaikaiset tiedostot"
 
-#: src/amuleDlg.cpp:995 src/PrefsUnifiedDlg.cpp:1249
+#: src/amuleDlg.cpp:1043 src/PrefsUnifiedDlg.cpp:1249
 msgid "Incoming files"
 msgstr "Saapuvat tiedostot"
 
-#: src/amuleDlg.cpp:997
+#: src/amuleDlg.cpp:1045
 #, fuzzy
 msgid "Operating system"
 msgstr "Käyttöjärjestelmä"
 
-#: src/amuleDlg.cpp:1007
+#: src/amuleDlg.cpp:1055
 msgid "aMule remote control "
 msgstr "aMule etähallinta "
 
-#: src/amuleDlg.cpp:1013
+#: src/amuleDlg.cpp:1061
 msgid "Snapshot:"
 msgstr "Tilannevedos:"
 
-#: src/amuleDlg.cpp:1019
+#: src/amuleDlg.cpp:1067
 msgid ""
 "'All-Platform' p2p client based on eMule \n"
 "\n"
@@ -653,27 +661,27 @@ msgstr ""
 "'Kaikkien alustojen' p2p-asiakas perustuen eMuleen\n"
 "\n"
 
-#: src/amuleDlg.cpp:1020
+#: src/amuleDlg.cpp:1068
 msgid "Website: https://amule-org.github.io \n"
 msgstr "Verkkosivu: https://amule-org.github.io\n"
 
-#: src/amuleDlg.cpp:1021
+#: src/amuleDlg.cpp:1069
 msgid "Forum: https://github.com/amule-org/amule/discussions \n"
 msgstr "Foorumi: https://github.com/amule-org/amule/discussions\n"
 
-#: src/amuleDlg.cpp:1022
+#: src/amuleDlg.cpp:1070
 #, fuzzy
 msgid "Documentation: https://amule-org.github.io/docs \n"
 msgstr "Verkkosivu: https://amule-org.github.io\n"
 
-#: src/amuleDlg.cpp:1023
+#: src/amuleDlg.cpp:1071
 #, fuzzy
 msgid ""
 "Issues: https://github.com/amule-org/amule/issues \n"
 "\n"
 msgstr "Foorumi: https://github.com/amule-org/amule/discussions\n"
 
-#: src/amuleDlg.cpp:1024
+#: src/amuleDlg.cpp:1072
 #, fuzzy
 msgid ""
 "Copyright (c) 2003-2026 aMule Team \n"
@@ -682,217 +690,217 @@ msgstr ""
 "Tekijänoikeudet (c) 2003-2019 aMule-Tiimi\n"
 "\n"
 
-#: src/amuleDlg.cpp:1025
+#: src/amuleDlg.cpp:1073
 msgid "Part of aMule is based on \n"
 msgstr "Osa aMulesta perustuu\n"
 
-#: src/amuleDlg.cpp:1026
+#: src/amuleDlg.cpp:1074
 msgid "Kademlia: Peer-to-peer routing based on the XOR metric.\n"
 msgstr "Kademliaan: Vertaisreititys perustuen XOR-metriikkaan.\n"
 
-#: src/amuleDlg.cpp:1027
+#: src/amuleDlg.cpp:1075
 msgid " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 msgstr ""
 " Tekijänoikeudet (c) 2002-2008 Petar Maymounkov ( petar@maymounkov.org )\n"
 
-#: src/amuleDlg.cpp:1028
+#: src/amuleDlg.cpp:1076
 msgid "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 msgstr ""
 "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 
-#: src/amuleDlg.cpp:1077
+#: src/amuleDlg.cpp:1125
 msgid "aMule dialog destroyed"
 msgstr "aMulen dialogi tuhottu"
 
-#: src/amuleDlg.cpp:1101 src/DataToText.cpp:59 src/IPFilter.cpp:544
+#: src/amuleDlg.cpp:1149 src/DataToText.cpp:59 src/IPFilter.cpp:544
 msgid "Connecting"
 msgstr "Yhdistetään"
 
-#: src/amuleDlg.cpp:1230
+#: src/amuleDlg.cpp:1278
 msgid "eD2k: Connecting"
 msgstr "eD2k: Yhdistetään"
 
-#: src/amuleDlg.cpp:1234
+#: src/amuleDlg.cpp:1282
 msgid "eD2k: Disconnected"
 msgstr "eD2k: Ei yhdistetty"
 
-#: src/amuleDlg.cpp:1240
+#: src/amuleDlg.cpp:1288
 msgid "Kad: Firewalled"
 msgstr "Kad: Palomuurattu"
 
-#: src/amuleDlg.cpp:1244
+#: src/amuleDlg.cpp:1292
 msgid "Kad: Connected"
 msgstr "Kad: Yhdistety"
 
-#: src/amuleDlg.cpp:1249
+#: src/amuleDlg.cpp:1297
 msgid "Kad: Connecting"
 msgstr "Kad: Yhdistetään"
 
-#: src/amuleDlg.cpp:1253
+#: src/amuleDlg.cpp:1301
 msgid "Kad: Off"
 msgstr "Kad: Pois päältä"
 
-#: src/amuleDlg.cpp:1300 src/DownloadListCtrl.cpp:427
+#: src/amuleDlg.cpp:1348 src/DownloadListCtrl.cpp:427
 #: src/DownloadListCtrl.cpp:667 src/FriendListCtrl.cpp:180
-#: src/muuli_wdr.cpp:681 src/muuli_wdr.cpp:732 src/muuli_wdr.cpp:794
-#: src/muuli_wdr.cpp:846 src/muuli_wdr.cpp:1990 src/muuli_wdr.cpp:2072
-#: src/muuli_wdr.cpp:2656 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
+#: src/muuli_wdr.cpp:685 src/muuli_wdr.cpp:736 src/muuli_wdr.cpp:798
+#: src/muuli_wdr.cpp:850 src/muuli_wdr.cpp:2003 src/muuli_wdr.cpp:2085
+#: src/muuli_wdr.cpp:2669 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
 #: src/ServerListCtrl.cpp:552 src/TransferWnd.cpp:375
 #: src/utils/wxCas/src/wxcasprefs.cpp:266
 msgid "Cancel"
 msgstr "Peruuta"
 
-#: src/amuleDlg.cpp:1301
+#: src/amuleDlg.cpp:1349
 msgid "Stop the current connection attempts"
 msgstr "Pysäytä nykyiset yhteysyritykset"
 
-#: src/amuleDlg.cpp:1306 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
-#: src/muuli_wdr.cpp:2194
+#: src/amuleDlg.cpp:1354 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
+#: src/muuli_wdr.cpp:2207
 msgid "Disconnect"
 msgstr "Katkaise yhteys"
 
-#: src/amuleDlg.cpp:1307
+#: src/amuleDlg.cpp:1355
 msgid "Disconnect from the currently connected networks"
 msgstr "Katkaise yhteys yhdistettyihin verkkoihin"
 
-#: src/amuleDlg.cpp:1312 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
-#: src/muuli_wdr.cpp:2343 src/muuli_wdr.cpp:2653 src/muuli_wdr.cpp:2985
+#: src/amuleDlg.cpp:1360 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
+#: src/muuli_wdr.cpp:2356 src/muuli_wdr.cpp:2666 src/muuli_wdr.cpp:2998
 msgid "Connect"
 msgstr "Yhdistä"
 
-#: src/amuleDlg.cpp:1313
+#: src/amuleDlg.cpp:1361
 msgid "Connect to the currently enabled networks"
 msgstr "Yhdistä sallittuihin verkkoihin"
 
-#: src/amuleDlg.cpp:1391
+#: src/amuleDlg.cpp:1439
 #, fuzzy, c-format
 msgid "Up: %.1f%s (%.1f) | Down: %.1f%s (%.1f)"
 msgstr "Ylös: %.1f(%.1f) | Alas: %.1f(%.1f)"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #, fuzzy
 msgid " MB/s"
 msgstr "MB/s"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #: src/utils/wxCas/src/wxcasframe.cpp:1110
 msgid " kB/s"
 msgstr " KB/s"
 
-#: src/amuleDlg.cpp:1395
+#: src/amuleDlg.cpp:1443
 #, fuzzy, c-format
 msgid "Up: %.1f%s | Down: %.1f%s"
 msgstr "Ylös: %.1f | Alas: %.1f"
 
-#: src/amuleDlg.cpp:1425
+#: src/amuleDlg.cpp:1473
 #, c-format
 msgid "aMule (%s | Connected)"
 msgstr "aMule (%s | Yhdistetty)"
 
-#: src/amuleDlg.cpp:1427
+#: src/amuleDlg.cpp:1475
 #, c-format
 msgid "aMule (%s | Disconnected)"
 msgstr "aMule (%s | Ei yhdistetty)"
 
-#: src/amuleDlg.cpp:1475
+#: src/amuleDlg.cpp:1523
 #, c-format
 msgid "Do you really want to exit %s?"
 msgstr "Haluatko varmasti sulkea %sn?"
 
-#: src/amuleDlg.cpp:1476
+#: src/amuleDlg.cpp:1524
 msgid "Exit confirmation"
 msgstr "Lopettamisen varmistus"
 
-#: src/amuleDlg.cpp:1809
+#: src/amuleDlg.cpp:1857
 msgid "Launch Command: "
 msgstr "Suorita komento: "
 
-#: src/amuleDlg.cpp:1829 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
+#: src/amuleDlg.cpp:1877 src/muuli_wdr.cpp:1777 src/Preferences.cpp:847
 msgid "- default -"
 msgstr "- oletus -"
 
-#: src/amuleDlg.cpp:1859
+#: src/amuleDlg.cpp:1907
 #, c-format
 msgid "Skin directory '%s' does not exist"
 msgstr "Teemakansiota '%s' ei ole olemassa"
 
-#: src/amuleDlg.cpp:1864
+#: src/amuleDlg.cpp:1912
 #, c-format
 msgid "WARNING: Unable to open skin file '%s' for read"
 msgstr "VAROITUS: Ei voida avata teematiedostoa '%s' luettavaksi"
 
-#: src/amuleDlg.cpp:1963 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:2011 src/muuli_wdr.cpp:3000
 msgid "Networks Window"
 msgstr "Verkkoikkuna"
 
-#: src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches Window"
 msgstr "Hakujen ikkuna"
 
-#: src/amuleDlg.cpp:1965 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:379
-#: src/muuli_wdr.cpp:1504 src/muuli_wdr.cpp:2989 src/Statistics.cpp:806
+#: src/amuleDlg.cpp:2013 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:383
+#: src/muuli_wdr.cpp:1508 src/muuli_wdr.cpp:3002 src/Statistics.cpp:806
 msgid "Downloads"
 msgstr "Lataukset"
 
-#: src/amuleDlg.cpp:1965 src/muuli_wdr.cpp:2989
+#: src/amuleDlg.cpp:2013 src/muuli_wdr.cpp:3002
 msgid "Downloads Window"
 msgstr "Latausten ikkuna"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2880
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:2893
 msgid "Shared files"
 msgstr "Jaetut tiedostot"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2991
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:3004
 msgid "Shared Files Window"
 msgstr "Jaettujen tiedostojen ikkuna"
 
-#: src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:3005
 msgid "Messages Window"
 msgstr "Viestien ikkuna"
 
-#: src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 msgid "Statistics Graph Window"
 msgstr "Tilastokuvaajien ikkuna"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:305
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008 src/PrefsUnifiedDlg.cpp:305
 #: src/utils/wxCas/src/wxcasprefs.cpp:41
 msgid "Preferences"
 msgstr "Asetukset"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008
 msgid "Preferences Settings Window"
 msgstr "Asetuksien säätöikkuna"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "Import"
 msgstr "Tuonti"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "The partfile importer tool"
 msgstr "Osatiedostojen tuontityökalu"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 #: src/utils/aLinkCreator/src/alcframe.cpp:265
 msgid "About"
 msgstr "Tietoja"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 msgid "About/Help"
 msgstr "Tietoja/Ohje"
 
-#: src/amuleDlg.cpp:2136
+#: src/amuleDlg.cpp:2184
 msgid "eD2k network"
 msgstr "eD2k-verkko"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "Kad network"
 msgstr "Kad-verkko"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "No network"
 msgstr "Ei verkkoa"
 
@@ -1094,7 +1102,7 @@ msgstr "Virhe tallennettaessa tiedostoa %s: %s"
 msgid "Enter Captcha"
 msgstr "Syötä kuvavarmennus"
 
-#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:240
+#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:244
 #: src/SearchListCtrl.cpp:668 src/TransferWnd.cpp:335
 msgid "Category"
 msgstr "Luokittelu"
@@ -1341,7 +1349,7 @@ msgstr "Luokitus"
 msgid "Comment"
 msgstr "Kommentti"
 
-#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:756
+#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:760
 msgid "No comments"
 msgstr "Ei kommentteja"
 
@@ -1376,19 +1384,19 @@ msgstr "Auto [Ko]"
 msgid "Very low"
 msgstr "Erittäin matala"
 
-#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2041
+#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2054
 #: src/ServerListCtrl.cpp:241 src/ServerListCtrl.cpp:404
 #: src/SharedFilesCtrl.cpp:144
 msgid "Low"
 msgstr "Matala"
 
-#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2042
+#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2055
 #: src/ServerListCtrl.cpp:242 src/ServerListCtrl.cpp:405
 #: src/SharedFilesCtrl.cpp:145
 msgid "Normal"
 msgstr "Normaali"
 
-#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2043
+#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2056
 #: src/ServerListCtrl.cpp:243 src/ServerListCtrl.cpp:406
 #: src/SharedFilesCtrl.cpp:146
 msgid "High"
@@ -1420,7 +1428,7 @@ msgid "On Queue"
 msgstr "Jonossa"
 
 #: src/DataToText.cpp:63 src/libs/ec/cpp/ECSpecialTags.cpp:53
-#: src/OtherFunctions.cpp:631 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
+#: src/OtherFunctions.cpp:632 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
 msgid "Downloading"
 msgstr "Lataa"
 
@@ -1480,8 +1488,8 @@ msgstr "Paikallinen Palvelin"
 msgid "Remote Server"
 msgstr "Etäpalvelin"
 
-#: src/DataToText.cpp:128 src/muuli_wdr.cpp:204 src/muuli_wdr.cpp:2773
-#: src/SearchDlg.cpp:110 src/TextClient.cpp:813
+#: src/DataToText.cpp:128 src/muuli_wdr.cpp:206 src/muuli_wdr.cpp:2786
+#: src/PlaylistImportDlg.cpp:212 src/SearchDlg.cpp:112 src/TextClient.cpp:813
 msgid "Kad"
 msgstr "Kad"
 
@@ -1506,7 +1514,7 @@ msgid "Search Result"
 msgstr "Haun tulos"
 
 #: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:176
-#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:346
+#: src/OtherFunctions.cpp:630 src/TransferWnd.cpp:346
 msgid "Completed"
 msgstr "Valmiina"
 
@@ -1548,11 +1556,12 @@ msgid "Part"
 msgstr "Osa"
 
 #: src/DownloadListCtrl.cpp:174 src/PartFileConvertDlg.cpp:95
-#: src/SearchListCtrl.cpp:88 src/SharedFilesCtrl.cpp:109
+#: src/PlaylistImportDlg.cpp:195 src/SearchListCtrl.cpp:88
+#: src/SharedFilesCtrl.cpp:109
 msgid "Size"
 msgstr "Koko"
 
-#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2840
+#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2853
 msgid "Transferred"
 msgstr "Siirretty"
 
@@ -1565,7 +1574,8 @@ msgid "Progress"
 msgstr "Edistyminen"
 
 #: src/DownloadListCtrl.cpp:179 src/FileDetailListCtrl.cpp:43
-#: src/PartFile.cpp:4328 src/SearchListCtrl.cpp:89
+#: src/PartFile.cpp:4328 src/PlaylistImportDlg.cpp:196
+#: src/SearchListCtrl.cpp:89
 msgid "Sources"
 msgstr "Lähteet"
 
@@ -1608,7 +1618,7 @@ msgstr ""
 "Palaute tullut: %s (%s)\n"
 "\n"
 
-#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2044
+#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2057
 #: src/SharedFilesCtrl.cpp:149
 msgid "Auto"
 msgstr "Automaattinen"
@@ -1653,7 +1663,7 @@ msgstr "Esikatsele"
 msgid "Show file &details"
 msgstr "Näytä tie&doston tiedot"
 
-#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:656
+#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:660
 msgid "Show all comments"
 msgstr "Näytä kaikki kommentit"
 
@@ -2289,7 +2299,7 @@ msgstr ""
 msgid "CRITICAL - no client on StartChatSession"
 msgstr "KRIITTINEN - ei asiakasta keskustelun aloituksessa"
 
-#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2408 src/muuli_wdr.cpp:2921
+#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2421 src/muuli_wdr.cpp:2934
 msgid "Friends"
 msgstr "Kaverit"
 
@@ -2604,7 +2614,8 @@ msgstr "Osoite"
 msgid "TCP port"
 msgstr "TCP-portti:"
 
-#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:198 src/SearchListCtrl.cpp:90
+#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:200
+#: src/PlaylistImportDlg.cpp:207 src/SearchListCtrl.cpp:90
 #: src/SharedFilesCtrl.cpp:110
 msgid "Type"
 msgstr "Tyyppi"
@@ -2622,7 +2633,7 @@ msgstr ""
 msgid "The Kad routing table is only available with a local core."
 msgstr ""
 
-#: src/KadRoutingWnd.cpp:373
+#: src/KadRoutingWnd.cpp:373 src/PlaylistImportDlg.cpp:630
 #, fuzzy
 msgid "Kad is not running."
 msgstr "Kad-yhteyksiä aktiivisena"
@@ -2693,7 +2704,7 @@ msgstr "Jakosuhde"
 msgid "Uploaded"
 msgstr "Lähetetty"
 
-#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2824
+#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2837
 msgid "Requested"
 msgstr "Pyydetty"
 
@@ -2745,17 +2756,17 @@ msgstr "Viimeistelee"
 msgid "Complete"
 msgstr "Valmis"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:633
+#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:634
 #: src/PartFile.cpp:4272 src/TransferWnd.cpp:350
 msgid "Paused"
 msgstr "Tauotettu"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:632
+#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:633
 #: src/PartFile.cpp:4275 src/TransferWnd.cpp:349
 msgid "Erroneous"
 msgstr "Virheellinen"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:630
+#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:631
 #: src/PartFile.cpp:4284 src/TransferWnd.cpp:347
 msgid "Waiting"
 msgstr "Odottaa"
@@ -2847,8 +2858,8 @@ msgstr ""
 msgid "Copy selection to clipboard"
 msgstr "Kopioi eD2k-linkki leikepöydälle"
 
-#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:765 src/muuli_wdr.cpp:1181
-#: src/muuli_wdr.cpp:2728 src/muuli_wdr.cpp:2961
+#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:769 src/muuli_wdr.cpp:1185
+#: src/muuli_wdr.cpp:2741 src/muuli_wdr.cpp:2974 src/PlaylistImportDlg.cpp:254
 msgid "Close"
 msgstr "Sulje"
 
@@ -2865,7 +2876,7 @@ msgstr "Kopioi"
 msgid "Paste"
 msgstr "Liitä"
 
-#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:345 src/muuli_wdr.cpp:707
+#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:349 src/muuli_wdr.cpp:711
 #: src/utils/aLinkCreator/src/alcframe.cpp:146
 msgid "Clear"
 msgstr "Pyyhi"
@@ -2963,8 +2974,8 @@ msgid "Exit"
 msgstr "Sulje"
 
 #: src/MuleTrayIcon.cpp:572 src/MuleTrayIcon.cpp:1026 src/MuleTrayIcon.cpp:1047
-#: src/muuli_wdr.cpp:1324 src/muuli_wdr.cpp:1332 src/muuli_wdr.cpp:1339
-#: src/muuli_wdr.cpp:1648 src/muuli_wdr.cpp:1654 src/OtherFunctions.cpp:94
+#: src/muuli_wdr.cpp:1328 src/muuli_wdr.cpp:1336 src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1652 src/muuli_wdr.cpp:1658 src/OtherFunctions.cpp:95
 #: src/StatisticsDlg.cpp:101 src/StatisticsDlg.cpp:103
 msgid "kB/s"
 msgstr "KB/s"
@@ -3069,20 +3080,20 @@ msgstr "Yht alas: %s"
 msgid "Total UL: %s"
 msgstr "Yht ylös: %s"
 
-#: src/muuli_wdr.cpp:97
+#: src/muuli_wdr.cpp:99
 msgid "eD2k Link: "
 msgstr "eD2k-linkki: "
 
-#: src/muuli_wdr.cpp:102
+#: src/muuli_wdr.cpp:104
 msgid "Commit"
 msgstr "Suorita"
 
-#: src/muuli_wdr.cpp:103
+#: src/muuli_wdr.cpp:105
 msgid ""
 "Click here to add the eD2k link in the text control to your download queue."
 msgstr "Klikkaa tästä lisätäksesi eD2k-linkin tekstikentästä latauslistaasi."
 
-#: src/muuli_wdr.cpp:109
+#: src/muuli_wdr.cpp:111
 msgid ""
 "Events are displayed here. For a complete list of events, refer to the log "
 "in the Servers-tab."
@@ -3090,19 +3101,19 @@ msgstr ""
 "Tapahtumat näytetään tässä. Nähdäksesi täyden listan tapahtumista, katso "
 "loki Palvelimet-välilehdeltä."
 
-#: src/muuli_wdr.cpp:112
+#: src/muuli_wdr.cpp:114
 msgid "Loading ..."
 msgstr "Lataa ..."
 
-#: src/muuli_wdr.cpp:119
+#: src/muuli_wdr.cpp:121
 msgid "Number of users on the server you are connected to ..."
 msgstr "Käyttäjien määrä palvelimella johon olet yhteydessä ..."
 
-#: src/muuli_wdr.cpp:122
+#: src/muuli_wdr.cpp:124
 msgid "Users: 0"
 msgstr "Käyttäjiä: 0"
 
-#: src/muuli_wdr.cpp:123
+#: src/muuli_wdr.cpp:125
 msgid ""
 "Users connected to the current server and an estimate of the total number of "
 "users."
@@ -3110,11 +3121,11 @@ msgstr ""
 "Yhdistettyjen käyttäjien määrä nykyisellä palvelimella sekä arvio kaikkien "
 "käyttäjien määrästä."
 
-#: src/muuli_wdr.cpp:131
+#: src/muuli_wdr.cpp:133
 msgid "Up: 0.0 | Down: 0.0"
 msgstr "Ylös: 0,0 | Alas: 0,0"
 
-#: src/muuli_wdr.cpp:132
+#: src/muuli_wdr.cpp:134
 msgid ""
 "Current average upload and download rates. If enabled the numbers in the "
 "braces signify the overhead from client communication."
@@ -3122,7 +3133,7 @@ msgstr ""
 "Nykyiset keskimääräiset lähetys- ja latausnopeudet. Mikäli aktivoitu, "
 "numerot suluissa näyttävät asiakasyhteyksien otsikkotietojen nopeuksia."
 
-#: src/muuli_wdr.cpp:139
+#: src/muuli_wdr.cpp:141
 msgid ""
 "Displays the connected status and active transfers. Red arrows signifies "
 "that you are currently not connected, yellow arrows signify that you have "
@@ -3134,287 +3145,297 @@ msgstr ""
 "palomuurin takana) ja vihreät nuolet että sinulla on HighID (paras "
 "yhdistettävyys)."
 
-#: src/muuli_wdr.cpp:142
+#: src/muuli_wdr.cpp:144
 msgid "Not Connected ..."
 msgstr "Ei yhdistetty ..."
 
-#: src/muuli_wdr.cpp:143
+#: src/muuli_wdr.cpp:145
 msgid "Currently connected server."
 msgstr "Palvelin johon yhdistetty."
 
-#: src/muuli_wdr.cpp:186
+#: src/muuli_wdr.cpp:188
 msgid "Search"
 msgstr "Etsi"
 
-#: src/muuli_wdr.cpp:192
+#: src/muuli_wdr.cpp:194
 msgid "Name:"
 msgstr "Nimi:"
 
-#: src/muuli_wdr.cpp:202 src/SearchDlg.cpp:109
+#: src/muuli_wdr.cpp:204 src/PlaylistImportDlg.cpp:210 src/SearchDlg.cpp:111
 msgid "Local"
 msgstr "Paikallinen"
 
-#: src/muuli_wdr.cpp:203
+#: src/muuli_wdr.cpp:205 src/PlaylistImportDlg.cpp:211
 msgid "Global"
 msgstr "Kaikkialta"
 
-#: src/muuli_wdr.cpp:210
+#: src/muuli_wdr.cpp:212
 msgid "Extended Parameters"
 msgstr "Laajat parametrit"
 
-#: src/muuli_wdr.cpp:214
+#: src/muuli_wdr.cpp:216
 msgid "Filtering"
 msgstr "Suodatus"
 
-#: src/muuli_wdr.cpp:223
+#: src/muuli_wdr.cpp:225
 msgid "File Type"
 msgstr "Tiedostotyyppi"
 
-#: src/muuli_wdr.cpp:227 src/OtherFunctions.cpp:196
+#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:197
 msgid "Any"
 msgstr "Kaikki"
 
-#: src/muuli_wdr.cpp:228 src/OtherFunctions.cpp:161
+#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:162
 msgid "Archives"
 msgstr "Pakatut"
 
-#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:154 src/OtherFunctions.cpp:636
+#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:155 src/OtherFunctions.cpp:637
 #: src/TransferWnd.cpp:357
 msgid "Audio"
 msgstr "Ääni"
 
-#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:168 src/OtherFunctions.cpp:638
+#: src/muuli_wdr.cpp:232
+#, fuzzy
+msgid "Audio (HD)"
+msgstr "Ääni"
+
+#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:169 src/OtherFunctions.cpp:639
 #: src/TransferWnd.cpp:359
 msgid "CD-Images"
 msgstr "CD-levykuvat"
 
-#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:175 src/OtherFunctions.cpp:639
+#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:176 src/OtherFunctions.cpp:640
 #: src/TransferWnd.cpp:360
 msgid "Pictures"
 msgstr "Kuvat"
 
-#: src/muuli_wdr.cpp:232 src/OtherFunctions.cpp:189
+#: src/muuli_wdr.cpp:235 src/OtherFunctions.cpp:190
 msgid "Programs"
 msgstr "Ohjelmat"
 
-#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:182
+#: src/muuli_wdr.cpp:236 src/OtherFunctions.cpp:183
 msgid "Texts"
 msgstr "Tekstiä"
 
-#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:147
+#: src/muuli_wdr.cpp:237 src/OtherFunctions.cpp:148
 msgid "Videos"
 msgstr "Videot"
 
-#: src/muuli_wdr.cpp:247
+#: src/muuli_wdr.cpp:238
+#, fuzzy
+msgid "Videos (HD)"
+msgstr "Videot"
+
+#: src/muuli_wdr.cpp:251
 msgid "Extension"
 msgstr "Pääte"
 
-#: src/muuli_wdr.cpp:251
+#: src/muuli_wdr.cpp:255
 msgid "Min Size"
 msgstr "Vähimmäiskoko"
 
-#: src/muuli_wdr.cpp:259 src/muuli_wdr.cpp:278
+#: src/muuli_wdr.cpp:263 src/muuli_wdr.cpp:282
 msgid "Bytes"
 msgstr "Tavua"
 
-#: src/muuli_wdr.cpp:260 src/muuli_wdr.cpp:279
+#: src/muuli_wdr.cpp:264 src/muuli_wdr.cpp:283
 msgid "KB"
 msgstr "KB"
 
-#: src/muuli_wdr.cpp:261 src/muuli_wdr.cpp:280 src/muuli_wdr.cpp:1536
-#: src/OtherFunctions.cpp:65
+#: src/muuli_wdr.cpp:265 src/muuli_wdr.cpp:284 src/muuli_wdr.cpp:1540
+#: src/OtherFunctions.cpp:66
 msgid "MB"
 msgstr "MB"
 
-#: src/muuli_wdr.cpp:262 src/muuli_wdr.cpp:281 src/OtherFunctions.cpp:67
+#: src/muuli_wdr.cpp:266 src/muuli_wdr.cpp:285 src/OtherFunctions.cpp:68
 msgid "GB"
 msgstr "GB"
 
-#: src/muuli_wdr.cpp:270
+#: src/muuli_wdr.cpp:274
 msgid "Max Size"
 msgstr "Enimmäiskoko"
 
-#: src/muuli_wdr.cpp:289
+#: src/muuli_wdr.cpp:293
 msgid "Availability"
 msgstr "Saatavuus"
 
-#: src/muuli_wdr.cpp:299
+#: src/muuli_wdr.cpp:303
 msgid "Filter:"
 msgstr "Suodatin:"
 
-#: src/muuli_wdr.cpp:305
+#: src/muuli_wdr.cpp:309
 msgid "Filter Results"
 msgstr "Suodata tulokset"
 
-#: src/muuli_wdr.cpp:309
+#: src/muuli_wdr.cpp:313
 msgid "Invert Result"
 msgstr "Käännä tulos"
 
-#: src/muuli_wdr.cpp:313
+#: src/muuli_wdr.cpp:317
 msgid "Hide Known Files"
 msgstr "Piilota tunnetut tiedostot"
 
-#: src/muuli_wdr.cpp:319 src/utils/aLinkCreator/src/alcframe.cpp:223
+#: src/muuli_wdr.cpp:323 src/utils/aLinkCreator/src/alcframe.cpp:223
 msgid "Start"
 msgstr "Käynnistä haku"
 
-#: src/muuli_wdr.cpp:324
+#: src/muuli_wdr.cpp:328
 msgid "More"
 msgstr "Hae lisää"
 
-#: src/muuli_wdr.cpp:325
+#: src/muuli_wdr.cpp:329
 msgid ""
 "Ask already-responded Kad peers to widen the search. Each click queries the "
 "next-closest peer for more contacts (KADEMLIA_FIND_VALUE_MORE), surfacing "
 "additional file matches that the search's initial alpha frontier missed."
 msgstr ""
 
-#: src/muuli_wdr.cpp:330
+#: src/muuli_wdr.cpp:334 src/PlaylistImportDlg.cpp:249
 msgid "Stop"
 msgstr "Pysäytä"
 
-#: src/muuli_wdr.cpp:335 src/muuli_wdr.cpp:1318 src/SearchListCtrl.cpp:666
+#: src/muuli_wdr.cpp:339 src/muuli_wdr.cpp:1322 src/SearchListCtrl.cpp:666
 msgid "Download"
 msgstr "Lataa"
 
-#: src/muuli_wdr.cpp:340
+#: src/muuli_wdr.cpp:344
 msgid "Reset Fields"
 msgstr "Nollaa kentät"
 
-#: src/muuli_wdr.cpp:350
+#: src/muuli_wdr.cpp:354
 msgid "Results"
 msgstr "Tulokset"
 
-#: src/muuli_wdr.cpp:376
+#: src/muuli_wdr.cpp:380
 msgid "Clears completed downloads"
 msgstr "Siivoaa valmistuneet lataukset pois näkyvistä"
 
-#: src/muuli_wdr.cpp:415
+#: src/muuli_wdr.cpp:419
 msgid "File sources:"
 msgstr "Tiedostolähteet:"
 
-#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:283
+#: src/muuli_wdr.cpp:470 src/muuli_wdr.cpp:1021 src/PrefsUnifiedDlg.cpp:283
 msgid "General"
 msgstr "Yleiset"
 
-#: src/muuli_wdr.cpp:471
+#: src/muuli_wdr.cpp:475
 msgid "Full Name :"
 msgstr "Koko nimi :"
 
-#: src/muuli_wdr.cpp:474 src/muuli_wdr.cpp:482 src/muuli_wdr.cpp:490
-#: src/muuli_wdr.cpp:502 src/muuli_wdr.cpp:510 src/muuli_wdr.cpp:518
-#: src/muuli_wdr.cpp:535 src/muuli_wdr.cpp:543 src/muuli_wdr.cpp:551
-#: src/muuli_wdr.cpp:559 src/muuli_wdr.cpp:567 src/muuli_wdr.cpp:575
-#: src/muuli_wdr.cpp:583 src/muuli_wdr.cpp:593 src/muuli_wdr.cpp:600
-#: src/muuli_wdr.cpp:622 src/muuli_wdr.cpp:630 src/muuli_wdr.cpp:638
-#: src/muuli_wdr.cpp:1032 src/muuli_wdr.cpp:1035 src/muuli_wdr.cpp:1047
-#: src/muuli_wdr.cpp:1054 src/muuli_wdr.cpp:1059 src/muuli_wdr.cpp:1066
-#: src/muuli_wdr.cpp:1071 src/muuli_wdr.cpp:1078 src/muuli_wdr.cpp:1083
-#: src/muuli_wdr.cpp:1090 src/muuli_wdr.cpp:1102 src/muuli_wdr.cpp:1112
-#: src/muuli_wdr.cpp:1119 src/muuli_wdr.cpp:1124 src/muuli_wdr.cpp:1131
-#: src/muuli_wdr.cpp:1136 src/muuli_wdr.cpp:1143 src/muuli_wdr.cpp:1157
-#: src/muuli_wdr.cpp:1164 src/muuli_wdr.cpp:1169 src/muuli_wdr.cpp:1176
-#: src/muuli_wdr.cpp:2826 src/muuli_wdr.cpp:2834 src/muuli_wdr.cpp:2842
+#: src/muuli_wdr.cpp:478 src/muuli_wdr.cpp:486 src/muuli_wdr.cpp:494
+#: src/muuli_wdr.cpp:506 src/muuli_wdr.cpp:514 src/muuli_wdr.cpp:522
+#: src/muuli_wdr.cpp:539 src/muuli_wdr.cpp:547 src/muuli_wdr.cpp:555
+#: src/muuli_wdr.cpp:563 src/muuli_wdr.cpp:571 src/muuli_wdr.cpp:579
+#: src/muuli_wdr.cpp:587 src/muuli_wdr.cpp:597 src/muuli_wdr.cpp:604
+#: src/muuli_wdr.cpp:626 src/muuli_wdr.cpp:634 src/muuli_wdr.cpp:642
+#: src/muuli_wdr.cpp:1036 src/muuli_wdr.cpp:1039 src/muuli_wdr.cpp:1051
+#: src/muuli_wdr.cpp:1058 src/muuli_wdr.cpp:1063 src/muuli_wdr.cpp:1070
+#: src/muuli_wdr.cpp:1075 src/muuli_wdr.cpp:1082 src/muuli_wdr.cpp:1087
+#: src/muuli_wdr.cpp:1094 src/muuli_wdr.cpp:1106 src/muuli_wdr.cpp:1116
+#: src/muuli_wdr.cpp:1123 src/muuli_wdr.cpp:1128 src/muuli_wdr.cpp:1135
+#: src/muuli_wdr.cpp:1140 src/muuli_wdr.cpp:1147 src/muuli_wdr.cpp:1161
+#: src/muuli_wdr.cpp:1168 src/muuli_wdr.cpp:1173 src/muuli_wdr.cpp:1180
+#: src/muuli_wdr.cpp:2839 src/muuli_wdr.cpp:2847 src/muuli_wdr.cpp:2855
 msgid "N/A"
 msgstr "Ei saatavilla"
 
-#: src/muuli_wdr.cpp:480
+#: src/muuli_wdr.cpp:484
 msgid "met-File :"
 msgstr "Osatiedosto (met) :"
 
-#: src/muuli_wdr.cpp:488
+#: src/muuli_wdr.cpp:492
 msgid "Hash :"
 msgstr "Tarkiste :"
 
-#: src/muuli_wdr.cpp:500
+#: src/muuli_wdr.cpp:504
 msgid "Filesize :"
 msgstr "Tiedostokoko :"
 
-#: src/muuli_wdr.cpp:508
+#: src/muuli_wdr.cpp:512
 msgid "Partfilestatus :"
 msgstr "Osatiedoston tila  :"
 
-#: src/muuli_wdr.cpp:516
+#: src/muuli_wdr.cpp:520
 msgid "Last seen complete :"
 msgstr "Viimeksi nähty kokonaisena :"
 
-#: src/muuli_wdr.cpp:524 src/Statistics.cpp:783
+#: src/muuli_wdr.cpp:528 src/Statistics.cpp:783
 msgid "Transfer"
 msgstr "Siirto"
 
-#: src/muuli_wdr.cpp:533
+#: src/muuli_wdr.cpp:537
 msgid "Found Sources :"
 msgstr "Löydetyt lähteet :"
 
-#: src/muuli_wdr.cpp:541
+#: src/muuli_wdr.cpp:545
 msgid "Transferring Sources :"
 msgstr "Siirtäviä lähteitä :"
 
-#: src/muuli_wdr.cpp:549
+#: src/muuli_wdr.cpp:553
 msgid "Filepart-Count :"
 msgstr "Osien määrä :"
 
-#: src/muuli_wdr.cpp:557
+#: src/muuli_wdr.cpp:561
 msgid "Available :"
 msgstr "Saatavilla :"
 
-#: src/muuli_wdr.cpp:565
+#: src/muuli_wdr.cpp:569
 msgid "Datarate :"
 msgstr "Siirtonopeus :"
 
-#: src/muuli_wdr.cpp:573
+#: src/muuli_wdr.cpp:577
 msgid "Download Active Time: "
 msgstr "Lataus ollut aktiivisena: "
 
-#: src/muuli_wdr.cpp:581
+#: src/muuli_wdr.cpp:585
 msgid "Transferred :"
 msgstr "Siirretty :"
 
-#: src/muuli_wdr.cpp:589
+#: src/muuli_wdr.cpp:593
 msgid "Completed Size :"
 msgstr "Valmiina :"
 
-#: src/muuli_wdr.cpp:611
+#: src/muuli_wdr.cpp:615
 msgid "Intelligent Corruption Handling"
 msgstr "Älykäs turmeltumien käsittely (I.C.H.)"
 
-#: src/muuli_wdr.cpp:620
+#: src/muuli_wdr.cpp:624
 msgid "Lost to corruption :"
 msgstr "Menetetty turmeltumille :"
 
-#: src/muuli_wdr.cpp:628
+#: src/muuli_wdr.cpp:632
 msgid "Gained by compression :"
 msgstr "Pakkaamalla saatu hyöty :"
 
-#: src/muuli_wdr.cpp:636
+#: src/muuli_wdr.cpp:640
 msgid "Packages saved by I.C.H. :"
 msgstr "Pelastetut paketit (I.C.H.) :"
 
-#: src/muuli_wdr.cpp:644
+#: src/muuli_wdr.cpp:648
 msgid "File Names"
 msgstr "Tiedostonimet"
 
-#: src/muuli_wdr.cpp:652
+#: src/muuli_wdr.cpp:656
 msgid "Takeover"
 msgstr "Muuta nimi"
 
-#: src/muuli_wdr.cpp:659
+#: src/muuli_wdr.cpp:663
 msgid "Cleanup"
 msgstr "Siivoa"
 
-#: src/muuli_wdr.cpp:673 src/muuli_wdr.cpp:729
+#: src/muuli_wdr.cpp:677 src/muuli_wdr.cpp:733
 msgid "Apply"
 msgstr "Käytä"
 
-#: src/muuli_wdr.cpp:677
+#: src/muuli_wdr.cpp:681
 msgid "Ok"
 msgstr "Ok"
 
-#: src/muuli_wdr.cpp:699
+#: src/muuli_wdr.cpp:703
 msgid "Comment/Rate file (Text will be visible to all users)"
 msgstr "Kommentoi/luokittele tiedosto (Teksti näkyy kaikille käyttäjille)"
 
-#: src/muuli_wdr.cpp:705
+#: src/muuli_wdr.cpp:709
 msgid ""
 "For a film you can say its length, its story, language ...\\n\\nand if it's "
 "a fake, you can tell that to other users of aMule."
@@ -3422,321 +3443,321 @@ msgstr ""
 "Elokuvalle voit kertoa sen pituuden, tarinan, kielen ...\\n\\nja mikäli se "
 "on väärennös, voit kertoa sen muille aMulen käyttäjille."
 
-#: src/muuli_wdr.cpp:713
+#: src/muuli_wdr.cpp:717
 msgid "File Quality"
 msgstr "Tiedoston laatu"
 
-#: src/muuli_wdr.cpp:718 src/OtherFunctions.cpp:216 src/OtherFunctions.cpp:222
+#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:217 src/OtherFunctions.cpp:223
 msgid "Not rated"
 msgstr "Ei luokitusta"
 
-#: src/muuli_wdr.cpp:719 src/OtherFunctions.cpp:217
+#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:218
 msgid "Invalid / Corrupt / Fake"
 msgstr "Epäkelpo / Turmeltunut / Väärennös"
 
-#: src/muuli_wdr.cpp:720 src/OtherFunctions.cpp:218
+#: src/muuli_wdr.cpp:724 src/OtherFunctions.cpp:219
 msgid "Poor"
 msgstr "Huono"
 
-#: src/muuli_wdr.cpp:721 src/OtherFunctions.cpp:219
+#: src/muuli_wdr.cpp:725 src/OtherFunctions.cpp:220
 msgid "Fair"
 msgstr "Kohtalainen"
 
-#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:220
+#: src/muuli_wdr.cpp:726 src/OtherFunctions.cpp:221
 msgid "Good"
 msgstr "Hyvä"
 
-#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:221
+#: src/muuli_wdr.cpp:727 src/OtherFunctions.cpp:222
 msgid "Excellent"
 msgstr "Erinomainen"
 
-#: src/muuli_wdr.cpp:726
+#: src/muuli_wdr.cpp:730
 msgid "Choose the file rating or advice users if the file is invalid ..."
 msgstr ""
 "Valitse tiedoston luokitus tai ilmoita muille käyttäjille jos tiedosto on "
 "viallinen ..."
 
-#: src/muuli_wdr.cpp:763
+#: src/muuli_wdr.cpp:767
 msgid "Refresh"
 msgstr "Päivitä"
 
-#: src/muuli_wdr.cpp:786
+#: src/muuli_wdr.cpp:790
 msgid "Downloading, please wait ..."
 msgstr "Lataan, odota hetki ..."
 
-#: src/muuli_wdr.cpp:790
+#: src/muuli_wdr.cpp:794
 msgid "Unknown size"
 msgstr "Koko on tuntematon"
 
-#: src/muuli_wdr.cpp:811
+#: src/muuli_wdr.cpp:815
 msgid "Required Information"
 msgstr "Vaadittavat tiedot"
 
-#: src/muuli_wdr.cpp:816
+#: src/muuli_wdr.cpp:820
 msgid "IP Address :"
 msgstr "IP-osoite :"
 
-#: src/muuli_wdr.cpp:820
+#: src/muuli_wdr.cpp:824
 msgid "Port :"
 msgstr "Portti :"
 
-#: src/muuli_wdr.cpp:826
+#: src/muuli_wdr.cpp:830
 msgid "Additional Information"
 msgstr "Lisätiedot"
 
-#: src/muuli_wdr.cpp:831
+#: src/muuli_wdr.cpp:835
 msgid "Username :"
 msgstr "Käyttäjänimi :"
 
-#: src/muuli_wdr.cpp:835
+#: src/muuli_wdr.cpp:839
 msgid "Userhash :"
 msgstr "Käyttäjätarkiste :"
 
-#: src/muuli_wdr.cpp:843 src/muuli_wdr.cpp:2189
+#: src/muuli_wdr.cpp:847 src/muuli_wdr.cpp:2202
 #: src/utils/aLinkCreator/src/alcframe.cpp:139
 msgid "Add"
 msgstr "Lisää"
 
-#: src/muuli_wdr.cpp:886
+#: src/muuli_wdr.cpp:890
 msgid "Download-Speed"
 msgstr "Latausnopeus"
 
-#: src/muuli_wdr.cpp:902 src/muuli_wdr.cpp:939 src/muuli_wdr.cpp:2287
+#: src/muuli_wdr.cpp:906 src/muuli_wdr.cpp:943 src/muuli_wdr.cpp:2300
 msgid "Current"
 msgstr "Nykyinen"
 
-#: src/muuli_wdr.cpp:910 src/muuli_wdr.cpp:947 src/muuli_wdr.cpp:2295
+#: src/muuli_wdr.cpp:914 src/muuli_wdr.cpp:951 src/muuli_wdr.cpp:2308
 msgid "Running average"
 msgstr "Yhtäjaksoinen keskiarvo"
 
-#: src/muuli_wdr.cpp:918 src/muuli_wdr.cpp:955 src/muuli_wdr.cpp:2303
+#: src/muuli_wdr.cpp:922 src/muuli_wdr.cpp:959 src/muuli_wdr.cpp:2316
 msgid "Session average"
 msgstr "Session keskiarvo"
 
-#: src/muuli_wdr.cpp:923
+#: src/muuli_wdr.cpp:927
 msgid "Upload-Speed"
 msgstr "Lähetysnopeus"
 
-#: src/muuli_wdr.cpp:960
+#: src/muuli_wdr.cpp:964
 msgid "Connections"
 msgstr "Yhteydet"
 
-#: src/muuli_wdr.cpp:976 src/muuli_wdr.cpp:1673
+#: src/muuli_wdr.cpp:980 src/muuli_wdr.cpp:1677
 msgid "Active downloads"
 msgstr "Aktiiviset lataukset"
 
-#: src/muuli_wdr.cpp:984
+#: src/muuli_wdr.cpp:988
 msgid "Active connections (1:1)"
 msgstr "Aktiiviset yhteydet (1:1)"
 
-#: src/muuli_wdr.cpp:992 src/muuli_wdr.cpp:1674
+#: src/muuli_wdr.cpp:996 src/muuli_wdr.cpp:1678
 msgid "Active uploads"
 msgstr "Aktiiviset lähetykset"
 
-#: src/muuli_wdr.cpp:997
+#: src/muuli_wdr.cpp:1001
 msgid "Statistics Tree"
 msgstr "Tilastopuu"
 
-#: src/muuli_wdr.cpp:1024
+#: src/muuli_wdr.cpp:1028
 msgid "Username:"
 msgstr "Käyttäjänimi:"
 
-#: src/muuli_wdr.cpp:1026
+#: src/muuli_wdr.cpp:1030
 msgid "Userhash:"
 msgstr "Käyttäjätarkiste:"
 
-#: src/muuli_wdr.cpp:1045
+#: src/muuli_wdr.cpp:1049
 msgid "Client software:"
 msgstr "Asiakasohjelma:"
 
-#: src/muuli_wdr.cpp:1052
+#: src/muuli_wdr.cpp:1056
 msgid "Client version:"
 msgstr "Asiakasversio:"
 
-#: src/muuli_wdr.cpp:1057 src/ServerWnd.cpp:263
+#: src/muuli_wdr.cpp:1061 src/ServerWnd.cpp:263
 msgid "IP address:"
 msgstr "IP-osoite:"
 
-#: src/muuli_wdr.cpp:1064
+#: src/muuli_wdr.cpp:1068
 msgid "User ID:"
 msgstr "Käyttäjätunniste:"
 
-#: src/muuli_wdr.cpp:1069
+#: src/muuli_wdr.cpp:1073
 msgid "Server IP:"
 msgstr "Palvelimen IP:"
 
-#: src/muuli_wdr.cpp:1076
+#: src/muuli_wdr.cpp:1080
 msgid "Server name:"
 msgstr "Palvelimen nimi:"
 
-#: src/muuli_wdr.cpp:1081
+#: src/muuli_wdr.cpp:1085
 msgid "Obfuscation:"
 msgstr "Kätkeminen:"
 
-#: src/muuli_wdr.cpp:1088
+#: src/muuli_wdr.cpp:1092
 msgid "Kad:"
 msgstr "Kad:"
 
-#: src/muuli_wdr.cpp:1095
+#: src/muuli_wdr.cpp:1099
 msgid "Transfers to client"
 msgstr "Siirrot asiakkaalle"
 
-#: src/muuli_wdr.cpp:1100
+#: src/muuli_wdr.cpp:1104
 msgid "Current request:"
 msgstr "Nykyinen pyyntö:"
 
-#: src/muuli_wdr.cpp:1110
+#: src/muuli_wdr.cpp:1114
 msgid "Average upload rate:"
 msgstr "Keskimääräinen lähetysnopeus:"
 
-#: src/muuli_wdr.cpp:1117
+#: src/muuli_wdr.cpp:1121
 msgid "Average download rate:"
 msgstr "Keskimääräinen latausnopeus:"
 
-#: src/muuli_wdr.cpp:1122
+#: src/muuli_wdr.cpp:1126
 msgid "Uploaded (session):"
 msgstr "Lähetetty (sessiossa):"
 
-#: src/muuli_wdr.cpp:1129
+#: src/muuli_wdr.cpp:1133
 msgid "Downloaded (session):"
 msgstr "Ladattu (sessiossa):"
 
-#: src/muuli_wdr.cpp:1134
+#: src/muuli_wdr.cpp:1138
 msgid "Uploaded (total):"
 msgstr "Lähetetty (yhteensä):"
 
-#: src/muuli_wdr.cpp:1141
+#: src/muuli_wdr.cpp:1145
 msgid "Downloaded (total):"
 msgstr "Ladattu (yhteensä):"
 
-#: src/muuli_wdr.cpp:1148
+#: src/muuli_wdr.cpp:1152
 msgid "Scores"
 msgstr "Pisteet"
 
-#: src/muuli_wdr.cpp:1155
+#: src/muuli_wdr.cpp:1159
 msgid "DL/UP modifier:"
 msgstr "Lähetys/vastaanotto-määre:"
 
-#: src/muuli_wdr.cpp:1162
+#: src/muuli_wdr.cpp:1166
 msgid "Secure ident:"
 msgstr "Turvattu tunnistus:"
 
-#: src/muuli_wdr.cpp:1167
+#: src/muuli_wdr.cpp:1171
 msgid "Queue rank:"
 msgstr "Sijoitus jonossa:"
 
-#: src/muuli_wdr.cpp:1174
+#: src/muuli_wdr.cpp:1178
 msgid "Queue score:"
 msgstr "Jonopisteet:"
 
-#: src/muuli_wdr.cpp:1198
+#: src/muuli_wdr.cpp:1202
 msgid "Nick"
 msgstr "Nimimerkki"
 
-#: src/muuli_wdr.cpp:1201
+#: src/muuli_wdr.cpp:1205
 msgid "https://amule-org.github.io - the multi-platform Mule"
 msgstr "https://amule-org.github.io - monen alustan Mule"
 
-#: src/muuli_wdr.cpp:1202
+#: src/muuli_wdr.cpp:1206
 msgid "This is the name that other users will see when connecting to you."
 msgstr "Tämä on nimi jonka muut käyttäjät näkevät yhdistäessään sinuun."
 
-#: src/muuli_wdr.cpp:1208
+#: src/muuli_wdr.cpp:1212
 msgid "Language: "
 msgstr "Kieli: "
 
-#: src/muuli_wdr.cpp:1209 src/muuli_wdr.cpp:1256 src/muuli_wdr.cpp:1260
-#: src/muuli_wdr.cpp:1263
+#: src/muuli_wdr.cpp:1213 src/muuli_wdr.cpp:1260 src/muuli_wdr.cpp:1264
+#: src/muuli_wdr.cpp:1267
 msgid "The delay before showing tool-tips."
 msgstr "Viive työkaluvihjeiden näyttämiseen."
 
-#: src/muuli_wdr.cpp:1214
+#: src/muuli_wdr.cpp:1218
 msgid "This specifies the language used on controls."
 msgstr "Tämä määrittää kontrolleissa käytetyn kielen."
 
-#: src/muuli_wdr.cpp:1217
+#: src/muuli_wdr.cpp:1221
 msgid "Check for new version at startup"
 msgstr "Tarkista uuden version saatavuus käynnistettäessä"
 
-#: src/muuli_wdr.cpp:1218
+#: src/muuli_wdr.cpp:1222
 msgid "Enabling this will make aMule check for new version at startup"
 msgstr ""
 "aMule tarkistaa käynnistyessään uuden version olemassaolon kun tämä on "
 "päällä."
 
-#: src/muuli_wdr.cpp:1225
+#: src/muuli_wdr.cpp:1229
 msgid "Start aMule automatically when I log in"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1226
+#: src/muuli_wdr.cpp:1230
 msgid ""
 "Registers a per-user autostart entry with the OS so aMule launches at login. "
 "If you move the aMule binary, launch aMule once manually afterwards to "
 "refresh the entry."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1229
+#: src/muuli_wdr.cpp:1233
 msgid "Start minimized"
 msgstr "Aloita pienennettynä"
 
-#: src/muuli_wdr.cpp:1230
+#: src/muuli_wdr.cpp:1234
 msgid "Enabling this makes aMule minimize itself upon start."
 msgstr "Tämä päällä aMule pienentää itsensä käynnistyessään."
 
-#: src/muuli_wdr.cpp:1233
+#: src/muuli_wdr.cpp:1237
 msgid "Prompt on exit"
 msgstr "Vahvista sulkeminen"
 
-#: src/muuli_wdr.cpp:1235
+#: src/muuli_wdr.cpp:1239
 msgid "Makes aMule prompt before exiting."
 msgstr "Amule kysyy varmistuksen ennen poistumista."
 
-#: src/muuli_wdr.cpp:1238
+#: src/muuli_wdr.cpp:1242
 msgid "Enable Tray Icon"
 msgstr "Näytä kuvake palkissa"
 
-#: src/muuli_wdr.cpp:1239
+#: src/muuli_wdr.cpp:1243
 msgid "This Enables/Disables the system tray (or taskbar) icon."
 msgstr ""
 "Tämä sallii tai estää kuvakkeen näyttämisen järjestelmä-/tehtäväpalkissa."
 
-#: src/muuli_wdr.cpp:1242
+#: src/muuli_wdr.cpp:1246
 msgid "Hide application window when close button is pressed"
 msgstr "Piilota sovelluksen ikkuna painettaessa sulje -nappulaa"
 
-#: src/muuli_wdr.cpp:1245
+#: src/muuli_wdr.cpp:1249
 msgid "Minimize to Tray Icon"
 msgstr "Pienennä palkkikuvakkeeksi"
 
-#: src/muuli_wdr.cpp:1246
+#: src/muuli_wdr.cpp:1250
 msgid ""
 "Enabling this will make aMule minimize to the System Tray, rather than the "
 "taskbar."
 msgstr "Tämä päällä aMule pienentyy järjestelmäpalkkiin tehtäväpalkin sijaan."
 
-#: src/muuli_wdr.cpp:1249
+#: src/muuli_wdr.cpp:1253
 msgid "Show notifications when finished downloading"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1250
+#: src/muuli_wdr.cpp:1254
 msgid ""
 "Enabling this will make aMule to show notifications when finished "
 "downloading."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1255
+#: src/muuli_wdr.cpp:1259
 msgid "Tooltip delay time: "
 msgstr "Työkaluvihjeiden viive:"
 
-#: src/muuli_wdr.cpp:1262
+#: src/muuli_wdr.cpp:1266
 msgid "seconds"
 msgstr "sekuntia"
 
-#: src/muuli_wdr.cpp:1266
+#: src/muuli_wdr.cpp:1270
 msgid "Browser Selection"
 msgstr "Selaimen valinta"
 
-#: src/muuli_wdr.cpp:1272
+#: src/muuli_wdr.cpp:1276
 msgid ""
 "Enter your browser name here. Leave this field empty to use the system "
 "default browser."
@@ -3744,81 +3765,81 @@ msgstr ""
 "Syötä tähän selaimesi nimi. Jätä tyhjäksi jos haluat käyttää järjestelmän "
 "oletusselainta."
 
-#: src/muuli_wdr.cpp:1275 src/muuli_wdr.cpp:1292 src/muuli_wdr.cpp:1569
-#: src/muuli_wdr.cpp:1581 src/muuli_wdr.cpp:2502
+#: src/muuli_wdr.cpp:1279 src/muuli_wdr.cpp:1296 src/muuli_wdr.cpp:1573
+#: src/muuli_wdr.cpp:1585 src/muuli_wdr.cpp:2515
 #: src/utils/aLinkCreator/src/alcframe.cpp:136
 #: src/utils/wxCas/src/wxcasprefs.cpp:56 src/utils/wxCas/src/wxcasprefs.cpp:131
 msgid "Browse"
 msgstr "Selaa"
 
-#: src/muuli_wdr.cpp:1279
+#: src/muuli_wdr.cpp:1283
 msgid "Open in new tab if possible"
 msgstr "Avaa uuteen välilehteen mikäli mahdollista"
 
-#: src/muuli_wdr.cpp:1281
+#: src/muuli_wdr.cpp:1285
 msgid "Open the web page in a new tab instead of in a new window when possible"
 msgstr ""
 "Avaa verkkosivun uuteen välilehteen uuden ikkunan sijaan kun se on "
 "mahdollista"
 
-#: src/muuli_wdr.cpp:1285
+#: src/muuli_wdr.cpp:1289
 msgid "Video Player"
 msgstr "Videotoistin"
 
-#: src/muuli_wdr.cpp:1312
+#: src/muuli_wdr.cpp:1316
 msgid "Bandwidth limits"
 msgstr "Kaistankäytön rajoitukset"
 
-#: src/muuli_wdr.cpp:1326
+#: src/muuli_wdr.cpp:1330
 msgid "Upload"
 msgstr "Lähetys"
 
-#: src/muuli_wdr.cpp:1334
+#: src/muuli_wdr.cpp:1338
 msgid "Slot Allocation"
 msgstr "Paikkavaraus"
 
-#: src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1347
 msgid "Ports"
 msgstr "Portit"
 
-#: src/muuli_wdr.cpp:1349
+#: src/muuli_wdr.cpp:1353
 msgid "Standard TCP Port "
 msgstr "Vakio TCP-portti"
 
-#: src/muuli_wdr.cpp:1353
+#: src/muuli_wdr.cpp:1357
 msgid "This is the standard eD2k port and cannot be disabled."
 msgstr "Tämä on vakio eD2k-portti eikä sitä voi kytkeä pois päältä."
 
-#: src/muuli_wdr.cpp:1356
+#: src/muuli_wdr.cpp:1360
 msgid "UDP port for server requests (TCP+3):"
 msgstr "UDP-portti palvelinpyyntöihin (TCP+3):"
 
-#: src/muuli_wdr.cpp:1358
+#: src/muuli_wdr.cpp:1362
 msgid "4665"
 msgstr "4665"
 
-#: src/muuli_wdr.cpp:1361
+#: src/muuli_wdr.cpp:1365
 msgid "Extended UDP port (Kad / global search) "
 msgstr "Laajennettu UDP-portti (Kad / haku kaikkialta)."
 
-#: src/muuli_wdr.cpp:1365
+#: src/muuli_wdr.cpp:1369
 msgid "This UDP port is used for extended eD2k requests and Kad network"
 msgstr ""
 "Tätä UDP-porttia käytetään laajennettuihin eD2k-hakuihin sekä Kad-verkossa"
 
-#: src/muuli_wdr.cpp:1368
+#: src/muuli_wdr.cpp:1372
 msgid "Enable UPnP for router port forwarding"
 msgstr "Käytä UPnP:tä reitittimen portinohjauksessa"
 
-#: src/muuli_wdr.cpp:1372
+#: src/muuli_wdr.cpp:1376
 msgid "UPnP TCP Port (Optional):"
 msgstr "UPnP:n TCP-portti (Valinnainen):"
 
-#: src/muuli_wdr.cpp:1382
+#: src/muuli_wdr.cpp:1386
 msgid "Bind local address to IP (empty for any):"
 msgstr "Sido paikallinen osoite IP:hen (tyhjä sallii mihin tahansa):"
 
-#: src/muuli_wdr.cpp:1385
+#: src/muuli_wdr.cpp:1389
 msgid ""
 "Advanced users only: If you have multiple network interfaces, enter the "
 "address of the interface to which aMule should be bound."
@@ -3826,115 +3847,115 @@ msgstr ""
 "Vain edistyneille käyttäjille: mikäli sinulla on useampia verkkoliitäntöjä, "
 "syötä sen liitännän osoite johon haluat aMulen sidottavan."
 
-#: src/muuli_wdr.cpp:1391
+#: src/muuli_wdr.cpp:1395
 msgid "Max sources per downloading file:"
 msgstr "Lähteitä enintään tiedostoa kohden:"
 
-#: src/muuli_wdr.cpp:1395
+#: src/muuli_wdr.cpp:1399
 msgid "Max simultaneous connections:"
 msgstr "Yhtäaikaisten yhteyksien enimmäismäärä:"
 
-#: src/muuli_wdr.cpp:1405
+#: src/muuli_wdr.cpp:1409
 msgid "Kademlia"
 msgstr "Kademlia"
 
-#: src/muuli_wdr.cpp:1408 src/muuli_wdr.cpp:2768
+#: src/muuli_wdr.cpp:1412 src/muuli_wdr.cpp:2781
 msgid "ED2K"
 msgstr "ED2K"
 
-#: src/muuli_wdr.cpp:1415
+#: src/muuli_wdr.cpp:1419
 msgid "Autoconnect on startup"
 msgstr "Yhdistä automaattisesti käynnistettäessä"
 
-#: src/muuli_wdr.cpp:1418
+#: src/muuli_wdr.cpp:1422
 msgid "Reconnect on loss"
 msgstr "Yhdistä uudelleen yhteyden katketessa"
 
-#: src/muuli_wdr.cpp:1440
+#: src/muuli_wdr.cpp:1444
 msgid "Remove dead server after"
 msgstr "Poista toimimattomat palvelimet"
 
-#: src/muuli_wdr.cpp:1444
+#: src/muuli_wdr.cpp:1448
 msgid "retries"
 msgstr "yrityksen jälkeen"
 
-#: src/muuli_wdr.cpp:1449
+#: src/muuli_wdr.cpp:1453
 msgid "Auto-update server list at startup"
 msgstr "Päivitä palvelinlista käynnistettäessä"
 
-#: src/muuli_wdr.cpp:1452
+#: src/muuli_wdr.cpp:1456
 msgid "List"
 msgstr "Lista"
 
-#: src/muuli_wdr.cpp:1455
+#: src/muuli_wdr.cpp:1459
 msgid "Update server list when connecting to a server"
 msgstr "Päivitä palvelinlista yhdistettäessä palvelimelle"
 
-#: src/muuli_wdr.cpp:1458
+#: src/muuli_wdr.cpp:1462
 msgid "Update server list when a client connects"
 msgstr "Päivitä palvelinlista asiakkaan yhdistäessä"
 
-#: src/muuli_wdr.cpp:1461
+#: src/muuli_wdr.cpp:1465
 msgid "Use priority system"
 msgstr "Käytä tärkeysjärjestystä"
 
-#: src/muuli_wdr.cpp:1465
+#: src/muuli_wdr.cpp:1469
 msgid "Use smart LowID check on connect"
 msgstr "Käytä älykästä LowID-tarkistusta yhdistettäessä"
 
-#: src/muuli_wdr.cpp:1469
+#: src/muuli_wdr.cpp:1473
 msgid "Safe connect"
 msgstr "Turvallinen yhdistäminen"
 
-#: src/muuli_wdr.cpp:1473
+#: src/muuli_wdr.cpp:1477
 msgid "Autoconnect to servers in static list only"
 msgstr "Yhdistä automaattisesti vain pysyville palvelimille"
 
-#: src/muuli_wdr.cpp:1476
+#: src/muuli_wdr.cpp:1480
 msgid "Set manually added servers to High Priority"
 msgstr "Aseta käsin syötetyt palvelimet korkealle tärkeydelle"
 
-#: src/muuli_wdr.cpp:1494
+#: src/muuli_wdr.cpp:1498
 msgid "Intelligent Corruption Handling (I.C.H.)"
 msgstr "Älykäs turmeltumien käsittely (I.C.H.)"
 
-#: src/muuli_wdr.cpp:1497
+#: src/muuli_wdr.cpp:1501
 msgid "Enable"
 msgstr "Käytä"
 
-#: src/muuli_wdr.cpp:1500
+#: src/muuli_wdr.cpp:1504
 msgid "Advanced I.C.H. trusts every hash (not recommended)"
 msgstr "Kehittynyt I.C.H. luottaa kaikkiin tarkisteisiin (ei suositella)"
 
-#: src/muuli_wdr.cpp:1507
+#: src/muuli_wdr.cpp:1511
 msgid "Add files to download in pause mode"
 msgstr "Lisää tiedostot lataukseen tauotettuna"
 
-#: src/muuli_wdr.cpp:1509
+#: src/muuli_wdr.cpp:1513
 msgid "Add files to download with auto priority"
 msgstr "Lisää tiedostot lataukseen tärkeys automaattisella"
 
-#: src/muuli_wdr.cpp:1512
+#: src/muuli_wdr.cpp:1516
 msgid "Try to download first and last chunks first"
 msgstr "Yritä ladata ensimmäiset ja viimeiset palat ensin"
 
-#: src/muuli_wdr.cpp:1515
+#: src/muuli_wdr.cpp:1519
 msgid "Start next paused file when a file completes"
 msgstr "Käynnistä seuraava tauotetty tiedosto kun tiedosto valmistuu"
 
-#: src/muuli_wdr.cpp:1518
+#: src/muuli_wdr.cpp:1522
 msgid "From the same category"
 msgstr "Samasta luokasta"
 
-#: src/muuli_wdr.cpp:1520
+#: src/muuli_wdr.cpp:1524
 msgid "In alphabetic order"
 msgstr "Aakkosellisessa järjestyksessä"
 
-#: src/muuli_wdr.cpp:1522
+#: src/muuli_wdr.cpp:1526
 msgid "Preallocate disk space for new files"
 msgstr "Esivaraa levytila uusille tiedostoille"
 
-#: src/muuli_wdr.cpp:1523
+#: src/muuli_wdr.cpp:1527
 msgid ""
 "For new files preallocates disk space for the whole file, thus reduces "
 "fragmentation"
@@ -3942,35 +3963,35 @@ msgstr ""
 "Uusia tiedostoja lisätessä varaa levytilaa koko tiedostolle, vähentää "
 "pirstaloitumista"
 
-#: src/muuli_wdr.cpp:1528
+#: src/muuli_wdr.cpp:1532
 msgid "Stop downloads when free disk space reaches "
 msgstr "Pysäytä lataukset kun tyhjän levytilan määrä saavuttaa "
 
-#: src/muuli_wdr.cpp:1529
+#: src/muuli_wdr.cpp:1533
 msgid "Select this if you want aMule to check your disk space"
 msgstr "Valitse tämä mikäli haluat aMulen tarkistavan vapaan levytilan määrän"
 
-#: src/muuli_wdr.cpp:1533
+#: src/muuli_wdr.cpp:1537
 msgid "Enter here the min disk space desired."
 msgstr "Syötä tähän levytila jonka haluat jättää vapaaksi."
 
-#: src/muuli_wdr.cpp:1539
+#: src/muuli_wdr.cpp:1543
 msgid "Save 10 sources on rare files (< 20 sources)"
 msgstr "Tallenna 10 lähdettä harvinaisille tiedostoille (< 20 lähdettä)"
 
-#: src/muuli_wdr.cpp:1543 src/Statistics.cpp:785
+#: src/muuli_wdr.cpp:1547 src/Statistics.cpp:785
 msgid "Uploads"
 msgstr "Lähetykset"
 
-#: src/muuli_wdr.cpp:1546
+#: src/muuli_wdr.cpp:1550
 msgid "Add new shared files with auto priority"
 msgstr "Lisää uudet jaetut tiedostot tärkeys automaattisella"
 
-#: src/muuli_wdr.cpp:1563
+#: src/muuli_wdr.cpp:1567
 msgid "Destination folder for downloads"
 msgstr "Kansio ladatuille tiedostoille"
 
-#: src/muuli_wdr.cpp:1567
+#: src/muuli_wdr.cpp:1571
 msgid ""
 "Completed downloads are stored here. All files in this folder are "
 "automatically shared with other peers.\n"
@@ -3978,269 +3999,269 @@ msgid ""
 "aMule-only sub-folder."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1570
+#: src/muuli_wdr.cpp:1574
 msgid ""
 "Pick the folder where completed downloads will be stored. All files in that "
 "folder will be shared with other peers."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1574
+#: src/muuli_wdr.cpp:1578
 msgid "(All files in this folder are shared with other peers)"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1576
+#: src/muuli_wdr.cpp:1580
 msgid "Folder for temporary download files"
 msgstr "Kansio latauksen väliaikaisille tiedostoille"
 
-#: src/muuli_wdr.cpp:1584
+#: src/muuli_wdr.cpp:1588
 msgid "Shared folders"
 msgstr "Jaetut kansiot"
 
-#: src/muuli_wdr.cpp:1587
+#: src/muuli_wdr.cpp:1591
 msgid "(Right click on folder icon for recursive share)"
 msgstr ""
 "(Klikkaa oikealla painikkeella kansion kuvaketta jakaaksesi rekursiivisesti)"
 
-#: src/muuli_wdr.cpp:1593
+#: src/muuli_wdr.cpp:1597
 msgid "Share hidden files"
 msgstr "Jaa piilotiedostot"
 
-#: src/muuli_wdr.cpp:1599
+#: src/muuli_wdr.cpp:1603
 msgid "Automatically rescan shared folders for changes"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1605
+#: src/muuli_wdr.cpp:1609
 msgid "Follow symbolic links in shared folders"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1624
+#: src/muuli_wdr.cpp:1628
 msgid "Graphs"
 msgstr "Kuvaajat"
 
-#: src/muuli_wdr.cpp:1627 src/muuli_wdr.cpp:1689
+#: src/muuli_wdr.cpp:1631 src/muuli_wdr.cpp:1693
 msgid "Update delay : 5 secs"
 msgstr "Päivitysväli : 5 sekuntia"
 
-#: src/muuli_wdr.cpp:1631
+#: src/muuli_wdr.cpp:1635
 msgid "Time for average graph: 100 mins"
 msgstr "Keskimääräiskuvaajan aika: 100 minuuttia"
 
-#: src/muuli_wdr.cpp:1635
+#: src/muuli_wdr.cpp:1639
 msgid "Connections Graph Scale: 100 "
 msgstr "Yhteyskuvaajan Skaala: 100 "
 
-#: src/muuli_wdr.cpp:1642
+#: src/muuli_wdr.cpp:1646
 msgid "Download graph scale:"
 msgstr "Latauskuvaajan skaala:"
 
-#: src/muuli_wdr.cpp:1650
+#: src/muuli_wdr.cpp:1654
 msgid "Upload graph scale:"
 msgstr "Lähetyskuvaajan skaala:"
 
-#: src/muuli_wdr.cpp:1660
+#: src/muuli_wdr.cpp:1664
 #, fuzzy
 msgid "Colors: "
 msgstr "Värit: "
 
-#: src/muuli_wdr.cpp:1664
+#: src/muuli_wdr.cpp:1668
 msgid "Background"
 msgstr "Taustaväri"
 
-#: src/muuli_wdr.cpp:1665
+#: src/muuli_wdr.cpp:1669
 msgid "Grid"
 msgstr "Ruudukko"
 
-#: src/muuli_wdr.cpp:1666
+#: src/muuli_wdr.cpp:1670
 msgid "Download current"
 msgstr "Hetkittäinen lataus"
 
-#: src/muuli_wdr.cpp:1667
+#: src/muuli_wdr.cpp:1671
 msgid "Download running average"
 msgstr "Latauksen yhtäjaksoinen keskiarvo"
 
-#: src/muuli_wdr.cpp:1668
+#: src/muuli_wdr.cpp:1672
 msgid "Download session average"
 msgstr "Latauksen keskiarvo sessiossa"
 
-#: src/muuli_wdr.cpp:1669
+#: src/muuli_wdr.cpp:1673
 msgid "Upload current"
 msgstr "Hetkittäinen lähetys"
 
-#: src/muuli_wdr.cpp:1670
+#: src/muuli_wdr.cpp:1674
 msgid "Upload running average"
 msgstr "Lähetyksen yhtäjaksoinen keskiarvo"
 
-#: src/muuli_wdr.cpp:1671
+#: src/muuli_wdr.cpp:1675
 msgid "Upload session average"
 msgstr "Lähetyksen keskiarvo sessiossa"
 
-#: src/muuli_wdr.cpp:1672
+#: src/muuli_wdr.cpp:1676
 msgid "Active connections"
 msgstr "Aktiiviset yhteydet"
 
-#: src/muuli_wdr.cpp:1675
+#: src/muuli_wdr.cpp:1679
 #, fuzzy
 msgid "Systray Icon Speed Bar"
 msgstr "Järjestelmäpalkin nopeusnäyttö"
 
-#: src/muuli_wdr.cpp:1676
+#: src/muuli_wdr.cpp:1680
 msgid "Kad-nodes current"
 msgstr "Kad-yhteyksiä tällä hetkellä"
 
-#: src/muuli_wdr.cpp:1677
+#: src/muuli_wdr.cpp:1681
 msgid "Kad-nodes running"
 msgstr "Kad-yhteyksiä aktiivisena"
 
-#: src/muuli_wdr.cpp:1678
+#: src/muuli_wdr.cpp:1682
 msgid "Kad-nodes session"
 msgstr "Kad-yhteyksiä sessiossa"
 
-#: src/muuli_wdr.cpp:1682 src/muuli_wdr.cpp:2062
+#: src/muuli_wdr.cpp:1686 src/muuli_wdr.cpp:2075
 msgid "Select"
 msgstr "Valitse"
 
-#: src/muuli_wdr.cpp:1686
+#: src/muuli_wdr.cpp:1690
 msgid "Tree"
 msgstr "Puu"
 
-#: src/muuli_wdr.cpp:1696
+#: src/muuli_wdr.cpp:1700
 msgid "Number of Client Versions shown (0=unlimited)"
 msgstr "Näytettävien asiakasversioiden määrä (0=rajoittamattomasti)"
 
-#: src/muuli_wdr.cpp:1721
+#: src/muuli_wdr.cpp:1725
 msgid "!!! WARNING !!!"
 msgstr "!!! VAROITUS !!!"
 
-#: src/muuli_wdr.cpp:1733
+#: src/muuli_wdr.cpp:1737
 msgid "Max new connections / 5 secs"
 msgstr "Enimmäismäärä uusia yhteyksiä / 5 s"
 
-#: src/muuli_wdr.cpp:1738
+#: src/muuli_wdr.cpp:1742
 msgid "File Buffer Size: 240000 bytes"
 msgstr "Tiedostopuskurin koko: 240000 tavua"
 
-#: src/muuli_wdr.cpp:1742
+#: src/muuli_wdr.cpp:1746
 msgid "Upload Queue Size: 5000 clients"
 msgstr "Lähetysjonon koko: 5000 asiakasta"
 
-#: src/muuli_wdr.cpp:1746
+#: src/muuli_wdr.cpp:1750
 msgid "Server connection refresh interval: Disable"
 msgstr "Palvelinyhteyden päivitysväli: Poissa käytöstä"
 
-#: src/muuli_wdr.cpp:1750
+#: src/muuli_wdr.cpp:1754
 msgid "Disable computer's timed standby mode"
 msgstr "Poista käytöstä tietokoneen ajastettu siirtyminen valmiustilaan"
 
-#: src/muuli_wdr.cpp:1769
+#: src/muuli_wdr.cpp:1773
 msgid "Skin to use: "
 msgstr "Käytettävä teema: "
 
-#: src/muuli_wdr.cpp:1781
+#: src/muuli_wdr.cpp:1785
 #, fuzzy
 msgid "Colour scheme: "
 msgstr "Värit: "
 
-#: src/muuli_wdr.cpp:1788 src/utils/wxCas/src/wxcasframe.cpp:142
+#: src/muuli_wdr.cpp:1792 src/utils/wxCas/src/wxcasframe.cpp:142
 msgid "System"
 msgstr "Järjestelmä"
 
-#: src/muuli_wdr.cpp:1789
+#: src/muuli_wdr.cpp:1793
 msgid "Light"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1790
+#: src/muuli_wdr.cpp:1794
 msgid "Dark"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1793
+#: src/muuli_wdr.cpp:1806
 msgid ""
 "Menus and some native controls keep the system colours; the lists, panels "
 "and graphs follow this setting."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1796
+#: src/muuli_wdr.cpp:1809
 msgid "Show \"Fast eD2k Links Handler\" in every window."
 msgstr "Näytä \"Nopea eD2k-linkkien käsittelijä\" jokaisessa ikkunassa."
 
-#: src/muuli_wdr.cpp:1799
+#: src/muuli_wdr.cpp:1812
 msgid "Show extended info on categories tabs"
 msgstr "Näytä laajennetut tiedot luokitteluvälilehdillä"
 
-#: src/muuli_wdr.cpp:1802
+#: src/muuli_wdr.cpp:1815
 msgid "Show application version on title"
 msgstr "Näytä sovelluksen versio otsikossa"
 
-#: src/muuli_wdr.cpp:1804
+#: src/muuli_wdr.cpp:1817
 msgid "Show transfer rates on title"
 msgstr "Näytä siirtonopeudet otsikossa"
 
-#: src/muuli_wdr.cpp:1806
+#: src/muuli_wdr.cpp:1819
 msgid "Before application name"
 msgstr "Ennen sovelluksen nimeä"
 
-#: src/muuli_wdr.cpp:1808
+#: src/muuli_wdr.cpp:1821
 msgid "After application name"
 msgstr "Sovelluksen nimen perässä"
 
-#: src/muuli_wdr.cpp:1811
+#: src/muuli_wdr.cpp:1824
 msgid "Show overhead bandwidth"
 msgstr "Näytä otsikkotietoihin kuluva kaista"
 
-#: src/muuli_wdr.cpp:1815
+#: src/muuli_wdr.cpp:1828
 msgid "Vertical toolbar orientation"
 msgstr "Pystysuuntainen työkalupalkki"
 
-#: src/muuli_wdr.cpp:1822
+#: src/muuli_wdr.cpp:1835
 #, fuzzy
 msgid "Show a flag for clients"
 msgstr "Näytä asiakkaiden valtioiden liput"
 
-#: src/muuli_wdr.cpp:1823
+#: src/muuli_wdr.cpp:1836
 msgid ""
 "Every peer flies the same colours. There is no country lookup in this build."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1825
+#: src/muuli_wdr.cpp:1838
 msgid "Download Queue Files"
 msgstr "Latausjonon tiedostot"
 
-#: src/muuli_wdr.cpp:1828
+#: src/muuli_wdr.cpp:1841
 msgid "Show progress percentage"
 msgstr "Näytä edistyminen prosentteina"
 
-#: src/muuli_wdr.cpp:1834
+#: src/muuli_wdr.cpp:1847
 msgid "Show progress bar"
 msgstr "Näytä edistymispalkki"
 
-#: src/muuli_wdr.cpp:1837
+#: src/muuli_wdr.cpp:1850
 msgid "Flat"
 msgstr "Tasainen"
 
-#: src/muuli_wdr.cpp:1841
+#: src/muuli_wdr.cpp:1854
 msgid "Round"
 msgstr "Pyöreä"
 
-#: src/muuli_wdr.cpp:1844
+#: src/muuli_wdr.cpp:1857
 msgid "Auto-sort files (high CPU)"
 msgstr "Järjestä tiedostot automaattisesti (iso suorittimen käyttö)"
 
-#: src/muuli_wdr.cpp:1846
+#: src/muuli_wdr.cpp:1859
 msgid "aMule will sort the columns in your download list automatically"
 msgstr "aMule järjestää sarakkeet latauslistassasi automaattisesti"
 
-#: src/muuli_wdr.cpp:1863
+#: src/muuli_wdr.cpp:1876
 msgid "External Connection Parameters"
 msgstr "Etäyhteyksien asetukset"
 
-#: src/muuli_wdr.cpp:1866
+#: src/muuli_wdr.cpp:1879
 msgid "Accept external connections"
 msgstr "Hyväksy etäyhteydet"
 
-#: src/muuli_wdr.cpp:1873
+#: src/muuli_wdr.cpp:1886
 msgid "IP of the listening interface:"
 msgstr "Kuunneltavan verkkoliitännän IP:"
 
-#: src/muuli_wdr.cpp:1876
+#: src/muuli_wdr.cpp:1889
 msgid ""
 "Enter here a valid ip in the a.b.c.d format for the listening EC interface. "
 "An empty field or 0.0.0.0 will mean any interface."
@@ -4248,115 +4269,115 @@ msgstr ""
 "Syötä tähän sen verkkoliitännän ip jota kuunnellaan etäyhteyksiä varten. "
 "Tyhjä tai 0.0.0.0 tarkoittaa kaikkia verkkoliitäntöjä."
 
-#: src/muuli_wdr.cpp:1882 src/muuli_wdr.cpp:1928
+#: src/muuli_wdr.cpp:1895 src/muuli_wdr.cpp:1941
 msgid "TCP port:"
 msgstr "TCP-portti:"
 
-#: src/muuli_wdr.cpp:1888
+#: src/muuli_wdr.cpp:1901
 msgid "Enable UPnP port forwarding on the EC port"
 msgstr "Kytke päälle UPnP-portinohjaus etäyhteysportissa"
 
-#: src/muuli_wdr.cpp:1892 src/muuli_wdr.cpp:2640
+#: src/muuli_wdr.cpp:1905 src/muuli_wdr.cpp:2653
 #: src/utils/wxCas/src/wxcasprefs.cpp:188
 msgid "Password"
 msgstr "Salasana"
 
-#: src/muuli_wdr.cpp:1898
+#: src/muuli_wdr.cpp:1911
 msgid "Web server parameters"
 msgstr "Web-palvelimen asetukset"
 
-#: src/muuli_wdr.cpp:1901
+#: src/muuli_wdr.cpp:1914
 msgid "Run webserver on startup"
 msgstr "Käynnistä web-palvelin käynnistettäessä"
 
-#: src/muuli_wdr.cpp:1907
+#: src/muuli_wdr.cpp:1920
 msgid "Web template"
 msgstr "Web-sapluuna"
 
-#: src/muuli_wdr.cpp:1912
+#: src/muuli_wdr.cpp:1925
 msgid "Full rights password"
 msgstr "Täysien oikeuksien salasana"
 
-#: src/muuli_wdr.cpp:1916
+#: src/muuli_wdr.cpp:1929
 msgid "Enable Low rights User"
 msgstr "Salli rajoitettujen oikeuksien käyttäjä"
 
-#: src/muuli_wdr.cpp:1921
+#: src/muuli_wdr.cpp:1934
 msgid "Low rights password"
 msgstr "Rajoitettujen oikeuksien salasana"
 
-#: src/muuli_wdr.cpp:1935
+#: src/muuli_wdr.cpp:1948
 msgid "Enable UPnP port forwarding of the web server port"
 msgstr "Käytä UPnP-portinohjausta web-palvelimen portissa"
 
-#: src/muuli_wdr.cpp:1940
+#: src/muuli_wdr.cpp:1953
 msgid "Web server UPnP TCP port (Optional)"
 msgstr "Web-palvelimen UPnP TCP-portti (Valinnainen)"
 
-#: src/muuli_wdr.cpp:1948
+#: src/muuli_wdr.cpp:1961
 msgid "Page Refresh Time (in secs)"
 msgstr "Sivun päivitysväli (sekunneissa)"
 
-#: src/muuli_wdr.cpp:1955
+#: src/muuli_wdr.cpp:1968
 msgid "Enable Gzip compression"
 msgstr "Salli gzip-pakkaus"
 
-#: src/muuli_wdr.cpp:1986 src/muuli_wdr.cpp:2069 src/ServerWnd.cpp:232
+#: src/muuli_wdr.cpp:1999 src/muuli_wdr.cpp:2082 src/ServerWnd.cpp:232
 #: src/ServerWnd.cpp:237
 msgid "OK"
 msgstr "OK"
 
-#: src/muuli_wdr.cpp:1988
+#: src/muuli_wdr.cpp:2001
 msgid "Click here to apply any changes made to the preferences."
 msgstr "Napsauta tästä saattaaksesi voimaan asetuksiin tehdyt muutokset."
 
-#: src/muuli_wdr.cpp:1991
+#: src/muuli_wdr.cpp:2004
 msgid "Reset any changes made to the preferences."
 msgstr "Nollaa asetuksiin tekemäsi muutokset."
 
-#: src/muuli_wdr.cpp:2013
+#: src/muuli_wdr.cpp:2026
 msgid "Title :"
 msgstr "Otsikko :"
 
-#: src/muuli_wdr.cpp:2020
+#: src/muuli_wdr.cpp:2033
 msgid "Comment :"
 msgstr "Kommentti :"
 
-#: src/muuli_wdr.cpp:2027
+#: src/muuli_wdr.cpp:2040
 msgid "Incoming Dir :"
 msgstr "Saapuvien kansio :"
 
-#: src/muuli_wdr.cpp:2036
+#: src/muuli_wdr.cpp:2049
 msgid "Change priority for new assigned files :"
 msgstr "Vaihda tärkeyttä uusille sijoitetuille tiedostoille :"
 
-#: src/muuli_wdr.cpp:2040
+#: src/muuli_wdr.cpp:2053
 msgid "Don't change"
 msgstr "Älä vaihda"
 
-#: src/muuli_wdr.cpp:2052
+#: src/muuli_wdr.cpp:2065
 msgid "Select color for this Category (currently selected) :"
 msgstr "Valitse väri tälle luokalle (valittuna) :"
 
-#: src/muuli_wdr.cpp:2117 src/muuli_wdr.cpp:2139
+#: src/muuli_wdr.cpp:2130 src/muuli_wdr.cpp:2152
 #: src/utils/wxCas/src/wxcasframe.cpp:133
 #: src/utils/wxCas/src/wxcasframe.cpp:137
 msgid "Reset"
 msgstr "Tyhjennä"
 
-#: src/muuli_wdr.cpp:2118 src/muuli_wdr.cpp:2140
+#: src/muuli_wdr.cpp:2131 src/muuli_wdr.cpp:2153
 msgid "Click this button to reset the log."
 msgstr "Napsauta tätä painiketta nollataksesi lokin."
 
-#: src/muuli_wdr.cpp:2160
+#: src/muuli_wdr.cpp:2173
 msgid "Click on this button to update the servers list from URL ..."
 msgstr "Napsauta tätä nappia päivittääksesi palvelinlistan osoitteesta ..."
 
-#: src/muuli_wdr.cpp:2164
+#: src/muuli_wdr.cpp:2177
 msgid "Server list"
 msgstr "Palvelinlista"
 
-#: src/muuli_wdr.cpp:2168
+#: src/muuli_wdr.cpp:2181
 msgid ""
 "Enter the url to a server.met file here and press the button to the left to "
 "update the list of known servers."
@@ -4364,56 +4385,56 @@ msgstr ""
 "Syötä tähän server.met-tiedostoon osoittava url ja paina nappia vasemmalla "
 "päivittääksesi tunnettujen palvelimien listan."
 
-#: src/muuli_wdr.cpp:2173
+#: src/muuli_wdr.cpp:2186
 msgid "Add server manually: Name"
 msgstr "Palvelimen lisäys käsin: Nimi"
 
-#: src/muuli_wdr.cpp:2176
+#: src/muuli_wdr.cpp:2189
 msgid "Enter the name of the new server here"
 msgstr "Syötä uuden palvelimen nimi tähän"
 
-#: src/muuli_wdr.cpp:2178 src/ServerWnd.cpp:188
+#: src/muuli_wdr.cpp:2191 src/ServerWnd.cpp:188
 msgid "IP:Port"
 msgstr "IP:Portti"
 
-#: src/muuli_wdr.cpp:2181
+#: src/muuli_wdr.cpp:2194
 msgid "Enter the IP of the server here, using the x.x.x.x format."
 msgstr "Syötä uuden palvelimen IP tähän, muodossa x.x.x.x."
 
-#: src/muuli_wdr.cpp:2187
+#: src/muuli_wdr.cpp:2200
 msgid "Enter the port of the server here."
 msgstr "Syötä palvelimen portti tähän."
 
-#: src/muuli_wdr.cpp:2190
+#: src/muuli_wdr.cpp:2203
 msgid "Add manually a server (fill fields to the left before) ..."
 msgstr "Lisää palvelin käsin (täytä vasemmalla olevat kentät) ..."
 
-#: src/muuli_wdr.cpp:2219
+#: src/muuli_wdr.cpp:2232
 msgid "aMule Log"
 msgstr "aMule loki"
 
-#: src/muuli_wdr.cpp:2223
+#: src/muuli_wdr.cpp:2236
 msgid "Server Info"
 msgstr "Palvelimen tiedot"
 
-#: src/muuli_wdr.cpp:2227
+#: src/muuli_wdr.cpp:2240
 msgid "ED2K Info"
 msgstr "ED2K Info"
 
-#: src/muuli_wdr.cpp:2231
+#: src/muuli_wdr.cpp:2244
 msgid "Kad Info"
 msgstr "Kad Info"
 
-#: src/muuli_wdr.cpp:2259
+#: src/muuli_wdr.cpp:2272
 msgid "Click on this button to update the nodes list from URL ..."
 msgstr ""
 "Napsauta tätä nappia päivittääksesi yhteyspisteiden listan osoitteesta ..."
 
-#: src/muuli_wdr.cpp:2263
+#: src/muuli_wdr.cpp:2276
 msgid "Nodes (0)"
 msgstr "Yhteyspisteitä (0)"
 
-#: src/muuli_wdr.cpp:2267
+#: src/muuli_wdr.cpp:2280
 msgid ""
 "Enter the url to a nodes.dat file here and press the button to the left to "
 "update the list of known nodes."
@@ -4421,54 +4442,54 @@ msgstr ""
 "Syötä tähän nodes.dat-tiedostoon osoittava url ja paina nappia vasemmalla "
 "päivittääksesi tunnettujen yhteyspisteiden listan."
 
-#: src/muuli_wdr.cpp:2270
+#: src/muuli_wdr.cpp:2283
 msgid "Nodes stats"
 msgstr "Yhteyspisteiden tilastot"
 
-#: src/muuli_wdr.cpp:2310
+#: src/muuli_wdr.cpp:2323
 msgid "Bootstrap"
 msgstr "Yhdistämisapu"
 
-#: src/muuli_wdr.cpp:2313
+#: src/muuli_wdr.cpp:2326
 msgid "New node"
 msgstr "Uusi yhteyspiste"
 
-#: src/muuli_wdr.cpp:2318
+#: src/muuli_wdr.cpp:2331
 msgid "IP:"
 msgstr "IP:"
 
-#: src/muuli_wdr.cpp:2338
+#: src/muuli_wdr.cpp:2351
 msgid "Port:"
 msgstr "Portti:"
 
-#: src/muuli_wdr.cpp:2349
+#: src/muuli_wdr.cpp:2362
 msgid "Bootstrap from known clients"
 msgstr "Käytä tunnettuja asiakkaita yhdistämisapuna"
 
-#: src/muuli_wdr.cpp:2352
+#: src/muuli_wdr.cpp:2365
 msgid "Disconnect Kad"
 msgstr "Katkaise Kad-yhteys"
 
-#: src/muuli_wdr.cpp:2386
+#: src/muuli_wdr.cpp:2399
 msgid "Use Secure User Identification"
 msgstr "Käytä turvattua käyttäjän tunnistusta"
 
-#: src/muuli_wdr.cpp:2388
+#: src/muuli_wdr.cpp:2401
 msgid ""
 "It is recommended to enable this option. You will not receive credits if SUI "
 "is not enabled."
 msgstr ""
 "Tunnistuksen käyttö on suositeltavaa. Muuten et hyödy pistejärjestelmästä."
 
-#: src/muuli_wdr.cpp:2390
+#: src/muuli_wdr.cpp:2403
 msgid "Protocol Obfuscation"
 msgstr "Protokollan kätkeminen"
 
-#: src/muuli_wdr.cpp:2393
+#: src/muuli_wdr.cpp:2406
 msgid "Support Protocol Obfuscation"
 msgstr "Tuki protokollan kätkemiselle"
 
-#: src/muuli_wdr.cpp:2395
+#: src/muuli_wdr.cpp:2408
 msgid ""
 "This option enabled Protocol Obfuscation, and makes aMule accept obfuscated "
 "connections from other clients."
@@ -4476,11 +4497,11 @@ msgstr ""
 "Tämä valinta sallii aMulen ottaa vastaan kätketyn protokollan yhteyksiä "
 "muilta asiakkailta."
 
-#: src/muuli_wdr.cpp:2397
+#: src/muuli_wdr.cpp:2410
 msgid "Use obfuscation for outgoing connections"
 msgstr "Käytä kätkemistä lähtevissä yhteyksissä"
 
-#: src/muuli_wdr.cpp:2399
+#: src/muuli_wdr.cpp:2412
 msgid ""
 "This option makes aMule use Protocol Obfuscation when connecting other "
 "clients/servers."
@@ -4488,11 +4509,11 @@ msgstr ""
 "Tämä valittuna aMule käyttää protokollan kätkemistä ottaessaan yhteyttä "
 "muihin asiakkaisiin/palvelimiin."
 
-#: src/muuli_wdr.cpp:2401
+#: src/muuli_wdr.cpp:2414
 msgid "Accept only obfuscated connections"
 msgstr "Vastaanota vain kätkettyjä yhteyksiä"
 
-#: src/muuli_wdr.cpp:2402
+#: src/muuli_wdr.cpp:2415
 msgid ""
 "This option makes aMule only accept obfuscated connections. You will have "
 "less sources, but all your traffic will be obfuscated"
@@ -4500,83 +4521,83 @@ msgstr ""
 "Tämä valittuna aMule hyväksyy vain kätketyt yhteydet. Lähteitä on vähemmän "
 "saatavilla mutta kaikki liikenteesi on kätketyllä protokollalla."
 
-#: src/muuli_wdr.cpp:2407
+#: src/muuli_wdr.cpp:2420
 msgid "Everybody"
 msgstr "Kaikki"
 
-#: src/muuli_wdr.cpp:2409
+#: src/muuli_wdr.cpp:2422
 msgid "No one"
 msgstr "Ei kukaan"
 
-#: src/muuli_wdr.cpp:2411
+#: src/muuli_wdr.cpp:2424
 msgid "Who can see my shared files:"
 msgstr "Ketkä voivat nähdä jaetut tiedostoni:"
 
-#: src/muuli_wdr.cpp:2412
+#: src/muuli_wdr.cpp:2425
 msgid "Select who can request to view a list of your shared files."
 msgstr ""
 "Valitse ketkä voivat pyytää nähtäville sinun jaettujen tiedostojen listaasi."
 
-#: src/muuli_wdr.cpp:2414
+#: src/muuli_wdr.cpp:2427
 msgid "IP-Filtering"
 msgstr "IP-suodatus"
 
-#: src/muuli_wdr.cpp:2421
+#: src/muuli_wdr.cpp:2434
 msgid "Filter clients"
 msgstr "Suodata asiakkaat"
 
-#: src/muuli_wdr.cpp:2423
+#: src/muuli_wdr.cpp:2436
 msgid ""
 "Enable filtering of the client IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "Salli asiakas-IP:den suodatus kuten määritelty tiedostossa ~/.aMule/"
 "ipfilter.dat."
 
-#: src/muuli_wdr.cpp:2425
+#: src/muuli_wdr.cpp:2438
 msgid "Filter servers"
 msgstr "Suodata palvelimet"
 
-#: src/muuli_wdr.cpp:2427
+#: src/muuli_wdr.cpp:2440
 msgid ""
 "Enable filtering of the server IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "Salli palvelin-IP:den suodatus kuten määritelty tiedostossa ~/.aMule/"
 "ipfilter.dat."
 
-#: src/muuli_wdr.cpp:2431
+#: src/muuli_wdr.cpp:2444
 msgid "Reload List"
 msgstr "Uudelleenlataa lista"
 
-#: src/muuli_wdr.cpp:2432
+#: src/muuli_wdr.cpp:2445
 msgid "Reload the list of IPs to filter from the file ~/.aMule/ipfilter.dat"
 msgstr ""
 "Uudelleenlataa suodatettavien IP:den lista tiedostosta ~/.aMule/ipfilter.dat."
 
-#: src/muuli_wdr.cpp:2438
+#: src/muuli_wdr.cpp:2451
 msgid "URL:"
 msgstr "URL:"
 
-#: src/muuli_wdr.cpp:2442
+#: src/muuli_wdr.cpp:2455
 msgid "Update now"
 msgstr "Päivitä nyt"
 
-#: src/muuli_wdr.cpp:2445
+#: src/muuli_wdr.cpp:2458
 msgid "Auto-update ipfilter at startup"
 msgstr "Päivitä ip-suodatus automaattisesti käynnistettäessä"
 
-#: src/muuli_wdr.cpp:2449
+#: src/muuli_wdr.cpp:2462
 msgid "Filtering Level:"
 msgstr "Suodatustaso:"
 
-#: src/muuli_wdr.cpp:2455
+#: src/muuli_wdr.cpp:2468
 msgid "Always filter LAN IPs"
 msgstr "Suodata aina lähiverkon IP:t"
 
-#: src/muuli_wdr.cpp:2458
+#: src/muuli_wdr.cpp:2471
 msgid "Paranoid handling of non-matching IPs"
 msgstr "Käsittele muut IP:t vainoharhaisesti"
 
-#: src/muuli_wdr.cpp:2460
+#: src/muuli_wdr.cpp:2473
 msgid ""
 "Rejects packet if the client ip is different from the ip where the packet is "
 "received from. Use with caution."
@@ -4584,11 +4605,11 @@ msgstr ""
 "Hylkää paketit mikäli asiakkaan ip on eri kuin mistä paketti saapui. Käytä "
 "varoen."
 
-#: src/muuli_wdr.cpp:2462
+#: src/muuli_wdr.cpp:2475
 msgid "Use system-wide ipfilter.dat if available"
 msgstr "Käytä järjestelmänlaajuista ipfilter.dat-tiedostoa mikäli saatavilla"
 
-#: src/muuli_wdr.cpp:2463
+#: src/muuli_wdr.cpp:2476
 #, fuzzy
 msgid ""
 "If there's no local ipfilter.dat found, allow usage of a system-wide "
@@ -4597,11 +4618,11 @@ msgstr ""
 "Mikäli paikallista ipfilter.dat:ia ei löydy, käytetään järjestelmänlaajuista "
 "ipfilter.dat-tiedostoa."
 
-#: src/muuli_wdr.cpp:2480
+#: src/muuli_wdr.cpp:2493
 msgid "Enable Online-Signature"
 msgstr "Kytke Online-Signeeraus päälle"
 
-#: src/muuli_wdr.cpp:2482
+#: src/muuli_wdr.cpp:2495
 msgid ""
 "Enables the writing of the OS file, which can be used by external apps to "
 "create signatures and the like."
@@ -4609,218 +4630,218 @@ msgstr ""
 "Kytkee päälle Online-Signeeraustiedoston kirjoittamisen, jota muut ohjelmat "
 "voivat käyttää esimerkiksi signeerauksissa."
 
-#: src/muuli_wdr.cpp:2486
+#: src/muuli_wdr.cpp:2499
 msgid "Update Frequency (Secs):"
 msgstr "Päivitysväli (sekuntia):"
 
-#: src/muuli_wdr.cpp:2489
+#: src/muuli_wdr.cpp:2502
 msgid "Change the frequency (in seconds) of Online Signature updates."
 msgstr "Muuttaa Online-Signeerauksen päivitysväliä, annetaan sekunteina."
 
-#: src/muuli_wdr.cpp:2497
+#: src/muuli_wdr.cpp:2510
 msgid "Save online signature file in: "
 msgstr "Online-signeeraus-tiedoston tallennuspaikka:"
 
-#: src/muuli_wdr.cpp:2503
+#: src/muuli_wdr.cpp:2516
 msgid ""
 "Click here to select the directory containing the the Online Signature files."
 msgstr "Napsauta tästä valitaksesi kansio Online-Signeerauksen tiedostoille."
 
-#: src/muuli_wdr.cpp:2523
+#: src/muuli_wdr.cpp:2536
 msgid "Filter incoming messages (except current chat):"
 msgstr "Suodata saapuvat viestit (ei koske keskusteluja):"
 
-#: src/muuli_wdr.cpp:2525
+#: src/muuli_wdr.cpp:2538
 msgid "Filter all messages"
 msgstr "Suodata kaikki viestit"
 
-#: src/muuli_wdr.cpp:2527
+#: src/muuli_wdr.cpp:2540
 msgid "Filter messages from people not on your friend list"
 msgstr "Suodata viestit ihmisiltä jotka eivät ole kaverilistallasi"
 
-#: src/muuli_wdr.cpp:2529
+#: src/muuli_wdr.cpp:2542
 msgid "Filter messages from unknown clients"
 msgstr "Suodata viestit tuntemattomilta asiakkailta"
 
-#: src/muuli_wdr.cpp:2531
+#: src/muuli_wdr.cpp:2544
 msgid "Filter messages containing (use ',' as separator):"
 msgstr "Suodata viestit jotka sisältävät (käytä merkkiä ',' erottimena):"
 
-#: src/muuli_wdr.cpp:2534 src/muuli_wdr.cpp:2545
+#: src/muuli_wdr.cpp:2547 src/muuli_wdr.cpp:2558
 msgid "add here the words amule should filter and block messages including it"
 msgstr ""
 "Syötä tähän suodatettavat sanat ja aMule estää viestit jotka sisältävät "
 "sellaisen"
 
-#: src/muuli_wdr.cpp:2536
+#: src/muuli_wdr.cpp:2549
 msgid "Show received messages in the log"
 msgstr "Näytä vastaanotetut viestit lokissa"
 
-#: src/muuli_wdr.cpp:2539
+#: src/muuli_wdr.cpp:2552
 msgid "Comments"
 msgstr "Kommentit"
 
-#: src/muuli_wdr.cpp:2542
+#: src/muuli_wdr.cpp:2555
 msgid "Filter comments containing (use ',' as separator):"
 msgstr "Suodata kommentit jotka sisältävät (käytä merkkiä ',' erottimena):"
 
-#: src/muuli_wdr.cpp:2565
+#: src/muuli_wdr.cpp:2578
 msgid "Enable authentication"
 msgstr "Käytä tunnistautumista"
 
-#: src/muuli_wdr.cpp:2566
+#: src/muuli_wdr.cpp:2579
 msgid "Enable/disable username/password authentication"
 msgstr "Kytkee päälle/pois käyttäjänimellä/salasanalla tunnistautumisen"
 
-#: src/muuli_wdr.cpp:2569
+#: src/muuli_wdr.cpp:2582
 msgid "Username: "
 msgstr "Käyttäjänimi: "
 
-#: src/muuli_wdr.cpp:2572
+#: src/muuli_wdr.cpp:2585
 msgid "The username to use to connect to the proxy"
 msgstr "Käyttäjänimi tunnistautuessa välityspalvelimelle"
 
-#: src/muuli_wdr.cpp:2574
+#: src/muuli_wdr.cpp:2587
 msgid "Password:"
 msgstr "Salasana:"
 
-#: src/muuli_wdr.cpp:2577
+#: src/muuli_wdr.cpp:2590
 msgid "The password to use to connect to the proxy"
 msgstr "Salasana tunnistautuessa välityspalvelimelle"
 
-#: src/muuli_wdr.cpp:2579
+#: src/muuli_wdr.cpp:2592
 msgid "Enable Proxy"
 msgstr "Käytä välityspalvelinta"
 
-#: src/muuli_wdr.cpp:2580
+#: src/muuli_wdr.cpp:2593
 msgid "Enable/disable proxy support"
 msgstr "Kytke päälle/pois välityspalvelimen tuki"
 
-#: src/muuli_wdr.cpp:2583
+#: src/muuli_wdr.cpp:2596
 msgid "Proxy type:"
 msgstr "Tyyppi:"
 
-#: src/muuli_wdr.cpp:2594
+#: src/muuli_wdr.cpp:2607
 msgid "Proxy host:"
 msgstr "Välityspalvelin:"
 
-#: src/muuli_wdr.cpp:2597
+#: src/muuli_wdr.cpp:2610
 msgid "The proxy host name"
 msgstr "Välityspalvelimen verkkonimi"
 
-#: src/muuli_wdr.cpp:2599
+#: src/muuli_wdr.cpp:2612
 msgid "Proxy port:"
 msgstr "Portti:"
 
-#: src/muuli_wdr.cpp:2602
+#: src/muuli_wdr.cpp:2615
 msgid "The proxy port"
 msgstr "Välityspalvelimen portti"
 
-#: src/muuli_wdr.cpp:2621
+#: src/muuli_wdr.cpp:2634
 msgid "Connect to:"
 msgstr "Yhdistä:"
 
-#: src/muuli_wdr.cpp:2630
+#: src/muuli_wdr.cpp:2643
 msgid "Login to remote amule"
 msgstr "Kirjaudu etä-aMuleen"
 
-#: src/muuli_wdr.cpp:2635
+#: src/muuli_wdr.cpp:2648
 msgid "User name"
 msgstr "Käyttäjänimi"
 
-#: src/muuli_wdr.cpp:2646
+#: src/muuli_wdr.cpp:2659
 msgid "Remember those settings"
 msgstr "Muista nämä asetukset"
 
-#: src/muuli_wdr.cpp:2649
+#: src/muuli_wdr.cpp:2662
 #, fuzzy
 msgid "Force ZLIB compression"
 msgstr "Käytä gzip-pakkausta"
 
-#: src/muuli_wdr.cpp:2673
+#: src/muuli_wdr.cpp:2686
 msgid "Enable Verbose Debug-Logging."
 msgstr "Käytä monisanaista lokiin kirjausta."
 
-#: src/muuli_wdr.cpp:2675
+#: src/muuli_wdr.cpp:2688
 #, fuzzy
 msgid "Only to Logfile"
 msgstr "Avaa tied&osto"
 
-#: src/muuli_wdr.cpp:2677
+#: src/muuli_wdr.cpp:2690
 msgid "Message Categories:"
 msgstr "Viestien luokittelut:"
 
-#: src/muuli_wdr.cpp:2701 src/PartFileConvertDlg.cpp:155
+#: src/muuli_wdr.cpp:2714 src/PartFileConvertDlg.cpp:155
 msgid "Waiting..."
 msgstr "Odottaa..."
 
-#: src/muuli_wdr.cpp:2721
+#: src/muuli_wdr.cpp:2734
 msgid "Add imports"
 msgstr "Lisää tuonteja"
 
-#: src/muuli_wdr.cpp:2724
+#: src/muuli_wdr.cpp:2737
 msgid "Retry selected"
 msgstr "Yritä uudelleen valittuja"
 
-#: src/muuli_wdr.cpp:2726
+#: src/muuli_wdr.cpp:2739
 msgid "Remove selected"
 msgstr "Poista valitut"
 
-#: src/muuli_wdr.cpp:2789
+#: src/muuli_wdr.cpp:2802
 msgid "Event Types"
 msgstr "Tapahtumatyypit"
 
-#: src/muuli_wdr.cpp:2808
+#: src/muuli_wdr.cpp:2821
 msgid "Statistics and queued clients for selected file(s) : Session / All time"
 msgstr ""
 "Tilastot ja jonottavat asiakkaat valitu(i)lle tiedosto(i)lle: Sessiossa / "
 "Yhteensä"
 
-#: src/muuli_wdr.cpp:2832
+#: src/muuli_wdr.cpp:2845
 msgid "Active Uploads"
 msgstr "Aktiiviset lähetykset"
 
-#: src/muuli_wdr.cpp:2846
+#: src/muuli_wdr.cpp:2859
 msgid "Percent of total files"
 msgstr "Prosenttia kaikista tiedostoista"
 
-#: src/muuli_wdr.cpp:2885
+#: src/muuli_wdr.cpp:2898
 msgid "All files"
 msgstr "Kaikki tiedostot"
 
-#: src/muuli_wdr.cpp:2886
+#: src/muuli_wdr.cpp:2899
 msgid "Selected files"
 msgstr "Valitut tiedostot"
 
-#: src/muuli_wdr.cpp:2887
+#: src/muuli_wdr.cpp:2900
 msgid "Active uploads only"
 msgstr "Vain aktiiviset lähetykset"
 
-#: src/muuli_wdr.cpp:2889
+#: src/muuli_wdr.cpp:2902
 msgid "Show Clients for"
 msgstr "Näytä asiakkaat"
 
-#: src/muuli_wdr.cpp:2891
+#: src/muuli_wdr.cpp:2904
 msgid "Reload:"
 msgstr "Uudelleenlataa:"
 
-#: src/muuli_wdr.cpp:2895
+#: src/muuli_wdr.cpp:2908
 msgid "Reload your shared files"
 msgstr "Uudelleenlataa jaetut tiedostot"
 
-#: src/muuli_wdr.cpp:2957
+#: src/muuli_wdr.cpp:2970
 msgid "Send"
 msgstr "Lähetä"
 
-#: src/muuli_wdr.cpp:2958
+#: src/muuli_wdr.cpp:2971
 msgid "Sends the specified message."
 msgstr "Lähettää annetun viestin."
 
-#: src/muuli_wdr.cpp:2962
+#: src/muuli_wdr.cpp:2975
 msgid "Close this chat-session."
 msgstr "Sulje tämä keskustelu."
 
-#: src/muuli_wdr.cpp:2985
+#: src/muuli_wdr.cpp:2998
 msgid "Connect to any server and/or Kad"
 msgstr "Yhdistä mihin tahansa palvelimeen ja/tai Kadiin"
 
@@ -4829,95 +4850,95 @@ msgstr "Yhdistä mihin tahansa palvelimeen ja/tai Kadiin"
 msgid "Disabled [%s]"
 msgstr "Poissa käytöstä [%s]"
 
-#: src/OtherFunctions.cpp:61
+#: src/OtherFunctions.cpp:62
 msgid "byte"
 msgid_plural "bytes"
 msgstr[0] "tavu"
 msgstr[1] "tavua"
 
-#: src/OtherFunctions.cpp:63
+#: src/OtherFunctions.cpp:64
 msgid "kB"
 msgstr "kB"
 
-#: src/OtherFunctions.cpp:69
+#: src/OtherFunctions.cpp:70
 msgid "TB"
 msgstr "TB"
 
-#: src/OtherFunctions.cpp:79
+#: src/OtherFunctions.cpp:80
 msgid "k"
 msgstr "k"
 
-#: src/OtherFunctions.cpp:81
+#: src/OtherFunctions.cpp:82
 msgid "M"
 msgstr "M"
 
-#: src/OtherFunctions.cpp:83
+#: src/OtherFunctions.cpp:84
 msgid "G"
 msgstr "G"
 
-#: src/OtherFunctions.cpp:85
+#: src/OtherFunctions.cpp:86
 msgid "T"
 msgstr "T"
 
-#: src/OtherFunctions.cpp:92
+#: src/OtherFunctions.cpp:93
 msgid "byte/sec"
 msgid_plural "bytes/sec"
 msgstr[0] "tavu/s"
 msgstr[1] "tavua/s"
 
-#: src/OtherFunctions.cpp:96
+#: src/OtherFunctions.cpp:97
 msgid "MB/s"
 msgstr "MB/s"
 
-#: src/OtherFunctions.cpp:105 src/OtherFunctions.cpp:108
+#: src/OtherFunctions.cpp:106 src/OtherFunctions.cpp:109
 msgid "secs"
 msgstr "s"
 
-#: src/OtherFunctions.cpp:112
+#: src/OtherFunctions.cpp:113
 msgid "mins"
 msgstr "m"
 
-#: src/OtherFunctions.cpp:115 src/OtherFunctions.cpp:119
+#: src/OtherFunctions.cpp:116 src/OtherFunctions.cpp:120
 msgid "hours"
 msgstr "tuntia"
 
-#: src/OtherFunctions.cpp:118
+#: src/OtherFunctions.cpp:119
 msgid "Days"
 msgstr "Päivää"
 
-#: src/OtherFunctions.cpp:626
+#: src/OtherFunctions.cpp:627
 msgid "all"
 msgstr "kaikki"
 
-#: src/OtherFunctions.cpp:627
+#: src/OtherFunctions.cpp:628
 msgid "all others"
 msgstr "kaikki muut"
 
-#: src/OtherFunctions.cpp:628 src/TransferWnd.cpp:345
+#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:345
 msgid "Incomplete"
 msgstr "Keskeneräinen"
 
-#: src/OtherFunctions.cpp:634 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
+#: src/OtherFunctions.cpp:635 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
 msgid "Stopped"
 msgstr "Pysäytetty"
 
-#: src/OtherFunctions.cpp:635 src/TransferWnd.cpp:356
+#: src/OtherFunctions.cpp:636 src/TransferWnd.cpp:356
 msgid "Video"
 msgstr "Video"
 
-#: src/OtherFunctions.cpp:637 src/TransferWnd.cpp:358
+#: src/OtherFunctions.cpp:638 src/TransferWnd.cpp:358
 msgid "Archive"
 msgstr "Pakattu"
 
-#: src/OtherFunctions.cpp:640 src/TransferWnd.cpp:361
+#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:361
 msgid "Text"
 msgstr "Teksti"
 
-#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:352
+#: src/OtherFunctions.cpp:642 src/TransferWnd.cpp:352
 msgid "Active"
 msgstr "Aktiivinen"
 
-#: src/OtherFunctions.cpp:1059
+#: src/OtherFunctions.cpp:1071
 #, c-format
 msgid "Using config dir: %s"
 msgstr "Asetuskansio: %s"
@@ -4965,7 +4986,7 @@ msgstr "Lisään latauksen ja tallennan uuden osatiedoston"
 msgid "Import partfiles"
 msgstr "Tuo osatiedostot"
 
-#: src/PartFileConvertDlg.cpp:94
+#: src/PartFileConvertDlg.cpp:94 src/PlaylistImportDlg.cpp:193
 msgid "State"
 msgstr "Tila"
 
@@ -5209,6 +5230,239 @@ msgstr "Ladattu"
 #, c-format
 msgid "ERROR: Failed to open partfile '%s'"
 msgstr "VIRHE: Ei voida avata osatiedostoa '%s'"
+
+#: src/Playlist.cpp:310
+msgid "No list of tracks was found in this file."
+msgstr ""
+
+#: src/Playlist.cpp:339
+msgid "This playlist holds no track with a title."
+msgstr ""
+
+#: src/Playlist.cpp:356
+msgid "The file could not be opened."
+msgstr ""
+
+#: src/Playlist.cpp:364
+msgid "The file could not be read as UTF-8 text."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:131 src/PlaylistImportDlg.cpp:593
+#: src/PlaylistImportDlg.cpp:630 src/PlaylistImportDlg.cpp:636
+#, fuzzy
+msgid "Import a playlist"
+msgstr "Tuo osatiedostot"
+
+#: src/PlaylistImportDlg.cpp:157
+msgid "Choose a playlist file to begin."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:158
+msgid ""
+"Choose a playlist file to begin. This build has no tick boxes, so the "
+"highlighted rows are the ones that get downloaded."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:176
+msgid "Playlist:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:181
+#, fuzzy
+msgid "Browse..."
+msgstr "Selaa"
+
+#: src/PlaylistImportDlg.cpp:190
+msgid "#"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:191
+#, fuzzy
+msgid "Title"
+msgstr "Otsikko :"
+
+#: src/PlaylistImportDlg.cpp:192
+msgid "Artist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:194
+msgid "Best match"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:219
+msgid "Seconds per track:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:227
+msgid ""
+"A global search does not stop when it has found something: it asks every "
+"server it knows, one every 750 ms. This is how long a track is given before "
+"the queue moves on."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:232
+#, fuzzy
+msgid "Category:"
+msgstr "Luokittelu"
+
+#: src/PlaylistImportDlg.cpp:235 src/SearchDlg.cpp:711
+#: src/SearchListCtrl.cpp:669
+msgid "Main"
+msgstr "Kaikki"
+
+#: src/PlaylistImportDlg.cpp:244
+msgid "Tick all found"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:247
+#, fuzzy
+msgid "Start searching"
+msgstr "Hakuvaroitus"
+
+#: src/PlaylistImportDlg.cpp:252
+#, fuzzy
+msgid "Download ticked"
+msgstr "Ladattu"
+
+#: src/PlaylistImportDlg.cpp:341
+msgid "Search for this track by hand..."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:349
+msgid "Tick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:351
+msgid "Untick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:355
+msgid "Tick all found\tCtrl+A"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:356
+msgid "Tick none"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:357
+#, fuzzy
+msgid "Invert the ticks"
+msgstr "Käännä tulos"
+
+#: src/PlaylistImportDlg.cpp:384
+msgid ""
+"The search panel is ready, but this import is using the one search the "
+"network allows. Stop it to search by hand."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:463 src/PlaylistImportDlg.cpp:536
+#, fuzzy
+msgid "waiting"
+msgstr "Odottaa"
+
+#: src/PlaylistImportDlg.cpp:526
+#, fuzzy
+msgid "queued"
+msgstr "Jonossa"
+
+#: src/PlaylistImportDlg.cpp:528
+#, fuzzy
+msgid "found"
+msgstr "Pyöreä"
+
+#: src/PlaylistImportDlg.cpp:530
+msgid "already have"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:532
+#, fuzzy
+msgid "not found"
+msgstr "Tiedostoa ei löytynyt."
+
+#: src/PlaylistImportDlg.cpp:534 src/PlaylistImportDlg.cpp:709
+#, fuzzy
+msgid "searching..."
+msgstr "Laskee tarkistetta..."
+
+#: src/PlaylistImportDlg.cpp:580
+msgid "Choose a playlist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:581
+msgid "Playlist files (*.json)|*.json|All files (*.*)|*.*"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:592
+#, c-format
+msgid ""
+"This playlist could not be read:\n"
+"\n"
+"%s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:611
+#, c-format
+msgid "\"%s\": %u track. Only lossless files will be kept."
+msgid_plural "\"%s\": %u tracks. Only lossless files will be kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:635
+#, fuzzy
+msgid "Not connected to an eD2k server."
+msgstr "Uudelleenyhdistä palvelimelle"
+
+#: src/PlaylistImportDlg.cpp:667
+msgid "Done."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:698
+#, c-format
+msgid "Playlist import: %s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:712
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s"
+msgstr "Tallennetaan osatiedostoa %u / %u"
+
+#: src/PlaylistImportDlg.cpp:826
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s (%ds of %ds)"
+msgstr "Tallennetaan osatiedostoa %u / %u"
+
+#: src/PlaylistImportDlg.cpp:856
+#, fuzzy
+msgid "Stopped."
+msgstr "Pysäytetty"
+
+#: src/PlaylistImportDlg.cpp:880
+#, c-format
+msgid "%s %u of %u tracks have a lossless candidate."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:885
+#, c-format
+msgid "%u was skipped: aMule already has it."
+msgid_plural "%u were skipped: aMule already has them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:928
+msgid "Nothing was ticked, so nothing was queued."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:932
+#, fuzzy, c-format
+msgid "%u track sent to the download queue."
+msgid_plural "%u tracks sent to the download queue."
+msgstr[0] "Näytä latausjono."
+msgstr[1] "Näytä latausjono."
+
+#: src/PlaylistImportDlg.cpp:942
+#, fuzzy
+msgid "Closed."
+msgstr "Sulje"
 
 #: src/Preferences.cpp:633
 msgid "System default"
@@ -5771,38 +6025,34 @@ msgstr ""
 msgid "Reloading shared files: %u files scanned"
 msgstr "Lataa uudelleen lista jaetuista tiedostoista."
 
-#: src/SearchDlg.cpp:282
+#: src/SearchDlg.cpp:291
 msgid "It's impossible to search when both eD2k and Kademlia are disabled."
 msgstr ""
 
-#: src/SearchDlg.cpp:283
+#: src/SearchDlg.cpp:292
 #, fuzzy
 msgid "Search error"
 msgstr "Haut"
 
-#: src/SearchDlg.cpp:432
+#: src/SearchDlg.cpp:441
 msgid "Kad search: requested wider results from one more peer."
 msgstr ""
 
-#: src/SearchDlg.cpp:438
+#: src/SearchDlg.cpp:447
 msgid ""
 "Kad search: no peer left to reask for more results (cap reached or no "
 "responses yet)."
 msgstr ""
 
-#: src/SearchDlg.cpp:543
+#: src/SearchDlg.cpp:589
 msgid "Min size must be smaller than max size. Max size ignored."
 msgstr ""
 "Vähimmäiskoon pitää olla pienempi kuin enimmäiskoon. Enimmäiskokoa ei "
 "huomioida."
 
-#: src/SearchDlg.cpp:544 src/SearchDlg.cpp:603
+#: src/SearchDlg.cpp:590 src/SearchDlg.cpp:651
 msgid "Search warning"
 msgstr "Hakuvaroitus"
-
-#: src/SearchDlg.cpp:663 src/SearchListCtrl.cpp:669
-msgid "Main"
-msgstr "Kaikki"
 
 #: src/SearchList.cpp:313
 msgid "Kad search can't be done if Kad is not running"
@@ -7230,7 +7480,7 @@ msgid ""
 "\n"
 "Optional filters can be added before, after, or interleaved with\n"
 "the search keyword(s):\n"
-"    --type <Audio|Video|Image|Doc|Pro|Arc|Iso>\n"
+"    --type <Audio|AudioHD|Video|VideoHD|Image|Doc|Pro|Arc|Iso>\n"
 "    --extension <ext>      (alias: --ext)\n"
 "    --avail <N>            minimum number of sources\n"
 "    --min-size <N[KMG]>    smallest file size; K=1024, M=K*1024, G=M*1024\n"

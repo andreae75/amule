@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aMule\n"
 "Report-Msgid-Bugs-To: https://github.com/amule-org/amule/issues\n"
-"POT-Creation-Date: 2026-08-08 22:13+0200\n"
+"POT-Creation-Date: 2026-08-15 07:51+0200\n"
 "PO-Revision-Date: 2025-12-27 18:51+0100\n"
 "Last-Translator: minterior <minterior@gmail.com>\n"
 "Language-Team: Català\n"
@@ -525,17 +525,17 @@ msgstr "No s'ha pogut crear el fitxer Pid"
 msgid "ERROR: %s"
 msgstr "ERROR: %s"
 
-#: src/amuleDlg.cpp:395
+#: src/amuleDlg.cpp:398
 #, c-format
 msgid "This is aMule %s based on eMule."
 msgstr "aMule %s basat en eMule."
 
-#: src/amuleDlg.cpp:397
+#: src/amuleDlg.cpp:400
 #, c-format
 msgid "Running on %s"
 msgstr "S'està executant sobre %s"
 
-#: src/amuleDlg.cpp:399
+#: src/amuleDlg.cpp:402
 msgid ""
 "Visit https://github.com/amule-org/amule/releases/latest to check if a new "
 "version is available."
@@ -543,141 +543,149 @@ msgstr ""
 "Visiteu https://github.com/amule-org/amule/releases/latest per a comprovar "
 "si hi ha disponible una versió nova."
 
-#: src/amuleDlg.cpp:425
+#: src/amuleDlg.cpp:428
 msgid "FATAL ERROR: Failed to create Timer"
 msgstr "ERROR GREU: No s'ha pogut crear el temporitzador"
 
-#: src/amuleDlg.cpp:565
+#: src/amuleDlg.cpp:568
 #, fuzzy
 msgid "Transfers"
 msgstr "Transferència "
 
-#: src/amuleDlg.cpp:566 src/amuleDlg.cpp:1963 src/amuleDlg.cpp:2132
-#: src/muuli_wdr.cpp:1402 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:2011 src/amuleDlg.cpp:2180
+#: src/muuli_wdr.cpp:1406 src/muuli_wdr.cpp:3000
 msgid "Networks"
 msgstr "Xarxes"
 
-#: src/amuleDlg.cpp:567 src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches"
 msgstr "Cerques"
 
-#: src/amuleDlg.cpp:568 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
+#: src/amuleDlg.cpp:571 src/muuli_wdr.cpp:3004 src/SharedFilesCtrl.cpp:141
 #: src/Statistics.cpp:864
 msgid "Shared Files"
 msgstr "Compartits"
 
-#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2520
-#: src/muuli_wdr.cpp:2945 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:572 src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:2533
+#: src/muuli_wdr.cpp:2958 src/muuli_wdr.cpp:3005
 msgid "Messages"
 msgstr "Missatges"
 
-#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:573 src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 #: src/PrefsUnifiedDlg.cpp:290 src/Statistics.cpp:776 src/Statistics.cpp:1073
 msgid "Statistics"
 msgstr "Estadístiques"
 
-#: src/amuleDlg.cpp:571
+#: src/amuleDlg.cpp:574
 msgid "Kad Routing Table"
 msgstr ""
 
-#: src/amuleDlg.cpp:667
+#: src/amuleDlg.cpp:670
 #, fuzzy
 msgid "&Reset Layout"
 msgstr "Buida el registre."
 
-#: src/amuleDlg.cpp:670
+#: src/amuleDlg.cpp:673
+msgid "&Import a playlist..."
+msgstr ""
+
+#: src/amuleDlg.cpp:676
 msgid "&View"
 msgstr ""
 
-#: src/amuleDlg.cpp:930
+#: src/amuleDlg.cpp:677
+msgid "&Tools"
+msgstr ""
+
+#: src/amuleDlg.cpp:978
 #, fuzzy
 msgid "About aMule"
 msgstr "Mostra l'aMule"
 
-#: src/amuleDlg.cpp:976 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
+#: src/amuleDlg.cpp:1024 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
 #: src/SharedFilePeersListCtrl.cpp:34 src/SourceListCtrl.cpp:33
 #: src/Statistics.cpp:1008
 msgid "Version"
 msgstr "Versió"
 
-#: src/amuleDlg.cpp:983
+#: src/amuleDlg.cpp:1031
 msgid "built against"
 msgstr ""
 
-#: src/amuleDlg.cpp:984
+#: src/amuleDlg.cpp:1032
 #, fuzzy
 msgid "running"
 msgstr "Funcionant"
 
-#: src/amuleDlg.cpp:987
+#: src/amuleDlg.cpp:1035
 #, fuzzy
 msgid "Compiler"
 msgstr "Complet"
 
-#: src/amuleDlg.cpp:990
+#: src/amuleDlg.cpp:1038
 msgid "Built"
 msgstr ""
 
-#: src/amuleDlg.cpp:992
+#: src/amuleDlg.cpp:1040
 #, fuzzy
 msgid "Paths"
 msgstr "Directori FTP"
 
-#: src/amuleDlg.cpp:993
+#: src/amuleDlg.cpp:1041
 #, fuzzy
 msgid "Configuration"
 msgstr ""
 "\n"
 "Configuració EC"
 
-#: src/amuleDlg.cpp:994 src/PrefsUnifiedDlg.cpp:1244
+#: src/amuleDlg.cpp:1042 src/PrefsUnifiedDlg.cpp:1244
 msgid "Temporary files"
 msgstr "Fitxers temporals"
 
-#: src/amuleDlg.cpp:995 src/PrefsUnifiedDlg.cpp:1249
+#: src/amuleDlg.cpp:1043 src/PrefsUnifiedDlg.cpp:1249
 msgid "Incoming files"
 msgstr "Fitxers entrants"
 
-#: src/amuleDlg.cpp:997
+#: src/amuleDlg.cpp:1045
 #, fuzzy
 msgid "Operating system"
 msgstr "Sistema operatiu"
 
-#: src/amuleDlg.cpp:1007
+#: src/amuleDlg.cpp:1055
 msgid "aMule remote control "
 msgstr "Control remot de l'aMule "
 
-#: src/amuleDlg.cpp:1013
+#: src/amuleDlg.cpp:1061
 msgid "Snapshot:"
 msgstr "Snapshot:"
 
-#: src/amuleDlg.cpp:1019
+#: src/amuleDlg.cpp:1067
 msgid ""
 "'All-Platform' p2p client based on eMule \n"
 "\n"
 msgstr "Client P2P 'Multiplataforma' basat en eMule \n"
 
-#: src/amuleDlg.cpp:1020
+#: src/amuleDlg.cpp:1068
 msgid "Website: https://amule-org.github.io \n"
 msgstr "Lloc web: https://amule-org.github.io \n"
 
-#: src/amuleDlg.cpp:1021
+#: src/amuleDlg.cpp:1069
 msgid "Forum: https://github.com/amule-org/amule/discussions \n"
 msgstr "Fòrum: https://github.com/amule-org/amule/discussions \n"
 
-#: src/amuleDlg.cpp:1022
+#: src/amuleDlg.cpp:1070
 #, fuzzy
 msgid "Documentation: https://amule-org.github.io/docs \n"
 msgstr "Lloc web: https://amule-org.github.io \n"
 
-#: src/amuleDlg.cpp:1023
+#: src/amuleDlg.cpp:1071
 #, fuzzy
 msgid ""
 "Issues: https://github.com/amule-org/amule/issues \n"
 "\n"
 msgstr "Fòrum: https://github.com/amule-org/amule/discussions \n"
 
-#: src/amuleDlg.cpp:1024
+#: src/amuleDlg.cpp:1072
 #, fuzzy
 msgid ""
 "Copyright (c) 2003-2026 aMule Team \n"
@@ -686,216 +694,216 @@ msgstr ""
 "Copyright (c) 2003-2026 aMule Team \n"
 "\n"
 
-#: src/amuleDlg.cpp:1025
+#: src/amuleDlg.cpp:1073
 msgid "Part of aMule is based on \n"
 msgstr "Part de l'aMule està basat en \n"
 
-#: src/amuleDlg.cpp:1026
+#: src/amuleDlg.cpp:1074
 msgid "Kademlia: Peer-to-peer routing based on the XOR metric.\n"
 msgstr "Kademlia: Encaminament p2p basat en la mètrica XOR.\n"
 
-#: src/amuleDlg.cpp:1027
+#: src/amuleDlg.cpp:1075
 msgid " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 msgstr " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 
-#: src/amuleDlg.cpp:1028
+#: src/amuleDlg.cpp:1076
 msgid "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 msgstr ""
 "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 
-#: src/amuleDlg.cpp:1077
+#: src/amuleDlg.cpp:1125
 msgid "aMule dialog destroyed"
 msgstr "Diàleg de l'aMule tancat"
 
-#: src/amuleDlg.cpp:1101 src/DataToText.cpp:59 src/IPFilter.cpp:544
+#: src/amuleDlg.cpp:1149 src/DataToText.cpp:59 src/IPFilter.cpp:544
 msgid "Connecting"
 msgstr "Connectant"
 
-#: src/amuleDlg.cpp:1230
+#: src/amuleDlg.cpp:1278
 msgid "eD2k: Connecting"
 msgstr "eD2k: S'està connectant"
 
-#: src/amuleDlg.cpp:1234
+#: src/amuleDlg.cpp:1282
 msgid "eD2k: Disconnected"
 msgstr "eD2k: Desconnectat"
 
-#: src/amuleDlg.cpp:1240
+#: src/amuleDlg.cpp:1288
 msgid "Kad: Firewalled"
 msgstr "Kad: Bloquejat"
 
-#: src/amuleDlg.cpp:1244
+#: src/amuleDlg.cpp:1292
 msgid "Kad: Connected"
 msgstr "Kad: Connectat"
 
-#: src/amuleDlg.cpp:1249
+#: src/amuleDlg.cpp:1297
 msgid "Kad: Connecting"
 msgstr "Kad: Connectant"
 
-#: src/amuleDlg.cpp:1253
+#: src/amuleDlg.cpp:1301
 msgid "Kad: Off"
 msgstr "Kad: Inativa"
 
-#: src/amuleDlg.cpp:1300 src/DownloadListCtrl.cpp:427
+#: src/amuleDlg.cpp:1348 src/DownloadListCtrl.cpp:427
 #: src/DownloadListCtrl.cpp:667 src/FriendListCtrl.cpp:180
-#: src/muuli_wdr.cpp:681 src/muuli_wdr.cpp:732 src/muuli_wdr.cpp:794
-#: src/muuli_wdr.cpp:846 src/muuli_wdr.cpp:1990 src/muuli_wdr.cpp:2072
-#: src/muuli_wdr.cpp:2656 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
+#: src/muuli_wdr.cpp:685 src/muuli_wdr.cpp:736 src/muuli_wdr.cpp:798
+#: src/muuli_wdr.cpp:850 src/muuli_wdr.cpp:2003 src/muuli_wdr.cpp:2085
+#: src/muuli_wdr.cpp:2669 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
 #: src/ServerListCtrl.cpp:552 src/TransferWnd.cpp:375
 #: src/utils/wxCas/src/wxcasprefs.cpp:266
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: src/amuleDlg.cpp:1301
+#: src/amuleDlg.cpp:1349
 msgid "Stop the current connection attempts"
 msgstr "Atura els intents de connexió actuals"
 
-#: src/amuleDlg.cpp:1306 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
-#: src/muuli_wdr.cpp:2194
+#: src/amuleDlg.cpp:1354 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
+#: src/muuli_wdr.cpp:2207
 msgid "Disconnect"
 msgstr "Desconnecta"
 
-#: src/amuleDlg.cpp:1307
+#: src/amuleDlg.cpp:1355
 msgid "Disconnect from the currently connected networks"
 msgstr "Desconnecta de les xarxes on s'està connectat actualment"
 
-#: src/amuleDlg.cpp:1312 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
-#: src/muuli_wdr.cpp:2343 src/muuli_wdr.cpp:2653 src/muuli_wdr.cpp:2985
+#: src/amuleDlg.cpp:1360 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
+#: src/muuli_wdr.cpp:2356 src/muuli_wdr.cpp:2666 src/muuli_wdr.cpp:2998
 msgid "Connect"
 msgstr "Connecta"
 
-#: src/amuleDlg.cpp:1313
+#: src/amuleDlg.cpp:1361
 msgid "Connect to the currently enabled networks"
 msgstr "Connecta a les xarxes habilitades actualment"
 
-#: src/amuleDlg.cpp:1391
+#: src/amuleDlg.cpp:1439
 #, c-format
 msgid "Up: %.1f%s (%.1f) | Down: %.1f%s (%.1f)"
 msgstr "PU: %.1f%s (%.1f) | BA: %.1f%s (%.1f)"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 msgid " MB/s"
 msgstr " MB/s"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #: src/utils/wxCas/src/wxcasframe.cpp:1110
 msgid " kB/s"
 msgstr " kB/s"
 
-#: src/amuleDlg.cpp:1395
+#: src/amuleDlg.cpp:1443
 #, c-format
 msgid "Up: %.1f%s | Down: %.1f%s"
 msgstr "PU: %.1f%s | BA: %.1f%s"
 
-#: src/amuleDlg.cpp:1425
+#: src/amuleDlg.cpp:1473
 #, c-format
 msgid "aMule (%s | Connected)"
 msgstr "aMule (%s | Connectat)"
 
-#: src/amuleDlg.cpp:1427
+#: src/amuleDlg.cpp:1475
 #, c-format
 msgid "aMule (%s | Disconnected)"
 msgstr "aMule (%s | Desconnectat)"
 
-#: src/amuleDlg.cpp:1475
+#: src/amuleDlg.cpp:1523
 #, c-format
 msgid "Do you really want to exit %s?"
 msgstr "Esteu segur que voleu eixir de %s?"
 
-#: src/amuleDlg.cpp:1476
+#: src/amuleDlg.cpp:1524
 msgid "Exit confirmation"
 msgstr "Confirmació de sortida"
 
-#: src/amuleDlg.cpp:1809
+#: src/amuleDlg.cpp:1857
 msgid "Launch Command: "
 msgstr "Ordre: "
 
-#: src/amuleDlg.cpp:1829 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
+#: src/amuleDlg.cpp:1877 src/muuli_wdr.cpp:1777 src/Preferences.cpp:847
 msgid "- default -"
 msgstr "- defecte -"
 
-#: src/amuleDlg.cpp:1859
+#: src/amuleDlg.cpp:1907
 #, c-format
 msgid "Skin directory '%s' does not exist"
 msgstr "El directori del tema '%s' no existeix"
 
-#: src/amuleDlg.cpp:1864
+#: src/amuleDlg.cpp:1912
 #, c-format
 msgid "WARNING: Unable to open skin file '%s' for read"
 msgstr ""
 "AVÍS: No ha estat possible obrir el fitxer d'aparença '%s' per a lectura"
 
-#: src/amuleDlg.cpp:1963 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:2011 src/muuli_wdr.cpp:3000
 msgid "Networks Window"
 msgstr "Finestra de les Xarxes"
 
-#: src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches Window"
 msgstr "Finestra de cerques"
 
-#: src/amuleDlg.cpp:1965 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:379
-#: src/muuli_wdr.cpp:1504 src/muuli_wdr.cpp:2989 src/Statistics.cpp:806
+#: src/amuleDlg.cpp:2013 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:383
+#: src/muuli_wdr.cpp:1508 src/muuli_wdr.cpp:3002 src/Statistics.cpp:806
 msgid "Downloads"
 msgstr "Baixades"
 
-#: src/amuleDlg.cpp:1965 src/muuli_wdr.cpp:2989
+#: src/amuleDlg.cpp:2013 src/muuli_wdr.cpp:3002
 msgid "Downloads Window"
 msgstr "Finestra de baixades"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2880
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:2893
 msgid "Shared files"
 msgstr "Compartits"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2991
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:3004
 msgid "Shared Files Window"
 msgstr "Finestra de fitxers compartits"
 
-#: src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:3005
 msgid "Messages Window"
 msgstr "Finestra de Missatges"
 
-#: src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 msgid "Statistics Graph Window"
 msgstr "Finestra del gràfic d'estadístiques"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:305
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008 src/PrefsUnifiedDlg.cpp:305
 #: src/utils/wxCas/src/wxcasprefs.cpp:41
 msgid "Preferences"
 msgstr "Preferències"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008
 msgid "Preferences Settings Window"
 msgstr "Finestra de la configuració de preferències"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "Import"
 msgstr "Importa"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "The partfile importer tool"
 msgstr "Eina d'importació de fitxers de parts"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 #: src/utils/aLinkCreator/src/alcframe.cpp:265
 msgid "About"
 msgstr "Quant a"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 msgid "About/Help"
 msgstr "Quant a / Ajuda"
 
-#: src/amuleDlg.cpp:2136
+#: src/amuleDlg.cpp:2184
 msgid "eD2k network"
 msgstr "Xarxa eD2k"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "Kad network"
 msgstr "Xarxa Kad"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "No network"
 msgstr "Cap xarxa"
 
@@ -1101,7 +1109,7 @@ msgstr "Error mentre es desava el fitxer %s: %s"
 msgid "Enter Captcha"
 msgstr "Introdueix el Captcha"
 
-#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:240
+#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:244
 #: src/SearchListCtrl.cpp:668 src/TransferWnd.cpp:335
 msgid "Category"
 msgstr "Categoria"
@@ -1360,7 +1368,7 @@ msgstr "Valoració"
 msgid "Comment"
 msgstr "Comentari"
 
-#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:756
+#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:760
 msgid "No comments"
 msgstr "Sense comentaris"
 
@@ -1395,19 +1403,19 @@ msgstr "Auto [Al]"
 msgid "Very low"
 msgstr "Molt baixa"
 
-#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2041
+#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2054
 #: src/ServerListCtrl.cpp:241 src/ServerListCtrl.cpp:404
 #: src/SharedFilesCtrl.cpp:144
 msgid "Low"
 msgstr "Baixa"
 
-#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2042
+#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2055
 #: src/ServerListCtrl.cpp:242 src/ServerListCtrl.cpp:405
 #: src/SharedFilesCtrl.cpp:145
 msgid "Normal"
 msgstr "Normal"
 
-#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2043
+#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2056
 #: src/ServerListCtrl.cpp:243 src/ServerListCtrl.cpp:406
 #: src/SharedFilesCtrl.cpp:146
 msgid "High"
@@ -1439,7 +1447,7 @@ msgid "On Queue"
 msgstr "Cua"
 
 #: src/DataToText.cpp:63 src/libs/ec/cpp/ECSpecialTags.cpp:53
-#: src/OtherFunctions.cpp:631 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
+#: src/OtherFunctions.cpp:632 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
 msgid "Downloading"
 msgstr "S'està baixant"
 
@@ -1499,8 +1507,8 @@ msgstr "Servidor local"
 msgid "Remote Server"
 msgstr "Servidor remot"
 
-#: src/DataToText.cpp:128 src/muuli_wdr.cpp:204 src/muuli_wdr.cpp:2773
-#: src/SearchDlg.cpp:110 src/TextClient.cpp:813
+#: src/DataToText.cpp:128 src/muuli_wdr.cpp:206 src/muuli_wdr.cpp:2786
+#: src/PlaylistImportDlg.cpp:212 src/SearchDlg.cpp:112 src/TextClient.cpp:813
 msgid "Kad"
 msgstr "Kad"
 
@@ -1525,7 +1533,7 @@ msgid "Search Result"
 msgstr "Resultat de la cerca"
 
 #: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:176
-#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:346
+#: src/OtherFunctions.cpp:630 src/TransferWnd.cpp:346
 msgid "Completed"
 msgstr "Completat"
 
@@ -1567,11 +1575,12 @@ msgid "Part"
 msgstr "Part"
 
 #: src/DownloadListCtrl.cpp:174 src/PartFileConvertDlg.cpp:95
-#: src/SearchListCtrl.cpp:88 src/SharedFilesCtrl.cpp:109
+#: src/PlaylistImportDlg.cpp:195 src/SearchListCtrl.cpp:88
+#: src/SharedFilesCtrl.cpp:109
 msgid "Size"
 msgstr "Mida"
 
-#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2840
+#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2853
 msgid "Transferred"
 msgstr "Transferit"
 
@@ -1584,7 +1593,8 @@ msgid "Progress"
 msgstr "Progrés"
 
 #: src/DownloadListCtrl.cpp:179 src/FileDetailListCtrl.cpp:43
-#: src/PartFile.cpp:4328 src/SearchListCtrl.cpp:89
+#: src/PartFile.cpp:4328 src/PlaylistImportDlg.cpp:196
+#: src/SearchListCtrl.cpp:89
 msgid "Sources"
 msgstr "Fonts"
 
@@ -1627,7 +1637,7 @@ msgstr ""
 "Retroacció des de: %s (%s)\n"
 "\n"
 
-#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2044
+#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2057
 #: src/SharedFilesCtrl.cpp:149
 msgid "Auto"
 msgstr "Auto"
@@ -1672,7 +1682,7 @@ msgstr "Previsualitza"
 msgid "Show file &details"
 msgstr "Mostra els &detalls del fitxer"
 
-#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:656
+#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:660
 msgid "Show all comments"
 msgstr "Mostra els comentaris"
 
@@ -2319,7 +2329,7 @@ msgstr ""
 msgid "CRITICAL - no client on StartChatSession"
 msgstr "CRITIC - no hi ha client a l'Inici de Sessió del Xat"
 
-#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2408 src/muuli_wdr.cpp:2921
+#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2421 src/muuli_wdr.cpp:2934
 msgid "Friends"
 msgstr "Amics"
 
@@ -2636,7 +2646,8 @@ msgstr "Adreça"
 msgid "TCP port"
 msgstr "Port TCP:"
 
-#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:198 src/SearchListCtrl.cpp:90
+#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:200
+#: src/PlaylistImportDlg.cpp:207 src/SearchListCtrl.cpp:90
 #: src/SharedFilesCtrl.cpp:110
 msgid "Type"
 msgstr "Tipus"
@@ -2654,7 +2665,7 @@ msgstr ""
 msgid "The Kad routing table is only available with a local core."
 msgstr ""
 
-#: src/KadRoutingWnd.cpp:373
+#: src/KadRoutingWnd.cpp:373 src/PlaylistImportDlg.cpp:630
 #, fuzzy
 msgid "Kad is not running."
 msgstr "Nodes-Kad funcionant"
@@ -2725,7 +2736,7 @@ msgstr "Ràtio"
 msgid "Uploaded"
 msgstr "Transferit"
 
-#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2824
+#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2837
 msgid "Requested"
 msgstr "Peticions"
 
@@ -2776,17 +2787,17 @@ msgstr "Completant"
 msgid "Complete"
 msgstr "Complet"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:633
+#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:634
 #: src/PartFile.cpp:4272 src/TransferWnd.cpp:350
 msgid "Paused"
 msgstr "Pausat"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:632
+#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:633
 #: src/PartFile.cpp:4275 src/TransferWnd.cpp:349
 msgid "Erroneous"
 msgstr "Erroni"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:630
+#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:631
 #: src/PartFile.cpp:4284 src/TransferWnd.cpp:347
 msgid "Waiting"
 msgstr "Esperant"
@@ -2880,8 +2891,8 @@ msgstr ""
 msgid "Copy selection to clipboard"
 msgstr "Copia l'enllaç eD2k al porta-retalls"
 
-#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:765 src/muuli_wdr.cpp:1181
-#: src/muuli_wdr.cpp:2728 src/muuli_wdr.cpp:2961
+#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:769 src/muuli_wdr.cpp:1185
+#: src/muuli_wdr.cpp:2741 src/muuli_wdr.cpp:2974 src/PlaylistImportDlg.cpp:254
 msgid "Close"
 msgstr "Tanca"
 
@@ -2898,7 +2909,7 @@ msgstr "Copia"
 msgid "Paste"
 msgstr "Enganxa"
 
-#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:345 src/muuli_wdr.cpp:707
+#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:349 src/muuli_wdr.cpp:711
 #: src/utils/aLinkCreator/src/alcframe.cpp:146
 msgid "Clear"
 msgstr "Neteja"
@@ -2996,8 +3007,8 @@ msgid "Exit"
 msgstr "Surt"
 
 #: src/MuleTrayIcon.cpp:572 src/MuleTrayIcon.cpp:1026 src/MuleTrayIcon.cpp:1047
-#: src/muuli_wdr.cpp:1324 src/muuli_wdr.cpp:1332 src/muuli_wdr.cpp:1339
-#: src/muuli_wdr.cpp:1648 src/muuli_wdr.cpp:1654 src/OtherFunctions.cpp:94
+#: src/muuli_wdr.cpp:1328 src/muuli_wdr.cpp:1336 src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1652 src/muuli_wdr.cpp:1658 src/OtherFunctions.cpp:95
 #: src/StatisticsDlg.cpp:101 src/StatisticsDlg.cpp:103
 msgid "kB/s"
 msgstr "kB/s"
@@ -3102,22 +3113,22 @@ msgstr "Total BA: %s"
 msgid "Total UL: %s"
 msgstr "Total PU: %s"
 
-#: src/muuli_wdr.cpp:97
+#: src/muuli_wdr.cpp:99
 msgid "eD2k Link: "
 msgstr "Enllaç eD2k: "
 
-#: src/muuli_wdr.cpp:102
+#: src/muuli_wdr.cpp:104
 msgid "Commit"
 msgstr "D'acord"
 
-#: src/muuli_wdr.cpp:103
+#: src/muuli_wdr.cpp:105
 msgid ""
 "Click here to add the eD2k link in the text control to your download queue."
 msgstr ""
 "Feu clic per a afegir l'enllaç eD2k del camp de text a la cua de "
 "descàrregues."
 
-#: src/muuli_wdr.cpp:109
+#: src/muuli_wdr.cpp:111
 msgid ""
 "Events are displayed here. For a complete list of events, refer to the log "
 "in the Servers-tab."
@@ -3125,19 +3136,19 @@ msgstr ""
 "Els esdeveniments es mostren aquí. Per a veure la llista completa, mireu el "
 "registre de la pestanya Servidors."
 
-#: src/muuli_wdr.cpp:112
+#: src/muuli_wdr.cpp:114
 msgid "Loading ..."
 msgstr "Carregant ..."
 
-#: src/muuli_wdr.cpp:119
+#: src/muuli_wdr.cpp:121
 msgid "Number of users on the server you are connected to ..."
 msgstr "Número d'usuaris al servidor on esteu connectat ..."
 
-#: src/muuli_wdr.cpp:122
+#: src/muuli_wdr.cpp:124
 msgid "Users: 0"
 msgstr "Usuaris: 0"
 
-#: src/muuli_wdr.cpp:123
+#: src/muuli_wdr.cpp:125
 msgid ""
 "Users connected to the current server and an estimate of the total number of "
 "users."
@@ -3145,11 +3156,11 @@ msgstr ""
 "Usuaris connectats al servidor actual i una estimació del nombre total "
 "d'usuaris."
 
-#: src/muuli_wdr.cpp:131
+#: src/muuli_wdr.cpp:133
 msgid "Up: 0.0 | Down: 0.0"
 msgstr "PU: 0.0 | BA: 0.0"
 
-#: src/muuli_wdr.cpp:132
+#: src/muuli_wdr.cpp:134
 msgid ""
 "Current average upload and download rates. If enabled the numbers in the "
 "braces signify the overhead from client communication."
@@ -3158,7 +3169,7 @@ msgstr ""
 "parèntesis mostra la sobrecàrrega provinent de les comunicacions amb els "
 "clients."
 
-#: src/muuli_wdr.cpp:139
+#: src/muuli_wdr.cpp:141
 msgid ""
 "Displays the connected status and active transfers. Red arrows signifies "
 "that you are currently not connected, yellow arrows signify that you have "
@@ -3169,287 +3180,297 @@ msgstr ""
 "dir que no esteu connectat actualment, el groc que teniu ID baixa (bloquejat "
 "per un tallafocs) i el verd que teniu ID alta (el tipus de connexió òptim)."
 
-#: src/muuli_wdr.cpp:142
+#: src/muuli_wdr.cpp:144
 msgid "Not Connected ..."
 msgstr "Desconnectat ..."
 
-#: src/muuli_wdr.cpp:143
+#: src/muuli_wdr.cpp:145
 msgid "Currently connected server."
 msgstr "Servidor connectat actualment."
 
-#: src/muuli_wdr.cpp:186
+#: src/muuli_wdr.cpp:188
 msgid "Search"
 msgstr "Cerca"
 
-#: src/muuli_wdr.cpp:192
+#: src/muuli_wdr.cpp:194
 msgid "Name:"
 msgstr "Nom:"
 
-#: src/muuli_wdr.cpp:202 src/SearchDlg.cpp:109
+#: src/muuli_wdr.cpp:204 src/PlaylistImportDlg.cpp:210 src/SearchDlg.cpp:111
 msgid "Local"
 msgstr "Local"
 
-#: src/muuli_wdr.cpp:203
+#: src/muuli_wdr.cpp:205 src/PlaylistImportDlg.cpp:211
 msgid "Global"
 msgstr "Global"
 
-#: src/muuli_wdr.cpp:210
+#: src/muuli_wdr.cpp:212
 msgid "Extended Parameters"
 msgstr "Cerca avançada"
 
-#: src/muuli_wdr.cpp:214
+#: src/muuli_wdr.cpp:216
 msgid "Filtering"
 msgstr "Filtratge"
 
-#: src/muuli_wdr.cpp:223
+#: src/muuli_wdr.cpp:225
 msgid "File Type"
 msgstr "Tipus de fitxer"
 
-#: src/muuli_wdr.cpp:227 src/OtherFunctions.cpp:196
+#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:197
 msgid "Any"
 msgstr "Qualsevol"
 
-#: src/muuli_wdr.cpp:228 src/OtherFunctions.cpp:161
+#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:162
 msgid "Archives"
 msgstr "Arxius"
 
-#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:154 src/OtherFunctions.cpp:636
+#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:155 src/OtherFunctions.cpp:637
 #: src/TransferWnd.cpp:357
 msgid "Audio"
 msgstr "Àudio"
 
-#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:168 src/OtherFunctions.cpp:638
+#: src/muuli_wdr.cpp:232
+#, fuzzy
+msgid "Audio (HD)"
+msgstr "Àudio"
+
+#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:169 src/OtherFunctions.cpp:639
 #: src/TransferWnd.cpp:359
 msgid "CD-Images"
 msgstr "Imatges de CD"
 
-#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:175 src/OtherFunctions.cpp:639
+#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:176 src/OtherFunctions.cpp:640
 #: src/TransferWnd.cpp:360
 msgid "Pictures"
 msgstr "Imatges"
 
-#: src/muuli_wdr.cpp:232 src/OtherFunctions.cpp:189
+#: src/muuli_wdr.cpp:235 src/OtherFunctions.cpp:190
 msgid "Programs"
 msgstr "Programes"
 
-#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:182
+#: src/muuli_wdr.cpp:236 src/OtherFunctions.cpp:183
 msgid "Texts"
 msgstr "Documents"
 
-#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:147
+#: src/muuli_wdr.cpp:237 src/OtherFunctions.cpp:148
 msgid "Videos"
 msgstr "Vídeos"
 
-#: src/muuli_wdr.cpp:247
+#: src/muuli_wdr.cpp:238
+#, fuzzy
+msgid "Videos (HD)"
+msgstr "Vídeos"
+
+#: src/muuli_wdr.cpp:251
 msgid "Extension"
 msgstr "Extensió"
 
-#: src/muuli_wdr.cpp:251
+#: src/muuli_wdr.cpp:255
 msgid "Min Size"
 msgstr "Mida Mín."
 
-#: src/muuli_wdr.cpp:259 src/muuli_wdr.cpp:278
+#: src/muuli_wdr.cpp:263 src/muuli_wdr.cpp:282
 msgid "Bytes"
 msgstr "Bytes"
 
-#: src/muuli_wdr.cpp:260 src/muuli_wdr.cpp:279
+#: src/muuli_wdr.cpp:264 src/muuli_wdr.cpp:283
 msgid "KB"
 msgstr "KB"
 
-#: src/muuli_wdr.cpp:261 src/muuli_wdr.cpp:280 src/muuli_wdr.cpp:1536
-#: src/OtherFunctions.cpp:65
+#: src/muuli_wdr.cpp:265 src/muuli_wdr.cpp:284 src/muuli_wdr.cpp:1540
+#: src/OtherFunctions.cpp:66
 msgid "MB"
 msgstr "MB"
 
-#: src/muuli_wdr.cpp:262 src/muuli_wdr.cpp:281 src/OtherFunctions.cpp:67
+#: src/muuli_wdr.cpp:266 src/muuli_wdr.cpp:285 src/OtherFunctions.cpp:68
 msgid "GB"
 msgstr "GB"
 
-#: src/muuli_wdr.cpp:270
+#: src/muuli_wdr.cpp:274
 msgid "Max Size"
 msgstr "Mida Màx."
 
-#: src/muuli_wdr.cpp:289
+#: src/muuli_wdr.cpp:293
 msgid "Availability"
 msgstr "Disponibilitat"
 
-#: src/muuli_wdr.cpp:299
+#: src/muuli_wdr.cpp:303
 msgid "Filter:"
 msgstr "Filtre:"
 
-#: src/muuli_wdr.cpp:305
+#: src/muuli_wdr.cpp:309
 msgid "Filter Results"
 msgstr "Resultat del filtre"
 
-#: src/muuli_wdr.cpp:309
+#: src/muuli_wdr.cpp:313
 msgid "Invert Result"
 msgstr "Inverteix el resultat"
 
-#: src/muuli_wdr.cpp:313
+#: src/muuli_wdr.cpp:317
 msgid "Hide Known Files"
 msgstr "Amaga els fitxers coneguts"
 
-#: src/muuli_wdr.cpp:319 src/utils/aLinkCreator/src/alcframe.cpp:223
+#: src/muuli_wdr.cpp:323 src/utils/aLinkCreator/src/alcframe.cpp:223
 msgid "Start"
 msgstr "Inicia"
 
-#: src/muuli_wdr.cpp:324
+#: src/muuli_wdr.cpp:328
 msgid "More"
 msgstr "Més"
 
-#: src/muuli_wdr.cpp:325
+#: src/muuli_wdr.cpp:329
 msgid ""
 "Ask already-responded Kad peers to widen the search. Each click queries the "
 "next-closest peer for more contacts (KADEMLIA_FIND_VALUE_MORE), surfacing "
 "additional file matches that the search's initial alpha frontier missed."
 msgstr ""
 
-#: src/muuli_wdr.cpp:330
+#: src/muuli_wdr.cpp:334 src/PlaylistImportDlg.cpp:249
 msgid "Stop"
 msgstr "Atura"
 
-#: src/muuli_wdr.cpp:335 src/muuli_wdr.cpp:1318 src/SearchListCtrl.cpp:666
+#: src/muuli_wdr.cpp:339 src/muuli_wdr.cpp:1322 src/SearchListCtrl.cpp:666
 msgid "Download"
 msgstr "Baixada"
 
-#: src/muuli_wdr.cpp:340
+#: src/muuli_wdr.cpp:344
 msgid "Reset Fields"
 msgstr "Buida els camps"
 
-#: src/muuli_wdr.cpp:350
+#: src/muuli_wdr.cpp:354
 msgid "Results"
 msgstr "Resultats"
 
-#: src/muuli_wdr.cpp:376
+#: src/muuli_wdr.cpp:380
 msgid "Clears completed downloads"
 msgstr "Neteja les baixades completades"
 
-#: src/muuli_wdr.cpp:415
+#: src/muuli_wdr.cpp:419
 msgid "File sources:"
 msgstr "Fonts del fitxer:"
 
-#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:283
+#: src/muuli_wdr.cpp:470 src/muuli_wdr.cpp:1021 src/PrefsUnifiedDlg.cpp:283
 msgid "General"
 msgstr "General "
 
-#: src/muuli_wdr.cpp:471
+#: src/muuli_wdr.cpp:475
 msgid "Full Name :"
 msgstr "Nom Complet:"
 
-#: src/muuli_wdr.cpp:474 src/muuli_wdr.cpp:482 src/muuli_wdr.cpp:490
-#: src/muuli_wdr.cpp:502 src/muuli_wdr.cpp:510 src/muuli_wdr.cpp:518
-#: src/muuli_wdr.cpp:535 src/muuli_wdr.cpp:543 src/muuli_wdr.cpp:551
-#: src/muuli_wdr.cpp:559 src/muuli_wdr.cpp:567 src/muuli_wdr.cpp:575
-#: src/muuli_wdr.cpp:583 src/muuli_wdr.cpp:593 src/muuli_wdr.cpp:600
-#: src/muuli_wdr.cpp:622 src/muuli_wdr.cpp:630 src/muuli_wdr.cpp:638
-#: src/muuli_wdr.cpp:1032 src/muuli_wdr.cpp:1035 src/muuli_wdr.cpp:1047
-#: src/muuli_wdr.cpp:1054 src/muuli_wdr.cpp:1059 src/muuli_wdr.cpp:1066
-#: src/muuli_wdr.cpp:1071 src/muuli_wdr.cpp:1078 src/muuli_wdr.cpp:1083
-#: src/muuli_wdr.cpp:1090 src/muuli_wdr.cpp:1102 src/muuli_wdr.cpp:1112
-#: src/muuli_wdr.cpp:1119 src/muuli_wdr.cpp:1124 src/muuli_wdr.cpp:1131
-#: src/muuli_wdr.cpp:1136 src/muuli_wdr.cpp:1143 src/muuli_wdr.cpp:1157
-#: src/muuli_wdr.cpp:1164 src/muuli_wdr.cpp:1169 src/muuli_wdr.cpp:1176
-#: src/muuli_wdr.cpp:2826 src/muuli_wdr.cpp:2834 src/muuli_wdr.cpp:2842
+#: src/muuli_wdr.cpp:478 src/muuli_wdr.cpp:486 src/muuli_wdr.cpp:494
+#: src/muuli_wdr.cpp:506 src/muuli_wdr.cpp:514 src/muuli_wdr.cpp:522
+#: src/muuli_wdr.cpp:539 src/muuli_wdr.cpp:547 src/muuli_wdr.cpp:555
+#: src/muuli_wdr.cpp:563 src/muuli_wdr.cpp:571 src/muuli_wdr.cpp:579
+#: src/muuli_wdr.cpp:587 src/muuli_wdr.cpp:597 src/muuli_wdr.cpp:604
+#: src/muuli_wdr.cpp:626 src/muuli_wdr.cpp:634 src/muuli_wdr.cpp:642
+#: src/muuli_wdr.cpp:1036 src/muuli_wdr.cpp:1039 src/muuli_wdr.cpp:1051
+#: src/muuli_wdr.cpp:1058 src/muuli_wdr.cpp:1063 src/muuli_wdr.cpp:1070
+#: src/muuli_wdr.cpp:1075 src/muuli_wdr.cpp:1082 src/muuli_wdr.cpp:1087
+#: src/muuli_wdr.cpp:1094 src/muuli_wdr.cpp:1106 src/muuli_wdr.cpp:1116
+#: src/muuli_wdr.cpp:1123 src/muuli_wdr.cpp:1128 src/muuli_wdr.cpp:1135
+#: src/muuli_wdr.cpp:1140 src/muuli_wdr.cpp:1147 src/muuli_wdr.cpp:1161
+#: src/muuli_wdr.cpp:1168 src/muuli_wdr.cpp:1173 src/muuli_wdr.cpp:1180
+#: src/muuli_wdr.cpp:2839 src/muuli_wdr.cpp:2847 src/muuli_wdr.cpp:2855
 msgid "N/A"
 msgstr "N/D"
 
-#: src/muuli_wdr.cpp:480
+#: src/muuli_wdr.cpp:484
 msgid "met-File :"
 msgstr "Fitxer-met:"
 
-#: src/muuli_wdr.cpp:488
+#: src/muuli_wdr.cpp:492
 msgid "Hash :"
 msgstr "Resum:"
 
-#: src/muuli_wdr.cpp:500
+#: src/muuli_wdr.cpp:504
 msgid "Filesize :"
 msgstr "Mida:"
 
-#: src/muuli_wdr.cpp:508
+#: src/muuli_wdr.cpp:512
 msgid "Partfilestatus :"
 msgstr "Estat de les parts:"
 
-#: src/muuli_wdr.cpp:516
+#: src/muuli_wdr.cpp:520
 msgid "Last seen complete :"
 msgstr "Últim cop vist complet:"
 
-#: src/muuli_wdr.cpp:524 src/Statistics.cpp:783
+#: src/muuli_wdr.cpp:528 src/Statistics.cpp:783
 msgid "Transfer"
 msgstr "Transferència "
 
-#: src/muuli_wdr.cpp:533
+#: src/muuli_wdr.cpp:537
 msgid "Found Sources :"
 msgstr "Fonts trobades:"
 
-#: src/muuli_wdr.cpp:541
+#: src/muuli_wdr.cpp:545
 msgid "Transferring Sources :"
 msgstr "Fonts transferint:"
 
-#: src/muuli_wdr.cpp:549
+#: src/muuli_wdr.cpp:553
 msgid "Filepart-Count :"
 msgstr "Compte de parts:"
 
-#: src/muuli_wdr.cpp:557
+#: src/muuli_wdr.cpp:561
 msgid "Available :"
 msgstr "Disponibilitat:"
 
-#: src/muuli_wdr.cpp:565
+#: src/muuli_wdr.cpp:569
 msgid "Datarate :"
 msgstr "Velocitat:"
 
-#: src/muuli_wdr.cpp:573
+#: src/muuli_wdr.cpp:577
 msgid "Download Active Time: "
 msgstr "Temps actiu de baixada:"
 
-#: src/muuli_wdr.cpp:581
+#: src/muuli_wdr.cpp:585
 msgid "Transferred :"
 msgstr "Transferit:"
 
-#: src/muuli_wdr.cpp:589
+#: src/muuli_wdr.cpp:593
 msgid "Completed Size :"
 msgstr "Completats:"
 
-#: src/muuli_wdr.cpp:611
+#: src/muuli_wdr.cpp:615
 msgid "Intelligent Corruption Handling"
 msgstr "Gestió intel·ligent de la corrupció "
 
-#: src/muuli_wdr.cpp:620
+#: src/muuli_wdr.cpp:624
 msgid "Lost to corruption :"
 msgstr "Perdut per corrupció:"
 
-#: src/muuli_wdr.cpp:628
+#: src/muuli_wdr.cpp:632
 msgid "Gained by compression :"
 msgstr "Guanyat per compressió:"
 
-#: src/muuli_wdr.cpp:636
+#: src/muuli_wdr.cpp:640
 msgid "Packages saved by I.C.H. :"
 msgstr "Paquets recuperats per I.C.H.:"
 
-#: src/muuli_wdr.cpp:644
+#: src/muuli_wdr.cpp:648
 msgid "File Names"
 msgstr "Noms del fitxer "
 
-#: src/muuli_wdr.cpp:652
+#: src/muuli_wdr.cpp:656
 msgid "Takeover"
 msgstr "Copia"
 
-#: src/muuli_wdr.cpp:659
+#: src/muuli_wdr.cpp:663
 msgid "Cleanup"
 msgstr "Neteja"
 
-#: src/muuli_wdr.cpp:673 src/muuli_wdr.cpp:729
+#: src/muuli_wdr.cpp:677 src/muuli_wdr.cpp:733
 msgid "Apply"
 msgstr "Aplica"
 
-#: src/muuli_wdr.cpp:677
+#: src/muuli_wdr.cpp:681
 msgid "Ok"
 msgstr "Ok"
 
-#: src/muuli_wdr.cpp:699
+#: src/muuli_wdr.cpp:703
 msgid "Comment/Rate file (Text will be visible to all users)"
 msgstr "Comenta o valora el fitxer (visible per a tots els usuaris)"
 
-#: src/muuli_wdr.cpp:705
+#: src/muuli_wdr.cpp:709
 msgid ""
 "For a film you can say its length, its story, language ...\\n\\nand if it's "
 "a fake, you can tell that to other users of aMule."
@@ -3457,289 +3478,289 @@ msgstr ""
 "Per una pel·lícula es pot definir la seva durada, la seva història, "
 "llenguatge...\\n\\ni si és falsa, es pot informar a altres usuaris d'aMule."
 
-#: src/muuli_wdr.cpp:713
+#: src/muuli_wdr.cpp:717
 msgid "File Quality"
 msgstr "Qualitat del fitxer"
 
-#: src/muuli_wdr.cpp:718 src/OtherFunctions.cpp:216 src/OtherFunctions.cpp:222
+#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:217 src/OtherFunctions.cpp:223
 msgid "Not rated"
 msgstr "Sense Valorar"
 
-#: src/muuli_wdr.cpp:719 src/OtherFunctions.cpp:217
+#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:218
 msgid "Invalid / Corrupt / Fake"
 msgstr "Invàlid / Corrupte / Fals"
 
-#: src/muuli_wdr.cpp:720 src/OtherFunctions.cpp:218
+#: src/muuli_wdr.cpp:724 src/OtherFunctions.cpp:219
 msgid "Poor"
 msgstr "Pobre"
 
-#: src/muuli_wdr.cpp:721 src/OtherFunctions.cpp:219
+#: src/muuli_wdr.cpp:725 src/OtherFunctions.cpp:220
 msgid "Fair"
 msgstr "Correcte"
 
-#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:220
+#: src/muuli_wdr.cpp:726 src/OtherFunctions.cpp:221
 msgid "Good"
 msgstr "Bo"
 
-#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:221
+#: src/muuli_wdr.cpp:727 src/OtherFunctions.cpp:222
 msgid "Excellent"
 msgstr "Excel·lent"
 
-#: src/muuli_wdr.cpp:726
+#: src/muuli_wdr.cpp:730
 msgid "Choose the file rating or advice users if the file is invalid ..."
 msgstr "Seleccioneu una valoració, o aviseu si el fitxer no és correcte ..."
 
-#: src/muuli_wdr.cpp:763
+#: src/muuli_wdr.cpp:767
 msgid "Refresh"
 msgstr "Refresca"
 
-#: src/muuli_wdr.cpp:786
+#: src/muuli_wdr.cpp:790
 msgid "Downloading, please wait ..."
 msgstr "S'està baixant, si us plau espereu ..."
 
-#: src/muuli_wdr.cpp:790
+#: src/muuli_wdr.cpp:794
 msgid "Unknown size"
 msgstr "Mida desconeguda"
 
-#: src/muuli_wdr.cpp:811
+#: src/muuli_wdr.cpp:815
 msgid "Required Information"
 msgstr "Informació requerida"
 
-#: src/muuli_wdr.cpp:816
+#: src/muuli_wdr.cpp:820
 msgid "IP Address :"
 msgstr "Adreça IP:"
 
-#: src/muuli_wdr.cpp:820
+#: src/muuli_wdr.cpp:824
 msgid "Port :"
 msgstr "Port:"
 
-#: src/muuli_wdr.cpp:826
+#: src/muuli_wdr.cpp:830
 msgid "Additional Information"
 msgstr "Informació addicional"
 
-#: src/muuli_wdr.cpp:831
+#: src/muuli_wdr.cpp:835
 msgid "Username :"
 msgstr "Usuari:"
 
-#: src/muuli_wdr.cpp:835
+#: src/muuli_wdr.cpp:839
 msgid "Userhash :"
 msgstr "Resum de l'usuari:"
 
-#: src/muuli_wdr.cpp:843 src/muuli_wdr.cpp:2189
+#: src/muuli_wdr.cpp:847 src/muuli_wdr.cpp:2202
 #: src/utils/aLinkCreator/src/alcframe.cpp:139
 msgid "Add"
 msgstr "Afegeix"
 
-#: src/muuli_wdr.cpp:886
+#: src/muuli_wdr.cpp:890
 msgid "Download-Speed"
 msgstr "Velocitat de baixada"
 
-#: src/muuli_wdr.cpp:902 src/muuli_wdr.cpp:939 src/muuli_wdr.cpp:2287
+#: src/muuli_wdr.cpp:906 src/muuli_wdr.cpp:943 src/muuli_wdr.cpp:2300
 msgid "Current"
 msgstr "Actual"
 
-#: src/muuli_wdr.cpp:910 src/muuli_wdr.cpp:947 src/muuli_wdr.cpp:2295
+#: src/muuli_wdr.cpp:914 src/muuli_wdr.cpp:951 src/muuli_wdr.cpp:2308
 msgid "Running average"
 msgstr "Mitjana total"
 
-#: src/muuli_wdr.cpp:918 src/muuli_wdr.cpp:955 src/muuli_wdr.cpp:2303
+#: src/muuli_wdr.cpp:922 src/muuli_wdr.cpp:959 src/muuli_wdr.cpp:2316
 msgid "Session average"
 msgstr "Mitjana de la sessió"
 
-#: src/muuli_wdr.cpp:923
+#: src/muuli_wdr.cpp:927
 msgid "Upload-Speed"
 msgstr "Velocitat de pujada"
 
-#: src/muuli_wdr.cpp:960
+#: src/muuli_wdr.cpp:964
 msgid "Connections"
 msgstr "Connexions"
 
-#: src/muuli_wdr.cpp:976 src/muuli_wdr.cpp:1673
+#: src/muuli_wdr.cpp:980 src/muuli_wdr.cpp:1677
 msgid "Active downloads"
 msgstr "Baixades actives"
 
-#: src/muuli_wdr.cpp:984
+#: src/muuli_wdr.cpp:988
 msgid "Active connections (1:1)"
 msgstr "Connexions actives (1:1)"
 
-#: src/muuli_wdr.cpp:992 src/muuli_wdr.cpp:1674
+#: src/muuli_wdr.cpp:996 src/muuli_wdr.cpp:1678
 msgid "Active uploads"
 msgstr "Pujades actives"
 
-#: src/muuli_wdr.cpp:997
+#: src/muuli_wdr.cpp:1001
 msgid "Statistics Tree"
 msgstr "Arbre d'estadístiques"
 
-#: src/muuli_wdr.cpp:1024
+#: src/muuli_wdr.cpp:1028
 msgid "Username:"
 msgstr "Nom d'usuari:"
 
-#: src/muuli_wdr.cpp:1026
+#: src/muuli_wdr.cpp:1030
 msgid "Userhash:"
 msgstr "Resum de l'usuari:"
 
-#: src/muuli_wdr.cpp:1045
+#: src/muuli_wdr.cpp:1049
 msgid "Client software:"
 msgstr "Programari:"
 
-#: src/muuli_wdr.cpp:1052
+#: src/muuli_wdr.cpp:1056
 msgid "Client version:"
 msgstr "Versió:"
 
-#: src/muuli_wdr.cpp:1057 src/ServerWnd.cpp:263
+#: src/muuli_wdr.cpp:1061 src/ServerWnd.cpp:263
 msgid "IP address:"
 msgstr "Adreça IP:"
 
-#: src/muuli_wdr.cpp:1064
+#: src/muuli_wdr.cpp:1068
 msgid "User ID:"
 msgstr "ID de l'usuari:"
 
-#: src/muuli_wdr.cpp:1069
+#: src/muuli_wdr.cpp:1073
 msgid "Server IP:"
 msgstr "IP del servidor:"
 
-#: src/muuli_wdr.cpp:1076
+#: src/muuli_wdr.cpp:1080
 msgid "Server name:"
 msgstr "Nom del servidor:"
 
-#: src/muuli_wdr.cpp:1081
+#: src/muuli_wdr.cpp:1085
 msgid "Obfuscation:"
 msgstr "Ofuscació:"
 
-#: src/muuli_wdr.cpp:1088
+#: src/muuli_wdr.cpp:1092
 msgid "Kad:"
 msgstr "Kad:"
 
-#: src/muuli_wdr.cpp:1095
+#: src/muuli_wdr.cpp:1099
 msgid "Transfers to client"
 msgstr "Transferències amb el client"
 
-#: src/muuli_wdr.cpp:1100
+#: src/muuli_wdr.cpp:1104
 msgid "Current request:"
 msgstr "Petició actual:"
 
-#: src/muuli_wdr.cpp:1110
+#: src/muuli_wdr.cpp:1114
 msgid "Average upload rate:"
 msgstr "Mitjana de pujada:"
 
-#: src/muuli_wdr.cpp:1117
+#: src/muuli_wdr.cpp:1121
 msgid "Average download rate:"
 msgstr "Mitjana de baixada:"
 
-#: src/muuli_wdr.cpp:1122
+#: src/muuli_wdr.cpp:1126
 msgid "Uploaded (session):"
 msgstr "Pujat (sessió):"
 
-#: src/muuli_wdr.cpp:1129
+#: src/muuli_wdr.cpp:1133
 msgid "Downloaded (session):"
 msgstr "Baixat (sessió):"
 
-#: src/muuli_wdr.cpp:1134
+#: src/muuli_wdr.cpp:1138
 msgid "Uploaded (total):"
 msgstr "Pujat (total):"
 
-#: src/muuli_wdr.cpp:1141
+#: src/muuli_wdr.cpp:1145
 msgid "Downloaded (total):"
 msgstr "Baixat (total):"
 
-#: src/muuli_wdr.cpp:1148
+#: src/muuli_wdr.cpp:1152
 msgid "Scores"
 msgstr "Puntuacions"
 
-#: src/muuli_wdr.cpp:1155
+#: src/muuli_wdr.cpp:1159
 msgid "DL/UP modifier:"
 msgstr "Modificador PU/BA:"
 
-#: src/muuli_wdr.cpp:1162
+#: src/muuli_wdr.cpp:1166
 msgid "Secure ident:"
 msgstr "Identificació segura:"
 
-#: src/muuli_wdr.cpp:1167
+#: src/muuli_wdr.cpp:1171
 msgid "Queue rank:"
 msgstr "Posició a la cua:"
 
-#: src/muuli_wdr.cpp:1174
+#: src/muuli_wdr.cpp:1178
 msgid "Queue score:"
 msgstr "Puntuació (a la cua):"
 
-#: src/muuli_wdr.cpp:1198
+#: src/muuli_wdr.cpp:1202
 msgid "Nick"
 msgstr "Sobrenom"
 
-#: src/muuli_wdr.cpp:1201
+#: src/muuli_wdr.cpp:1205
 msgid "https://amule-org.github.io - the multi-platform Mule"
 msgstr "https://amule-org.github.io - el Mule multi-plataforma"
 
-#: src/muuli_wdr.cpp:1202
+#: src/muuli_wdr.cpp:1206
 msgid "This is the name that other users will see when connecting to you."
 msgstr ""
 "Aquest és el (vostre) nom que els altres usuaris veuran en connectar-se."
 
-#: src/muuli_wdr.cpp:1208
+#: src/muuli_wdr.cpp:1212
 msgid "Language: "
 msgstr "Idioma: "
 
-#: src/muuli_wdr.cpp:1209 src/muuli_wdr.cpp:1256 src/muuli_wdr.cpp:1260
-#: src/muuli_wdr.cpp:1263
+#: src/muuli_wdr.cpp:1213 src/muuli_wdr.cpp:1260 src/muuli_wdr.cpp:1264
+#: src/muuli_wdr.cpp:1267
 msgid "The delay before showing tool-tips."
 msgstr "El retard abans de mostrar els consells (notes emergents)."
 
-#: src/muuli_wdr.cpp:1214
+#: src/muuli_wdr.cpp:1218
 msgid "This specifies the language used on controls."
 msgstr "Açò especifica la llengua que s'usarà."
 
-#: src/muuli_wdr.cpp:1217
+#: src/muuli_wdr.cpp:1221
 msgid "Check for new version at startup"
 msgstr "Comprova si hi ha noves versions a l'inici"
 
-#: src/muuli_wdr.cpp:1218
+#: src/muuli_wdr.cpp:1222
 msgid "Enabling this will make aMule check for new version at startup"
 msgstr "L'aMule comprovarà si hi ha noves versions durant l'inici"
 
-#: src/muuli_wdr.cpp:1225
+#: src/muuli_wdr.cpp:1229
 msgid "Start aMule automatically when I log in"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1226
+#: src/muuli_wdr.cpp:1230
 msgid ""
 "Registers a per-user autostart entry with the OS so aMule launches at login. "
 "If you move the aMule binary, launch aMule once manually afterwards to "
 "refresh the entry."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1229
+#: src/muuli_wdr.cpp:1233
 msgid "Start minimized"
 msgstr "Inicia minimitzat"
 
-#: src/muuli_wdr.cpp:1230
+#: src/muuli_wdr.cpp:1234
 msgid "Enabling this makes aMule minimize itself upon start."
 msgstr "L'aMule es minimitzarà automàticament a l'inici."
 
-#: src/muuli_wdr.cpp:1233
+#: src/muuli_wdr.cpp:1237
 msgid "Prompt on exit"
 msgstr "Confirmació per a eixir"
 
-#: src/muuli_wdr.cpp:1235
+#: src/muuli_wdr.cpp:1239
 msgid "Makes aMule prompt before exiting."
 msgstr "Sol·licita confirmació al sortir."
 
-#: src/muuli_wdr.cpp:1238
+#: src/muuli_wdr.cpp:1242
 msgid "Enable Tray Icon"
 msgstr "Habilita la icona d'estat"
 
-#: src/muuli_wdr.cpp:1239
+#: src/muuli_wdr.cpp:1243
 msgid "This Enables/Disables the system tray (or taskbar) icon."
 msgstr "Habilita/Inhabilita la icona d'estat a la safata del sistema."
 
-#: src/muuli_wdr.cpp:1242
+#: src/muuli_wdr.cpp:1246
 msgid "Hide application window when close button is pressed"
 msgstr "Amaga la finestra de l'aplicació en prémer el botó de tancar"
 
-#: src/muuli_wdr.cpp:1245
+#: src/muuli_wdr.cpp:1249
 msgid "Minimize to Tray Icon"
 msgstr "Minimitzar a la safata de sistema"
 
-#: src/muuli_wdr.cpp:1246
+#: src/muuli_wdr.cpp:1250
 msgid ""
 "Enabling this will make aMule minimize to the System Tray, rather than the "
 "taskbar."
@@ -3747,11 +3768,11 @@ msgstr ""
 "L'aMule es minimitzarà a la safata de sistema (icona), enlloc de a la barra "
 "de tasques (llista de programes)."
 
-#: src/muuli_wdr.cpp:1249
+#: src/muuli_wdr.cpp:1253
 msgid "Show notifications when finished downloading"
 msgstr "Mostra notificacions en finalitzar les baixades"
 
-#: src/muuli_wdr.cpp:1250
+#: src/muuli_wdr.cpp:1254
 msgid ""
 "Enabling this will make aMule to show notifications when finished "
 "downloading."
@@ -3759,19 +3780,19 @@ msgstr ""
 "Si s'habilita, l'aMule mostrarà notificacions quan hagin finalitzat les "
 "baixades."
 
-#: src/muuli_wdr.cpp:1255
+#: src/muuli_wdr.cpp:1259
 msgid "Tooltip delay time: "
 msgstr "Temps de retard de l'indicador de funció:"
 
-#: src/muuli_wdr.cpp:1262
+#: src/muuli_wdr.cpp:1266
 msgid "seconds"
 msgstr "segons"
 
-#: src/muuli_wdr.cpp:1266
+#: src/muuli_wdr.cpp:1270
 msgid "Browser Selection"
 msgstr "Selecció del navegador"
 
-#: src/muuli_wdr.cpp:1272
+#: src/muuli_wdr.cpp:1276
 msgid ""
 "Enter your browser name here. Leave this field empty to use the system "
 "default browser."
@@ -3779,80 +3800,80 @@ msgstr ""
 "Introdueix el nom del teu navegador. Deixa el camp buit per usar el "
 "navegador per defecte del sistema."
 
-#: src/muuli_wdr.cpp:1275 src/muuli_wdr.cpp:1292 src/muuli_wdr.cpp:1569
-#: src/muuli_wdr.cpp:1581 src/muuli_wdr.cpp:2502
+#: src/muuli_wdr.cpp:1279 src/muuli_wdr.cpp:1296 src/muuli_wdr.cpp:1573
+#: src/muuli_wdr.cpp:1585 src/muuli_wdr.cpp:2515
 #: src/utils/aLinkCreator/src/alcframe.cpp:136
 #: src/utils/wxCas/src/wxcasprefs.cpp:56 src/utils/wxCas/src/wxcasprefs.cpp:131
 msgid "Browse"
 msgstr "Explora"
 
-#: src/muuli_wdr.cpp:1279
+#: src/muuli_wdr.cpp:1283
 msgid "Open in new tab if possible"
 msgstr "Obre en una nova pestanya si és possible"
 
-#: src/muuli_wdr.cpp:1281
+#: src/muuli_wdr.cpp:1285
 msgid "Open the web page in a new tab instead of in a new window when possible"
 msgstr ""
 "Obre la pàgina web en una nova pestanya en comptes de obrir una nova "
 "finestra si és possible"
 
-#: src/muuli_wdr.cpp:1285
+#: src/muuli_wdr.cpp:1289
 msgid "Video Player"
 msgstr "Reproductor de vídeo"
 
-#: src/muuli_wdr.cpp:1312
+#: src/muuli_wdr.cpp:1316
 msgid "Bandwidth limits"
 msgstr "Límits d'ample de banda "
 
-#: src/muuli_wdr.cpp:1326
+#: src/muuli_wdr.cpp:1330
 msgid "Upload"
 msgstr "Pujada"
 
-#: src/muuli_wdr.cpp:1334
+#: src/muuli_wdr.cpp:1338
 msgid "Slot Allocation"
 msgstr "Per posició (slot)"
 
-#: src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1347
 msgid "Ports"
 msgstr "Ports "
 
-#: src/muuli_wdr.cpp:1349
+#: src/muuli_wdr.cpp:1353
 msgid "Standard TCP Port "
 msgstr "Port TCP per defecte:"
 
-#: src/muuli_wdr.cpp:1353
+#: src/muuli_wdr.cpp:1357
 msgid "This is the standard eD2k port and cannot be disabled."
 msgstr "Aquest és el port eD2k estàndard i no es pot inhabilitar."
 
-#: src/muuli_wdr.cpp:1356
+#: src/muuli_wdr.cpp:1360
 msgid "UDP port for server requests (TCP+3):"
 msgstr "Port UDP per sol·licituds del servidor (TCP+3):"
 
-#: src/muuli_wdr.cpp:1358
+#: src/muuli_wdr.cpp:1362
 msgid "4665"
 msgstr "4665"
 
-#: src/muuli_wdr.cpp:1361
+#: src/muuli_wdr.cpp:1365
 msgid "Extended UDP port (Kad / global search) "
 msgstr "Port UDP extès (Kad / cerca global) "
 
-#: src/muuli_wdr.cpp:1365
+#: src/muuli_wdr.cpp:1369
 msgid "This UDP port is used for extended eD2k requests and Kad network"
 msgstr "Aquest port UDP és utilitzat per sol·licituds eD2k i Kad exteses"
 
-#: src/muuli_wdr.cpp:1368
+#: src/muuli_wdr.cpp:1372
 msgid "Enable UPnP for router port forwarding"
 msgstr "Activa UPnP per redirecció de ports"
 
-#: src/muuli_wdr.cpp:1372
+#: src/muuli_wdr.cpp:1376
 msgid "UPnP TCP Port (Optional):"
 msgstr "UPnP Port TCP (Opcional):"
 
-#: src/muuli_wdr.cpp:1382
+#: src/muuli_wdr.cpp:1386
 msgid "Bind local address to IP (empty for any):"
 msgstr "Vincula l'adreça local a l'IP (buit per qualsevol):"
 
-#: src/muuli_wdr.cpp:1385
+#: src/muuli_wdr.cpp:1389
 msgid ""
 "Advanced users only: If you have multiple network interfaces, enter the "
 "address of the interface to which aMule should be bound."
@@ -3860,115 +3881,115 @@ msgstr ""
 "Només usuaris avançats: Si disposeu de multiples interfícies de xarxa, "
 "entreu l'adreça de la interfície a la que l'aMule hauria d'estar vinculada."
 
-#: src/muuli_wdr.cpp:1391
+#: src/muuli_wdr.cpp:1395
 msgid "Max sources per downloading file:"
 msgstr "Nombre màxim de fonts per descàrrega:"
 
-#: src/muuli_wdr.cpp:1395
+#: src/muuli_wdr.cpp:1399
 msgid "Max simultaneous connections:"
 msgstr "Nombre màxim de connexions simultànies:"
 
-#: src/muuli_wdr.cpp:1405
+#: src/muuli_wdr.cpp:1409
 msgid "Kademlia"
 msgstr "Kademlia"
 
-#: src/muuli_wdr.cpp:1408 src/muuli_wdr.cpp:2768
+#: src/muuli_wdr.cpp:1412 src/muuli_wdr.cpp:2781
 msgid "ED2K"
 msgstr "ED2K"
 
-#: src/muuli_wdr.cpp:1415
+#: src/muuli_wdr.cpp:1419
 msgid "Autoconnect on startup"
 msgstr "Autoconnecta a l'inici"
 
-#: src/muuli_wdr.cpp:1418
+#: src/muuli_wdr.cpp:1422
 msgid "Reconnect on loss"
 msgstr "Reconnecta en perdre la connexió"
 
-#: src/muuli_wdr.cpp:1440
+#: src/muuli_wdr.cpp:1444
 msgid "Remove dead server after"
 msgstr "Elimina els servidors morts després de"
 
-#: src/muuli_wdr.cpp:1444
+#: src/muuli_wdr.cpp:1448
 msgid "retries"
 msgstr "intents"
 
-#: src/muuli_wdr.cpp:1449
+#: src/muuli_wdr.cpp:1453
 msgid "Auto-update server list at startup"
 msgstr "Actualitza automàticament la llista de servidors a l'inici"
 
-#: src/muuli_wdr.cpp:1452
+#: src/muuli_wdr.cpp:1456
 msgid "List"
 msgstr "Llista"
 
-#: src/muuli_wdr.cpp:1455
+#: src/muuli_wdr.cpp:1459
 msgid "Update server list when connecting to a server"
 msgstr "Actualitza la llista de servidors quan es connecti amb un servidor"
 
-#: src/muuli_wdr.cpp:1458
+#: src/muuli_wdr.cpp:1462
 msgid "Update server list when a client connects"
 msgstr "Actualitza la llista de servidors quan es connecta un client"
 
-#: src/muuli_wdr.cpp:1461
+#: src/muuli_wdr.cpp:1465
 msgid "Use priority system"
 msgstr "Usa el sistema de prioritats"
 
-#: src/muuli_wdr.cpp:1465
+#: src/muuli_wdr.cpp:1469
 msgid "Use smart LowID check on connect"
 msgstr "Usa la comprovació intel·ligent d'ID Baixa en connectar"
 
-#: src/muuli_wdr.cpp:1469
+#: src/muuli_wdr.cpp:1473
 msgid "Safe connect"
 msgstr "Connexió segura"
 
-#: src/muuli_wdr.cpp:1473
+#: src/muuli_wdr.cpp:1477
 msgid "Autoconnect to servers in static list only"
 msgstr "Autoconnecta només a servidors de la llista estàtica"
 
-#: src/muuli_wdr.cpp:1476
+#: src/muuli_wdr.cpp:1480
 msgid "Set manually added servers to High Priority"
 msgstr "Estableix prioritat Alta per als servidors afegits manualment"
 
-#: src/muuli_wdr.cpp:1494
+#: src/muuli_wdr.cpp:1498
 msgid "Intelligent Corruption Handling (I.C.H.)"
 msgstr "Gestió d'Errors Inteligent (I.C.H.)"
 
-#: src/muuli_wdr.cpp:1497
+#: src/muuli_wdr.cpp:1501
 msgid "Enable"
 msgstr "Activa"
 
-#: src/muuli_wdr.cpp:1500
+#: src/muuli_wdr.cpp:1504
 msgid "Advanced I.C.H. trusts every hash (not recommended)"
 msgstr "I.C.H. avançat confia en totes les comprovacions (no recomanat)"
 
-#: src/muuli_wdr.cpp:1507
+#: src/muuli_wdr.cpp:1511
 msgid "Add files to download in pause mode"
 msgstr "Afegeix les noves baixades en mode pausat"
 
-#: src/muuli_wdr.cpp:1509
+#: src/muuli_wdr.cpp:1513
 msgid "Add files to download with auto priority"
 msgstr "Afegeix les noves baixades amb prioritat automàtica"
 
-#: src/muuli_wdr.cpp:1512
+#: src/muuli_wdr.cpp:1516
 msgid "Try to download first and last chunks first"
 msgstr "Intenta baixar abans les parts inicials i finals"
 
-#: src/muuli_wdr.cpp:1515
+#: src/muuli_wdr.cpp:1519
 msgid "Start next paused file when a file completes"
 msgstr "Inicia el següent fitxer pausat quan s'acabi una descàrrega"
 
-#: src/muuli_wdr.cpp:1518
+#: src/muuli_wdr.cpp:1522
 msgid "From the same category"
 msgstr "De la mateixa categoria"
 
-#: src/muuli_wdr.cpp:1520
+#: src/muuli_wdr.cpp:1524
 msgid "In alphabetic order"
 msgstr "En ordre alfabètic"
 
-#: src/muuli_wdr.cpp:1522
+#: src/muuli_wdr.cpp:1526
 msgid "Preallocate disk space for new files"
 msgstr "Preassigna l'espai al disc per als fitxers nous"
 
-#: src/muuli_wdr.cpp:1523
+#: src/muuli_wdr.cpp:1527
 msgid ""
 "For new files preallocates disk space for the whole file, thus reduces "
 "fragmentation"
@@ -3976,35 +3997,35 @@ msgstr ""
 "Per a fitxers nous reserva l'espai que ocuparà el fitxer complet. Açò "
 "redueix la fragmentació"
 
-#: src/muuli_wdr.cpp:1528
+#: src/muuli_wdr.cpp:1532
 msgid "Stop downloads when free disk space reaches "
 msgstr "Atura les descàrregues quan l'espai buit al disc arribi a "
 
-#: src/muuli_wdr.cpp:1529
+#: src/muuli_wdr.cpp:1533
 msgid "Select this if you want aMule to check your disk space"
 msgstr "Seleccioneu-ho si voleu que l'aMule comprovi l'espai del disc"
 
-#: src/muuli_wdr.cpp:1533
+#: src/muuli_wdr.cpp:1537
 msgid "Enter here the min disk space desired."
 msgstr "Poseu l'espai mínim de disc desitjat."
 
-#: src/muuli_wdr.cpp:1539
+#: src/muuli_wdr.cpp:1543
 msgid "Save 10 sources on rare files (< 20 sources)"
 msgstr "Recorda 10 fonts dels fitxers rars (amb < 20 fonts)"
 
-#: src/muuli_wdr.cpp:1543 src/Statistics.cpp:785
+#: src/muuli_wdr.cpp:1547 src/Statistics.cpp:785
 msgid "Uploads"
 msgstr "Pujades"
 
-#: src/muuli_wdr.cpp:1546
+#: src/muuli_wdr.cpp:1550
 msgid "Add new shared files with auto priority"
 msgstr "Afegeix els nous fitxer compartits amb prioritat automàtica"
 
-#: src/muuli_wdr.cpp:1563
+#: src/muuli_wdr.cpp:1567
 msgid "Destination folder for downloads"
 msgstr "Carpeta on desar les descàrregues"
 
-#: src/muuli_wdr.cpp:1567
+#: src/muuli_wdr.cpp:1571
 msgid ""
 "Completed downloads are stored here. All files in this folder are "
 "automatically shared with other peers.\n"
@@ -4012,268 +4033,268 @@ msgid ""
 "aMule-only sub-folder."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1570
+#: src/muuli_wdr.cpp:1574
 msgid ""
 "Pick the folder where completed downloads will be stored. All files in that "
 "folder will be shared with other peers."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1574
+#: src/muuli_wdr.cpp:1578
 msgid "(All files in this folder are shared with other peers)"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1576
+#: src/muuli_wdr.cpp:1580
 msgid "Folder for temporary download files"
 msgstr "Carpeta on desar les descàrregues temporals"
 
-#: src/muuli_wdr.cpp:1584
+#: src/muuli_wdr.cpp:1588
 msgid "Shared folders"
 msgstr "Carpetes compartides"
 
-#: src/muuli_wdr.cpp:1587
+#: src/muuli_wdr.cpp:1591
 msgid "(Right click on folder icon for recursive share)"
 msgstr "(Per a compartir recursivament feu clic dret sobre el directori)"
 
-#: src/muuli_wdr.cpp:1593
+#: src/muuli_wdr.cpp:1597
 msgid "Share hidden files"
 msgstr "Comparteix els fitxers ocults"
 
-#: src/muuli_wdr.cpp:1599
+#: src/muuli_wdr.cpp:1603
 msgid "Automatically rescan shared folders for changes"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1605
+#: src/muuli_wdr.cpp:1609
 msgid "Follow symbolic links in shared folders"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1624
+#: src/muuli_wdr.cpp:1628
 msgid "Graphs"
 msgstr "Gràfics"
 
-#: src/muuli_wdr.cpp:1627 src/muuli_wdr.cpp:1689
+#: src/muuli_wdr.cpp:1631 src/muuli_wdr.cpp:1693
 msgid "Update delay : 5 secs"
 msgstr "Actualitza cada: 5 segs"
 
-#: src/muuli_wdr.cpp:1631
+#: src/muuli_wdr.cpp:1635
 msgid "Time for average graph: 100 mins"
 msgstr "Temps per al gràfic de mitjana: 100 mins"
 
-#: src/muuli_wdr.cpp:1635
+#: src/muuli_wdr.cpp:1639
 msgid "Connections Graph Scale: 100 "
 msgstr "Escala del Gràfic de Connexions: 100 "
 
-#: src/muuli_wdr.cpp:1642
+#: src/muuli_wdr.cpp:1646
 msgid "Download graph scale:"
 msgstr "Escala del gràfic de descàrrega:"
 
-#: src/muuli_wdr.cpp:1650
+#: src/muuli_wdr.cpp:1654
 msgid "Upload graph scale:"
 msgstr "Escala del gràfic de pujada:"
 
-#: src/muuli_wdr.cpp:1660
+#: src/muuli_wdr.cpp:1664
 #, fuzzy
 msgid "Colors: "
 msgstr "Colors: "
 
-#: src/muuli_wdr.cpp:1664
+#: src/muuli_wdr.cpp:1668
 msgid "Background"
 msgstr "Fons"
 
-#: src/muuli_wdr.cpp:1665
+#: src/muuli_wdr.cpp:1669
 msgid "Grid"
 msgstr "Graella"
 
-#: src/muuli_wdr.cpp:1666
+#: src/muuli_wdr.cpp:1670
 msgid "Download current"
 msgstr "Baixada actual"
 
-#: src/muuli_wdr.cpp:1667
+#: src/muuli_wdr.cpp:1671
 msgid "Download running average"
 msgstr "Mitjana de baixada total"
 
-#: src/muuli_wdr.cpp:1668
+#: src/muuli_wdr.cpp:1672
 msgid "Download session average"
 msgstr "Mitjana de baixada de la sessió"
 
-#: src/muuli_wdr.cpp:1669
+#: src/muuli_wdr.cpp:1673
 msgid "Upload current"
 msgstr "Pujada actual"
 
-#: src/muuli_wdr.cpp:1670
+#: src/muuli_wdr.cpp:1674
 msgid "Upload running average"
 msgstr "Mitjana de pujada total"
 
-#: src/muuli_wdr.cpp:1671
+#: src/muuli_wdr.cpp:1675
 msgid "Upload session average"
 msgstr "Mitjana de pujada de la sessió"
 
-#: src/muuli_wdr.cpp:1672
+#: src/muuli_wdr.cpp:1676
 msgid "Active connections"
 msgstr "Connexions actives"
 
-#: src/muuli_wdr.cpp:1675
+#: src/muuli_wdr.cpp:1679
 #, fuzzy
 msgid "Systray Icon Speed Bar"
 msgstr "Barra de velocitat de la icona d'estat"
 
-#: src/muuli_wdr.cpp:1676
+#: src/muuli_wdr.cpp:1680
 msgid "Kad-nodes current"
 msgstr "Nodes-Kad actuals"
 
-#: src/muuli_wdr.cpp:1677
+#: src/muuli_wdr.cpp:1681
 msgid "Kad-nodes running"
 msgstr "Nodes-Kad funcionant"
 
-#: src/muuli_wdr.cpp:1678
+#: src/muuli_wdr.cpp:1682
 msgid "Kad-nodes session"
 msgstr "Nodes-Kad de la sessió"
 
-#: src/muuli_wdr.cpp:1682 src/muuli_wdr.cpp:2062
+#: src/muuli_wdr.cpp:1686 src/muuli_wdr.cpp:2075
 msgid "Select"
 msgstr "Selecciona"
 
-#: src/muuli_wdr.cpp:1686
+#: src/muuli_wdr.cpp:1690
 msgid "Tree"
 msgstr "Arbre"
 
-#: src/muuli_wdr.cpp:1696
+#: src/muuli_wdr.cpp:1700
 msgid "Number of Client Versions shown (0=unlimited)"
 msgstr "Nombre de versions de client a mostrar (0=il·limitat)"
 
-#: src/muuli_wdr.cpp:1721
+#: src/muuli_wdr.cpp:1725
 msgid "!!! WARNING !!!"
 msgstr "!!! AVÍS !!!"
 
-#: src/muuli_wdr.cpp:1733
+#: src/muuli_wdr.cpp:1737
 msgid "Max new connections / 5 secs"
 msgstr "Connexions noves màx. / 5 segs"
 
-#: src/muuli_wdr.cpp:1738
+#: src/muuli_wdr.cpp:1742
 msgid "File Buffer Size: 240000 bytes"
 msgstr "Mida del buffer de fitxer: 240000 bytes"
 
-#: src/muuli_wdr.cpp:1742
+#: src/muuli_wdr.cpp:1746
 msgid "Upload Queue Size: 5000 clients"
 msgstr "Mida de la cua de pujades: 5000 clients"
 
-#: src/muuli_wdr.cpp:1746
+#: src/muuli_wdr.cpp:1750
 msgid "Server connection refresh interval: Disable"
 msgstr "Interval de refresc de la connexió amb el servidor: Inhabilitat"
 
-#: src/muuli_wdr.cpp:1750
+#: src/muuli_wdr.cpp:1754
 msgid "Disable computer's timed standby mode"
 msgstr "Inhabilita el mode d'espera programat de l'ordinador"
 
-#: src/muuli_wdr.cpp:1769
+#: src/muuli_wdr.cpp:1773
 msgid "Skin to use: "
 msgstr "Aparença a usar: "
 
-#: src/muuli_wdr.cpp:1781
+#: src/muuli_wdr.cpp:1785
 #, fuzzy
 msgid "Colour scheme: "
 msgstr "Colors: "
 
-#: src/muuli_wdr.cpp:1788 src/utils/wxCas/src/wxcasframe.cpp:142
+#: src/muuli_wdr.cpp:1792 src/utils/wxCas/src/wxcasframe.cpp:142
 msgid "System"
 msgstr "Sistema"
 
-#: src/muuli_wdr.cpp:1789
+#: src/muuli_wdr.cpp:1793
 msgid "Light"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1790
+#: src/muuli_wdr.cpp:1794
 msgid "Dark"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1793
+#: src/muuli_wdr.cpp:1806
 msgid ""
 "Menus and some native controls keep the system colours; the lists, panels "
 "and graphs follow this setting."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1796
+#: src/muuli_wdr.cpp:1809
 msgid "Show \"Fast eD2k Links Handler\" in every window."
 msgstr "Mostra \"Gestor ràpid de links eD2k\" en totes les finestres."
 
-#: src/muuli_wdr.cpp:1799
+#: src/muuli_wdr.cpp:1812
 msgid "Show extended info on categories tabs"
 msgstr "Mostra informació estesa a les pestanyes de les categories"
 
-#: src/muuli_wdr.cpp:1802
+#: src/muuli_wdr.cpp:1815
 msgid "Show application version on title"
 msgstr "Mostra la versió de l'aplicació al títol"
 
-#: src/muuli_wdr.cpp:1804
+#: src/muuli_wdr.cpp:1817
 msgid "Show transfer rates on title"
 msgstr "Mostra les velocitats de transferència al títol"
 
-#: src/muuli_wdr.cpp:1806
+#: src/muuli_wdr.cpp:1819
 msgid "Before application name"
 msgstr "Abans del nom de l'aplicació"
 
-#: src/muuli_wdr.cpp:1808
+#: src/muuli_wdr.cpp:1821
 msgid "After application name"
 msgstr "Després del nom de l'aplicació"
 
-#: src/muuli_wdr.cpp:1811
+#: src/muuli_wdr.cpp:1824
 msgid "Show overhead bandwidth"
 msgstr "Mostra ample de banda sobrecarregat"
 
-#: src/muuli_wdr.cpp:1815
+#: src/muuli_wdr.cpp:1828
 msgid "Vertical toolbar orientation"
 msgstr "Orientació vertical de la barra d'eines"
 
-#: src/muuli_wdr.cpp:1822
+#: src/muuli_wdr.cpp:1835
 #, fuzzy
 msgid "Show a flag for clients"
 msgstr "Mostra les banderes dels països per als clients"
 
-#: src/muuli_wdr.cpp:1823
+#: src/muuli_wdr.cpp:1836
 msgid ""
 "Every peer flies the same colours. There is no country lookup in this build."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1825
+#: src/muuli_wdr.cpp:1838
 msgid "Download Queue Files"
 msgstr "Cua de descàrregues"
 
-#: src/muuli_wdr.cpp:1828
+#: src/muuli_wdr.cpp:1841
 msgid "Show progress percentage"
 msgstr "Mostra el percentatge de descàrrega"
 
-#: src/muuli_wdr.cpp:1834
+#: src/muuli_wdr.cpp:1847
 msgid "Show progress bar"
 msgstr "Mostra barra de descàrrega"
 
-#: src/muuli_wdr.cpp:1837
+#: src/muuli_wdr.cpp:1850
 msgid "Flat"
 msgstr "Plana"
 
-#: src/muuli_wdr.cpp:1841
+#: src/muuli_wdr.cpp:1854
 msgid "Round"
 msgstr "Arrodonida"
 
-#: src/muuli_wdr.cpp:1844
+#: src/muuli_wdr.cpp:1857
 msgid "Auto-sort files (high CPU)"
 msgstr "Auto ordena els fitxers (Alta CPU)"
 
-#: src/muuli_wdr.cpp:1846
+#: src/muuli_wdr.cpp:1859
 msgid "aMule will sort the columns in your download list automatically"
 msgstr "L'aMule ordenarà automàticament les columnes de la llista de baixades"
 
-#: src/muuli_wdr.cpp:1863
+#: src/muuli_wdr.cpp:1876
 msgid "External Connection Parameters"
 msgstr "Paràmetres de la connexió externa "
 
-#: src/muuli_wdr.cpp:1866
+#: src/muuli_wdr.cpp:1879
 msgid "Accept external connections"
 msgstr "Accepta connexions externes"
 
-#: src/muuli_wdr.cpp:1873
+#: src/muuli_wdr.cpp:1886
 msgid "IP of the listening interface:"
 msgstr "IP de la interfície que rep connexions:"
 
-#: src/muuli_wdr.cpp:1876
+#: src/muuli_wdr.cpp:1889
 msgid ""
 "Enter here a valid ip in the a.b.c.d format for the listening EC interface. "
 "An empty field or 0.0.0.0 will mean any interface."
@@ -4281,117 +4302,117 @@ msgstr ""
 "Introduïu una IP vàlida amb format a.b.c.d per a la interfície EC que "
 "escolta. Un camp buit o 0.0.0.0 significarà qualsevol interfície."
 
-#: src/muuli_wdr.cpp:1882 src/muuli_wdr.cpp:1928
+#: src/muuli_wdr.cpp:1895 src/muuli_wdr.cpp:1941
 msgid "TCP port:"
 msgstr "Port TCP:"
 
-#: src/muuli_wdr.cpp:1888
+#: src/muuli_wdr.cpp:1901
 msgid "Enable UPnP port forwarding on the EC port"
 msgstr "Activa l'encaminament UPnP al port de connexions externes"
 
-#: src/muuli_wdr.cpp:1892 src/muuli_wdr.cpp:2640
+#: src/muuli_wdr.cpp:1905 src/muuli_wdr.cpp:2653
 #: src/utils/wxCas/src/wxcasprefs.cpp:188
 msgid "Password"
 msgstr "Contrasenya"
 
-#: src/muuli_wdr.cpp:1898
+#: src/muuli_wdr.cpp:1911
 msgid "Web server parameters"
 msgstr "Paràmetres del servidor web "
 
-#: src/muuli_wdr.cpp:1901
+#: src/muuli_wdr.cpp:1914
 msgid "Run webserver on startup"
 msgstr "Executa el servidor web a l'inici"
 
-#: src/muuli_wdr.cpp:1907
+#: src/muuli_wdr.cpp:1920
 msgid "Web template"
 msgstr "Plantilla web"
 
-#: src/muuli_wdr.cpp:1912
+#: src/muuli_wdr.cpp:1925
 msgid "Full rights password"
 msgstr "Contrasenya de l'administrador:"
 
-#: src/muuli_wdr.cpp:1916
+#: src/muuli_wdr.cpp:1929
 msgid "Enable Low rights User"
 msgstr "Habilita l'usuari convidat"
 
-#: src/muuli_wdr.cpp:1921
+#: src/muuli_wdr.cpp:1934
 msgid "Low rights password"
 msgstr "Contrasenya del convidat:"
 
-#: src/muuli_wdr.cpp:1935
+#: src/muuli_wdr.cpp:1948
 msgid "Enable UPnP port forwarding of the web server port"
 msgstr "Activa redirecció de ports UPnP en el port del servidor web"
 
-#: src/muuli_wdr.cpp:1940
+#: src/muuli_wdr.cpp:1953
 msgid "Web server UPnP TCP port (Optional)"
 msgstr "Port TCP del servidor web (Opcional):"
 
-#: src/muuli_wdr.cpp:1948
+#: src/muuli_wdr.cpp:1961
 msgid "Page Refresh Time (in secs)"
 msgstr "Temps de refresc de la pàgina (en segons):"
 
-#: src/muuli_wdr.cpp:1955
+#: src/muuli_wdr.cpp:1968
 msgid "Enable Gzip compression"
 msgstr "Habilita la compressió Gzip"
 
-#: src/muuli_wdr.cpp:1986 src/muuli_wdr.cpp:2069 src/ServerWnd.cpp:232
+#: src/muuli_wdr.cpp:1999 src/muuli_wdr.cpp:2082 src/ServerWnd.cpp:232
 #: src/ServerWnd.cpp:237
 msgid "OK"
 msgstr "OK"
 
-#: src/muuli_wdr.cpp:1988
+#: src/muuli_wdr.cpp:2001
 msgid "Click here to apply any changes made to the preferences."
 msgstr "Feu clic per a aplicar qualsevol canvi fet a les preferències."
 
-#: src/muuli_wdr.cpp:1991
+#: src/muuli_wdr.cpp:2004
 msgid "Reset any changes made to the preferences."
 msgstr "Reinicia qualsevol canvi fet a les preferències."
 
-#: src/muuli_wdr.cpp:2013
+#: src/muuli_wdr.cpp:2026
 msgid "Title :"
 msgstr "Títol:"
 
-#: src/muuli_wdr.cpp:2020
+#: src/muuli_wdr.cpp:2033
 msgid "Comment :"
 msgstr "Comentari:"
 
-#: src/muuli_wdr.cpp:2027
+#: src/muuli_wdr.cpp:2040
 msgid "Incoming Dir :"
 msgstr "Dir. d'entrada:"
 
-#: src/muuli_wdr.cpp:2036
+#: src/muuli_wdr.cpp:2049
 msgid "Change priority for new assigned files :"
 msgstr "Canvia la prioritat per als nous fitxers assignats:"
 
-#: src/muuli_wdr.cpp:2040
+#: src/muuli_wdr.cpp:2053
 msgid "Don't change"
 msgstr "No canviar"
 
-#: src/muuli_wdr.cpp:2052
+#: src/muuli_wdr.cpp:2065
 msgid "Select color for this Category (currently selected) :"
 msgstr "Seleccioneu un color per a la Categoria (actualment seleccionat):"
 
-#: src/muuli_wdr.cpp:2117 src/muuli_wdr.cpp:2139
+#: src/muuli_wdr.cpp:2130 src/muuli_wdr.cpp:2152
 #: src/utils/wxCas/src/wxcasframe.cpp:133
 #: src/utils/wxCas/src/wxcasframe.cpp:137
 msgid "Reset"
 msgstr "Reinicia"
 
-#: src/muuli_wdr.cpp:2118 src/muuli_wdr.cpp:2140
+#: src/muuli_wdr.cpp:2131 src/muuli_wdr.cpp:2153
 msgid "Click this button to reset the log."
 msgstr "Feu clic per a reiniciar el registre."
 
-#: src/muuli_wdr.cpp:2160
+#: src/muuli_wdr.cpp:2173
 msgid "Click on this button to update the servers list from URL ..."
 msgstr ""
 "Feu clic en aquest botó per a actualitzar la llista de servidors des d'una "
 "URL ... "
 
-#: src/muuli_wdr.cpp:2164
+#: src/muuli_wdr.cpp:2177
 msgid "Server list"
 msgstr "Llista de servidors"
 
-#: src/muuli_wdr.cpp:2168
+#: src/muuli_wdr.cpp:2181
 msgid ""
 "Enter the url to a server.met file here and press the button to the left to "
 "update the list of known servers."
@@ -4399,58 +4420,58 @@ msgstr ""
 "Introduïu l'adreça d'un fitxer server.met i premeu el botó de l'esquerra per "
 "a actualitzar la llista de servidors coneguts."
 
-#: src/muuli_wdr.cpp:2173
+#: src/muuli_wdr.cpp:2186
 msgid "Add server manually: Name"
 msgstr "Afegeix un servidor manualment: Nom"
 
-#: src/muuli_wdr.cpp:2176
+#: src/muuli_wdr.cpp:2189
 msgid "Enter the name of the new server here"
 msgstr "Introduïu el nom del nou servidor"
 
-#: src/muuli_wdr.cpp:2178 src/ServerWnd.cpp:188
+#: src/muuli_wdr.cpp:2191 src/ServerWnd.cpp:188
 msgid "IP:Port"
 msgstr "IP:Port"
 
-#: src/muuli_wdr.cpp:2181
+#: src/muuli_wdr.cpp:2194
 msgid "Enter the IP of the server here, using the x.x.x.x format."
 msgstr "Introduïu la IP del servidor, fent servir el format x.x.x.x."
 
-#: src/muuli_wdr.cpp:2187
+#: src/muuli_wdr.cpp:2200
 msgid "Enter the port of the server here."
 msgstr "Introduïu el port del servidor."
 
-#: src/muuli_wdr.cpp:2190
+#: src/muuli_wdr.cpp:2203
 msgid "Add manually a server (fill fields to the left before) ..."
 msgstr ""
 "Afegeix un servidor manualment (abans omple els camps de l'esquerra) ..."
 
-#: src/muuli_wdr.cpp:2219
+#: src/muuli_wdr.cpp:2232
 msgid "aMule Log"
 msgstr "Registre de l'aMule"
 
-#: src/muuli_wdr.cpp:2223
+#: src/muuli_wdr.cpp:2236
 msgid "Server Info"
 msgstr "Informació del servidor"
 
-#: src/muuli_wdr.cpp:2227
+#: src/muuli_wdr.cpp:2240
 msgid "ED2K Info"
 msgstr "Info. ED2K"
 
-#: src/muuli_wdr.cpp:2231
+#: src/muuli_wdr.cpp:2244
 msgid "Kad Info"
 msgstr "Info. Kad"
 
-#: src/muuli_wdr.cpp:2259
+#: src/muuli_wdr.cpp:2272
 msgid "Click on this button to update the nodes list from URL ..."
 msgstr ""
 "Feu clic en aquest botó per a actualitzar la llista de nodes des d'una "
 "URL ..."
 
-#: src/muuli_wdr.cpp:2263
+#: src/muuli_wdr.cpp:2276
 msgid "Nodes (0)"
 msgstr "Nodes (0)"
 
-#: src/muuli_wdr.cpp:2267
+#: src/muuli_wdr.cpp:2280
 msgid ""
 "Enter the url to a nodes.dat file here and press the button to the left to "
 "update the list of known nodes."
@@ -4458,39 +4479,39 @@ msgstr ""
 "Introduïu la URL d'un fitxer nodes.dat i premeu el botó de l'esquerra per a "
 "actualitzar la llista de nodes coneguts."
 
-#: src/muuli_wdr.cpp:2270
+#: src/muuli_wdr.cpp:2283
 msgid "Nodes stats"
 msgstr "Estadístiques de nodes"
 
-#: src/muuli_wdr.cpp:2310
+#: src/muuli_wdr.cpp:2323
 msgid "Bootstrap"
 msgstr "Arrancada"
 
-#: src/muuli_wdr.cpp:2313
+#: src/muuli_wdr.cpp:2326
 msgid "New node"
 msgstr "Nou node"
 
-#: src/muuli_wdr.cpp:2318
+#: src/muuli_wdr.cpp:2331
 msgid "IP:"
 msgstr "IP:"
 
-#: src/muuli_wdr.cpp:2338
+#: src/muuli_wdr.cpp:2351
 msgid "Port:"
 msgstr "Port:"
 
-#: src/muuli_wdr.cpp:2349
+#: src/muuli_wdr.cpp:2362
 msgid "Bootstrap from known clients"
 msgstr "Inicia des dels clients coneguts"
 
-#: src/muuli_wdr.cpp:2352
+#: src/muuli_wdr.cpp:2365
 msgid "Disconnect Kad"
 msgstr "Desconnecta Kad"
 
-#: src/muuli_wdr.cpp:2386
+#: src/muuli_wdr.cpp:2399
 msgid "Use Secure User Identification"
 msgstr "Usa la Identificació Segura d'Usuari"
 
-#: src/muuli_wdr.cpp:2388
+#: src/muuli_wdr.cpp:2401
 msgid ""
 "It is recommended to enable this option. You will not receive credits if SUI "
 "is not enabled."
@@ -4498,15 +4519,15 @@ msgstr ""
 "Es recomana activar aquesta opció. No rebreu crèdits (punts) si la "
 "Identificació Segura d'Usuari no és habilitada."
 
-#: src/muuli_wdr.cpp:2390
+#: src/muuli_wdr.cpp:2403
 msgid "Protocol Obfuscation"
 msgstr "Ofuscació de protocol"
 
-#: src/muuli_wdr.cpp:2393
+#: src/muuli_wdr.cpp:2406
 msgid "Support Protocol Obfuscation"
 msgstr "Suport per a l'ofuscació de protocol"
 
-#: src/muuli_wdr.cpp:2395
+#: src/muuli_wdr.cpp:2408
 msgid ""
 "This option enabled Protocol Obfuscation, and makes aMule accept obfuscated "
 "connections from other clients."
@@ -4514,11 +4535,11 @@ msgstr ""
 "Habilita l'ofuscació de protocol, i permet a l'aMule acceptar connexions "
 "ofuscades d'altres clients."
 
-#: src/muuli_wdr.cpp:2397
+#: src/muuli_wdr.cpp:2410
 msgid "Use obfuscation for outgoing connections"
 msgstr "Usa l'ofuscació per a les connexions sortints"
 
-#: src/muuli_wdr.cpp:2399
+#: src/muuli_wdr.cpp:2412
 msgid ""
 "This option makes aMule use Protocol Obfuscation when connecting other "
 "clients/servers."
@@ -4526,11 +4547,11 @@ msgstr ""
 "L'aMule usarà l'ofuscació de protocol en connectar amb altres clients/"
 "servidors."
 
-#: src/muuli_wdr.cpp:2401
+#: src/muuli_wdr.cpp:2414
 msgid "Accept only obfuscated connections"
 msgstr "Accepta únicament les connexions ofuscades"
 
-#: src/muuli_wdr.cpp:2402
+#: src/muuli_wdr.cpp:2415
 msgid ""
 "This option makes aMule only accept obfuscated connections. You will have "
 "less sources, but all your traffic will be obfuscated"
@@ -4538,82 +4559,82 @@ msgstr ""
 "L'aMule només acceptarà les connexions ofuscades. Tindreu menys fonts, però "
 "tot el tràfic serà ofuscat"
 
-#: src/muuli_wdr.cpp:2407
+#: src/muuli_wdr.cpp:2420
 msgid "Everybody"
 msgstr "Tothom"
 
-#: src/muuli_wdr.cpp:2409
+#: src/muuli_wdr.cpp:2422
 msgid "No one"
 msgstr "Ningú"
 
-#: src/muuli_wdr.cpp:2411
+#: src/muuli_wdr.cpp:2424
 msgid "Who can see my shared files:"
 msgstr "Qui pot veure els meus fitxers compartits:"
 
-#: src/muuli_wdr.cpp:2412
+#: src/muuli_wdr.cpp:2425
 msgid "Select who can request to view a list of your shared files."
 msgstr "Selecciona qui pot veure la llista de fitxers compartits."
 
-#: src/muuli_wdr.cpp:2414
+#: src/muuli_wdr.cpp:2427
 msgid "IP-Filtering"
 msgstr "Filtratge IP"
 
-#: src/muuli_wdr.cpp:2421
+#: src/muuli_wdr.cpp:2434
 msgid "Filter clients"
 msgstr "Filtra els clients"
 
-#: src/muuli_wdr.cpp:2423
+#: src/muuli_wdr.cpp:2436
 msgid ""
 "Enable filtering of the client IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "Habilita el filtratge de les IP de clients especificades al fitxer ~/.aMule/"
 "ipfilter.dat."
 
-#: src/muuli_wdr.cpp:2425
+#: src/muuli_wdr.cpp:2438
 msgid "Filter servers"
 msgstr "Filtra els servidors"
 
-#: src/muuli_wdr.cpp:2427
+#: src/muuli_wdr.cpp:2440
 msgid ""
 "Enable filtering of the server IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "Habilita el filtratge de les IP de servidors especificades al fitxer "
 "~/.aMule/ipfilter.dat."
 
-#: src/muuli_wdr.cpp:2431
+#: src/muuli_wdr.cpp:2444
 msgid "Reload List"
 msgstr "Recarrega la llista"
 
-#: src/muuli_wdr.cpp:2432
+#: src/muuli_wdr.cpp:2445
 msgid "Reload the list of IPs to filter from the file ~/.aMule/ipfilter.dat"
 msgstr ""
 "Recarrega la llista d'IPs a filtrar des del fitxer ~/.aMule/ipfilter.dat"
 
-#: src/muuli_wdr.cpp:2438
+#: src/muuli_wdr.cpp:2451
 msgid "URL:"
 msgstr "Adreça:"
 
-#: src/muuli_wdr.cpp:2442
+#: src/muuli_wdr.cpp:2455
 msgid "Update now"
 msgstr "Actualitza ara"
 
-#: src/muuli_wdr.cpp:2445
+#: src/muuli_wdr.cpp:2458
 msgid "Auto-update ipfilter at startup"
 msgstr "Actualitza automàticament a l'inici"
 
-#: src/muuli_wdr.cpp:2449
+#: src/muuli_wdr.cpp:2462
 msgid "Filtering Level:"
 msgstr "Nivell de filtratge:"
 
-#: src/muuli_wdr.cpp:2455
+#: src/muuli_wdr.cpp:2468
 msgid "Always filter LAN IPs"
 msgstr "Filtra sempre les IP LAN"
 
-#: src/muuli_wdr.cpp:2458
+#: src/muuli_wdr.cpp:2471
 msgid "Paranoid handling of non-matching IPs"
 msgstr "Gestió paranoica de les IP no corresponents"
 
-#: src/muuli_wdr.cpp:2460
+#: src/muuli_wdr.cpp:2473
 msgid ""
 "Rejects packet if the client ip is different from the ip where the packet is "
 "received from. Use with caution."
@@ -4621,11 +4642,11 @@ msgstr ""
 "Rebutja el paquet si l'IP del client és diferent de l'IP on es rep el "
 "paquet. Useu amb prudència."
 
-#: src/muuli_wdr.cpp:2462
+#: src/muuli_wdr.cpp:2475
 msgid "Use system-wide ipfilter.dat if available"
 msgstr "Usa l'ipfilter.dat del sistema si està disponible"
 
-#: src/muuli_wdr.cpp:2463
+#: src/muuli_wdr.cpp:2476
 #, fuzzy
 msgid ""
 "If there's no local ipfilter.dat found, allow usage of a system-wide "
@@ -4634,11 +4655,11 @@ msgstr ""
 "Si no es troba l'ipfilter.dat local, permet l'ús del fitxer ipfilter del "
 "sistema."
 
-#: src/muuli_wdr.cpp:2480
+#: src/muuli_wdr.cpp:2493
 msgid "Enable Online-Signature"
 msgstr "Habilita la signatura en línia"
 
-#: src/muuli_wdr.cpp:2482
+#: src/muuli_wdr.cpp:2495
 msgid ""
 "Enables the writing of the OS file, which can be used by external apps to "
 "create signatures and the like."
@@ -4646,219 +4667,219 @@ msgstr ""
 "Habilita l'escriptura del fitxer de signatura, que altres aplicacions "
 "externes poden usar per a crear signatures i similars."
 
-#: src/muuli_wdr.cpp:2486
+#: src/muuli_wdr.cpp:2499
 msgid "Update Frequency (Secs):"
 msgstr "Freqüència d'actualització (segs):"
 
-#: src/muuli_wdr.cpp:2489
+#: src/muuli_wdr.cpp:2502
 msgid "Change the frequency (in seconds) of Online Signature updates."
 msgstr ""
 "Canvia la freqüència d'actualització (en segons) de la signatura en línia."
 
-#: src/muuli_wdr.cpp:2497
+#: src/muuli_wdr.cpp:2510
 msgid "Save online signature file in: "
 msgstr "Desa el fitxer de signatura en línia a: "
 
-#: src/muuli_wdr.cpp:2503
+#: src/muuli_wdr.cpp:2516
 msgid ""
 "Click here to select the directory containing the the Online Signature files."
 msgstr ""
 "Feu clic per a seleccionar el directori que conté els fitxers de signatura "
 "en línia."
 
-#: src/muuli_wdr.cpp:2523
+#: src/muuli_wdr.cpp:2536
 msgid "Filter incoming messages (except current chat):"
 msgstr "Filtra els missatges entrants (excepte el xat actual):"
 
-#: src/muuli_wdr.cpp:2525
+#: src/muuli_wdr.cpp:2538
 msgid "Filter all messages"
 msgstr "Filtra tots els missatges"
 
-#: src/muuli_wdr.cpp:2527
+#: src/muuli_wdr.cpp:2540
 msgid "Filter messages from people not on your friend list"
 msgstr "Filtra els missatges de la gent que no és a la llista d'amics"
 
-#: src/muuli_wdr.cpp:2529
+#: src/muuli_wdr.cpp:2542
 msgid "Filter messages from unknown clients"
 msgstr "Filtra els missatges dels clients desconeguts"
 
-#: src/muuli_wdr.cpp:2531
+#: src/muuli_wdr.cpp:2544
 msgid "Filter messages containing (use ',' as separator):"
 msgstr "Filtra els missatges que continguin (useu ',' per a separar):"
 
-#: src/muuli_wdr.cpp:2534 src/muuli_wdr.cpp:2545
+#: src/muuli_wdr.cpp:2547 src/muuli_wdr.cpp:2558
 msgid "add here the words amule should filter and block messages including it"
 msgstr ""
 "Els missatges que continguin aquestes paraules seran filtrats i bloquejats "
 "per l'aMule"
 
-#: src/muuli_wdr.cpp:2536
+#: src/muuli_wdr.cpp:2549
 msgid "Show received messages in the log"
 msgstr "Mostra els missatges rebuts en el registre"
 
-#: src/muuli_wdr.cpp:2539
+#: src/muuli_wdr.cpp:2552
 msgid "Comments"
 msgstr "Comentaris"
 
-#: src/muuli_wdr.cpp:2542
+#: src/muuli_wdr.cpp:2555
 msgid "Filter comments containing (use ',' as separator):"
 msgstr "Filtra els comentaris que continguin (useu ',' per a separar):"
 
-#: src/muuli_wdr.cpp:2565
+#: src/muuli_wdr.cpp:2578
 msgid "Enable authentication"
 msgstr "Habilita l'autenticació"
 
-#: src/muuli_wdr.cpp:2566
+#: src/muuli_wdr.cpp:2579
 msgid "Enable/disable username/password authentication"
 msgstr "Habilita/inhabilita l'autenticació amb usuari/contrasenya"
 
-#: src/muuli_wdr.cpp:2569
+#: src/muuli_wdr.cpp:2582
 msgid "Username: "
 msgstr "Nom d'usuari:"
 
-#: src/muuli_wdr.cpp:2572
+#: src/muuli_wdr.cpp:2585
 msgid "The username to use to connect to the proxy"
 msgstr "El nom d'usuari per a connectar al servidor intermediari"
 
-#: src/muuli_wdr.cpp:2574
+#: src/muuli_wdr.cpp:2587
 msgid "Password:"
 msgstr "Contrasenya:"
 
-#: src/muuli_wdr.cpp:2577
+#: src/muuli_wdr.cpp:2590
 msgid "The password to use to connect to the proxy"
 msgstr "La contrasenya per a connectar al servidor intermediari"
 
-#: src/muuli_wdr.cpp:2579
+#: src/muuli_wdr.cpp:2592
 msgid "Enable Proxy"
 msgstr "Habilita el servidor intermediari"
 
-#: src/muuli_wdr.cpp:2580
+#: src/muuli_wdr.cpp:2593
 msgid "Enable/disable proxy support"
 msgstr "Habilita/inhabilita el suport per a servidor intermediari"
 
-#: src/muuli_wdr.cpp:2583
+#: src/muuli_wdr.cpp:2596
 msgid "Proxy type:"
 msgstr "Tipus de servidor:"
 
-#: src/muuli_wdr.cpp:2594
+#: src/muuli_wdr.cpp:2607
 msgid "Proxy host:"
 msgstr "Servidor intermediari:"
 
-#: src/muuli_wdr.cpp:2597
+#: src/muuli_wdr.cpp:2610
 msgid "The proxy host name"
 msgstr "El nom del servidor intermediari"
 
-#: src/muuli_wdr.cpp:2599
+#: src/muuli_wdr.cpp:2612
 msgid "Proxy port:"
 msgstr "Port del servidor:"
 
-#: src/muuli_wdr.cpp:2602
+#: src/muuli_wdr.cpp:2615
 msgid "The proxy port"
 msgstr "El port del servidor intermediari"
 
-#: src/muuli_wdr.cpp:2621
+#: src/muuli_wdr.cpp:2634
 msgid "Connect to:"
 msgstr "Connecta a:"
 
-#: src/muuli_wdr.cpp:2630
+#: src/muuli_wdr.cpp:2643
 msgid "Login to remote amule"
 msgstr "Entra a l'aMule remot"
 
-#: src/muuli_wdr.cpp:2635
+#: src/muuli_wdr.cpp:2648
 msgid "User name"
 msgstr "Nom d'usuari"
 
-#: src/muuli_wdr.cpp:2646
+#: src/muuli_wdr.cpp:2659
 msgid "Remember those settings"
 msgstr "Recorda la configuració"
 
-#: src/muuli_wdr.cpp:2649
+#: src/muuli_wdr.cpp:2662
 #, fuzzy
 msgid "Force ZLIB compression"
 msgstr "Usa la compressió gzip"
 
-#: src/muuli_wdr.cpp:2673
+#: src/muuli_wdr.cpp:2686
 msgid "Enable Verbose Debug-Logging."
 msgstr "Habilita la depuració-registre detallats."
 
-#: src/muuli_wdr.cpp:2675
+#: src/muuli_wdr.cpp:2688
 msgid "Only to Logfile"
 msgstr "Només al fitxer de registre"
 
-#: src/muuli_wdr.cpp:2677
+#: src/muuli_wdr.cpp:2690
 msgid "Message Categories:"
 msgstr "Categories de missatge:"
 
-#: src/muuli_wdr.cpp:2701 src/PartFileConvertDlg.cpp:155
+#: src/muuli_wdr.cpp:2714 src/PartFileConvertDlg.cpp:155
 msgid "Waiting..."
 msgstr "Esperant..."
 
-#: src/muuli_wdr.cpp:2721
+#: src/muuli_wdr.cpp:2734
 msgid "Add imports"
 msgstr "Afegeix"
 
-#: src/muuli_wdr.cpp:2724
+#: src/muuli_wdr.cpp:2737
 msgid "Retry selected"
 msgstr "Reintenta"
 
-#: src/muuli_wdr.cpp:2726
+#: src/muuli_wdr.cpp:2739
 msgid "Remove selected"
 msgstr "Esborra"
 
-#: src/muuli_wdr.cpp:2789
+#: src/muuli_wdr.cpp:2802
 msgid "Event Types"
 msgstr "Tipus d'esdeveniments"
 
-#: src/muuli_wdr.cpp:2808
+#: src/muuli_wdr.cpp:2821
 msgid "Statistics and queued clients for selected file(s) : Session / All time"
 msgstr ""
 "Estadístiques i clients en cua per als fitxers seleccionats: Sessió / Total"
 
-#: src/muuli_wdr.cpp:2832
+#: src/muuli_wdr.cpp:2845
 msgid "Active Uploads"
 msgstr "Pujades actives"
 
-#: src/muuli_wdr.cpp:2846
+#: src/muuli_wdr.cpp:2859
 msgid "Percent of total files"
 msgstr "Percentatge del total de fitxers"
 
-#: src/muuli_wdr.cpp:2885
+#: src/muuli_wdr.cpp:2898
 msgid "All files"
 msgstr "Tots els fitxers"
 
-#: src/muuli_wdr.cpp:2886
+#: src/muuli_wdr.cpp:2899
 msgid "Selected files"
 msgstr "Fitxers seleccionats"
 
-#: src/muuli_wdr.cpp:2887
+#: src/muuli_wdr.cpp:2900
 msgid "Active uploads only"
 msgstr "Només pujades actives"
 
-#: src/muuli_wdr.cpp:2889
+#: src/muuli_wdr.cpp:2902
 msgid "Show Clients for"
 msgstr "Mostra els clients per"
 
-#: src/muuli_wdr.cpp:2891
+#: src/muuli_wdr.cpp:2904
 msgid "Reload:"
 msgstr "Recarrega:"
 
-#: src/muuli_wdr.cpp:2895
+#: src/muuli_wdr.cpp:2908
 msgid "Reload your shared files"
 msgstr "Recarrega els compartits"
 
-#: src/muuli_wdr.cpp:2957
+#: src/muuli_wdr.cpp:2970
 msgid "Send"
 msgstr "Envia"
 
-#: src/muuli_wdr.cpp:2958
+#: src/muuli_wdr.cpp:2971
 msgid "Sends the specified message."
 msgstr "Envia el missatge especificat."
 
-#: src/muuli_wdr.cpp:2962
+#: src/muuli_wdr.cpp:2975
 msgid "Close this chat-session."
 msgstr "Tanca aquesta sessió de xat."
 
-#: src/muuli_wdr.cpp:2985
+#: src/muuli_wdr.cpp:2998
 msgid "Connect to any server and/or Kad"
 msgstr "Connecta amb qualsevol servidor i/o Kad"
 
@@ -4867,95 +4888,95 @@ msgstr "Connecta amb qualsevol servidor i/o Kad"
 msgid "Disabled [%s]"
 msgstr "Inhabilitat [%s]"
 
-#: src/OtherFunctions.cpp:61
+#: src/OtherFunctions.cpp:62
 msgid "byte"
 msgid_plural "bytes"
 msgstr[0] "byte"
 msgstr[1] "bytes"
 
-#: src/OtherFunctions.cpp:63
+#: src/OtherFunctions.cpp:64
 msgid "kB"
 msgstr "kB"
 
-#: src/OtherFunctions.cpp:69
+#: src/OtherFunctions.cpp:70
 msgid "TB"
 msgstr "TB"
 
-#: src/OtherFunctions.cpp:79
+#: src/OtherFunctions.cpp:80
 msgid "k"
 msgstr "k"
 
-#: src/OtherFunctions.cpp:81
+#: src/OtherFunctions.cpp:82
 msgid "M"
 msgstr "M"
 
-#: src/OtherFunctions.cpp:83
+#: src/OtherFunctions.cpp:84
 msgid "G"
 msgstr "G"
 
-#: src/OtherFunctions.cpp:85
+#: src/OtherFunctions.cpp:86
 msgid "T"
 msgstr "T"
 
-#: src/OtherFunctions.cpp:92
+#: src/OtherFunctions.cpp:93
 msgid "byte/sec"
 msgid_plural "bytes/sec"
 msgstr[0] "byte/seg"
 msgstr[1] "bytes/seg"
 
-#: src/OtherFunctions.cpp:96
+#: src/OtherFunctions.cpp:97
 msgid "MB/s"
 msgstr "MB/s"
 
-#: src/OtherFunctions.cpp:105 src/OtherFunctions.cpp:108
+#: src/OtherFunctions.cpp:106 src/OtherFunctions.cpp:109
 msgid "secs"
 msgstr "segs"
 
-#: src/OtherFunctions.cpp:112
+#: src/OtherFunctions.cpp:113
 msgid "mins"
 msgstr "mins"
 
-#: src/OtherFunctions.cpp:115 src/OtherFunctions.cpp:119
+#: src/OtherFunctions.cpp:116 src/OtherFunctions.cpp:120
 msgid "hours"
 msgstr "hores"
 
-#: src/OtherFunctions.cpp:118
+#: src/OtherFunctions.cpp:119
 msgid "Days"
 msgstr "Dies"
 
-#: src/OtherFunctions.cpp:626
+#: src/OtherFunctions.cpp:627
 msgid "all"
 msgstr "tot"
 
-#: src/OtherFunctions.cpp:627
+#: src/OtherFunctions.cpp:628
 msgid "all others"
 msgstr "tota la resta"
 
-#: src/OtherFunctions.cpp:628 src/TransferWnd.cpp:345
+#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:345
 msgid "Incomplete"
 msgstr "Incomplet"
 
-#: src/OtherFunctions.cpp:634 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
+#: src/OtherFunctions.cpp:635 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
 msgid "Stopped"
 msgstr "Aturat"
 
-#: src/OtherFunctions.cpp:635 src/TransferWnd.cpp:356
+#: src/OtherFunctions.cpp:636 src/TransferWnd.cpp:356
 msgid "Video"
 msgstr "Vídeos"
 
-#: src/OtherFunctions.cpp:637 src/TransferWnd.cpp:358
+#: src/OtherFunctions.cpp:638 src/TransferWnd.cpp:358
 msgid "Archive"
 msgstr "Arxius"
 
-#: src/OtherFunctions.cpp:640 src/TransferWnd.cpp:361
+#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:361
 msgid "Text"
 msgstr "Documents"
 
-#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:352
+#: src/OtherFunctions.cpp:642 src/TransferWnd.cpp:352
 msgid "Active"
 msgstr "Actiu"
 
-#: src/OtherFunctions.cpp:1059
+#: src/OtherFunctions.cpp:1071
 #, c-format
 msgid "Using config dir: %s"
 msgstr "Directori de configuració: %s"
@@ -5005,7 +5026,7 @@ msgstr "S'està afegint la baixada i desant un nou fitxer de parts"
 msgid "Import partfiles"
 msgstr "Importa fitxers de parts"
 
-#: src/PartFileConvertDlg.cpp:94
+#: src/PartFileConvertDlg.cpp:94 src/PlaylistImportDlg.cpp:193
 msgid "State"
 msgstr "Estat"
 
@@ -5256,6 +5277,239 @@ msgstr "Baixat"
 #, c-format
 msgid "ERROR: Failed to open partfile '%s'"
 msgstr "ERROR: No s'ha pogut obrir el fitxer part '%s'"
+
+#: src/Playlist.cpp:310
+msgid "No list of tracks was found in this file."
+msgstr ""
+
+#: src/Playlist.cpp:339
+msgid "This playlist holds no track with a title."
+msgstr ""
+
+#: src/Playlist.cpp:356
+msgid "The file could not be opened."
+msgstr ""
+
+#: src/Playlist.cpp:364
+msgid "The file could not be read as UTF-8 text."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:131 src/PlaylistImportDlg.cpp:593
+#: src/PlaylistImportDlg.cpp:630 src/PlaylistImportDlg.cpp:636
+#, fuzzy
+msgid "Import a playlist"
+msgstr "Importa fitxers de parts"
+
+#: src/PlaylistImportDlg.cpp:157
+msgid "Choose a playlist file to begin."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:158
+msgid ""
+"Choose a playlist file to begin. This build has no tick boxes, so the "
+"highlighted rows are the ones that get downloaded."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:176
+msgid "Playlist:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:181
+#, fuzzy
+msgid "Browse..."
+msgstr "Explora"
+
+#: src/PlaylistImportDlg.cpp:190
+msgid "#"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:191
+#, fuzzy
+msgid "Title"
+msgstr "Títol:"
+
+#: src/PlaylistImportDlg.cpp:192
+msgid "Artist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:194
+msgid "Best match"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:219
+msgid "Seconds per track:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:227
+msgid ""
+"A global search does not stop when it has found something: it asks every "
+"server it knows, one every 750 ms. This is how long a track is given before "
+"the queue moves on."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:232
+#, fuzzy
+msgid "Category:"
+msgstr "Categoria"
+
+#: src/PlaylistImportDlg.cpp:235 src/SearchDlg.cpp:711
+#: src/SearchListCtrl.cpp:669
+msgid "Main"
+msgstr "Principal"
+
+#: src/PlaylistImportDlg.cpp:244
+msgid "Tick all found"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:247
+#, fuzzy
+msgid "Start searching"
+msgstr "Avís de cerca"
+
+#: src/PlaylistImportDlg.cpp:252
+#, fuzzy
+msgid "Download ticked"
+msgstr "Baixat"
+
+#: src/PlaylistImportDlg.cpp:341
+msgid "Search for this track by hand..."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:349
+msgid "Tick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:351
+msgid "Untick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:355
+msgid "Tick all found\tCtrl+A"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:356
+msgid "Tick none"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:357
+#, fuzzy
+msgid "Invert the ticks"
+msgstr "Inverteix el resultat"
+
+#: src/PlaylistImportDlg.cpp:384
+msgid ""
+"The search panel is ready, but this import is using the one search the "
+"network allows. Stop it to search by hand."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:463 src/PlaylistImportDlg.cpp:536
+#, fuzzy
+msgid "waiting"
+msgstr "Esperant"
+
+#: src/PlaylistImportDlg.cpp:526
+#, fuzzy
+msgid "queued"
+msgstr "En cua"
+
+#: src/PlaylistImportDlg.cpp:528
+#, fuzzy
+msgid "found"
+msgstr "Arrodonida"
+
+#: src/PlaylistImportDlg.cpp:530
+msgid "already have"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:532
+#, fuzzy
+msgid "not found"
+msgstr "No s'ha trobat el fitxer."
+
+#: src/PlaylistImportDlg.cpp:534 src/PlaylistImportDlg.cpp:709
+#, fuzzy
+msgid "searching..."
+msgstr "Fent el resum..."
+
+#: src/PlaylistImportDlg.cpp:580
+msgid "Choose a playlist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:581
+msgid "Playlist files (*.json)|*.json|All files (*.*)|*.*"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:592
+#, c-format
+msgid ""
+"This playlist could not be read:\n"
+"\n"
+"%s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:611
+#, c-format
+msgid "\"%s\": %u track. Only lossless files will be kept."
+msgid_plural "\"%s\": %u tracks. Only lossless files will be kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:635
+#, fuzzy
+msgid "Not connected to an eD2k server."
+msgstr "Reconnecta amb el servidor"
+
+#: src/PlaylistImportDlg.cpp:667
+msgid "Done."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:698
+#, c-format
+msgid "Playlist import: %s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:712
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s"
+msgstr "Desant fitxer de parts %u de %u"
+
+#: src/PlaylistImportDlg.cpp:826
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s (%ds of %ds)"
+msgstr "Desant fitxer de parts %u de %u"
+
+#: src/PlaylistImportDlg.cpp:856
+#, fuzzy
+msgid "Stopped."
+msgstr "Aturat"
+
+#: src/PlaylistImportDlg.cpp:880
+#, c-format
+msgid "%s %u of %u tracks have a lossless candidate."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:885
+#, c-format
+msgid "%u was skipped: aMule already has it."
+msgid_plural "%u were skipped: aMule already has them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:928
+msgid "Nothing was ticked, so nothing was queued."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:932
+#, fuzzy, c-format
+msgid "%u track sent to the download queue."
+msgid_plural "%u tracks sent to the download queue."
+msgstr[0] "Mostra la cua de baixades."
+msgstr[1] "Mostra la cua de baixades."
+
+#: src/PlaylistImportDlg.cpp:942
+#, fuzzy
+msgid "Closed."
+msgstr "Tanca"
 
 #: src/Preferences.cpp:633
 msgid "System default"
@@ -5816,36 +6070,32 @@ msgstr ""
 msgid "Reloading shared files: %u files scanned"
 msgstr "Recarrega la llista de fitxers compartits."
 
-#: src/SearchDlg.cpp:282
+#: src/SearchDlg.cpp:291
 msgid "It's impossible to search when both eD2k and Kademlia are disabled."
 msgstr "És impossible cercar quan l'eD2k i el Kademlia estan inhabilitats."
 
-#: src/SearchDlg.cpp:283
+#: src/SearchDlg.cpp:292
 msgid "Search error"
 msgstr "Error en la cerca"
 
-#: src/SearchDlg.cpp:432
+#: src/SearchDlg.cpp:441
 msgid "Kad search: requested wider results from one more peer."
 msgstr ""
 
-#: src/SearchDlg.cpp:438
+#: src/SearchDlg.cpp:447
 msgid ""
 "Kad search: no peer left to reask for more results (cap reached or no "
 "responses yet)."
 msgstr ""
 
-#: src/SearchDlg.cpp:543
+#: src/SearchDlg.cpp:589
 msgid "Min size must be smaller than max size. Max size ignored."
 msgstr ""
 "La mida mínima ha de ser menor que la màxima. S'ignorarà la mida màxima."
 
-#: src/SearchDlg.cpp:544 src/SearchDlg.cpp:603
+#: src/SearchDlg.cpp:590 src/SearchDlg.cpp:651
 msgid "Search warning"
 msgstr "Avís de cerca"
-
-#: src/SearchDlg.cpp:663 src/SearchListCtrl.cpp:669
-msgid "Main"
-msgstr "Principal"
 
 #: src/SearchList.cpp:313
 msgid "Kad search can't be done if Kad is not running"
@@ -7301,7 +7551,7 @@ msgid ""
 "\n"
 "Optional filters can be added before, after, or interleaved with\n"
 "the search keyword(s):\n"
-"    --type <Audio|Video|Image|Doc|Pro|Arc|Iso>\n"
+"    --type <Audio|AudioHD|Video|VideoHD|Image|Doc|Pro|Arc|Iso>\n"
 "    --extension <ext>      (alias: --ext)\n"
 "    --avail <N>            minimum number of sources\n"
 "    --min-size <N[KMG]>    smallest file size; K=1024, M=K*1024, G=M*1024\n"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: aMule\n"
 "Report-Msgid-Bugs-To: https://github.com/amule-org/amule/issues\n"
-"POT-Creation-Date: 2026-08-08 22:13+0200\n"
+"POT-Creation-Date: 2026-08-15 07:51+0200\n"
 "PO-Revision-Date: 2026-06-07 18:58+0300\n"
 "Last-Translator: \n"
 "Language-Team: Turkish <li@li.org>\n"
@@ -537,17 +537,17 @@ msgstr "Pid dosyası oluşturulamıyor"
 msgid "ERROR: %s"
 msgstr "HATA: %s"
 
-#: src/amuleDlg.cpp:395
+#: src/amuleDlg.cpp:398
 #, c-format
 msgid "This is aMule %s based on eMule."
 msgstr "Bu, eMule üzerine kurulu olan aMule %s yazılımıdır."
 
-#: src/amuleDlg.cpp:397
+#: src/amuleDlg.cpp:400
 #, c-format
 msgid "Running on %s"
 msgstr "%s üzerinde çalışıyor"
 
-#: src/amuleDlg.cpp:399
+#: src/amuleDlg.cpp:402
 msgid ""
 "Visit https://github.com/amule-org/amule/releases/latest to check if a new "
 "version is available."
@@ -555,115 +555,123 @@ msgstr ""
 "Yeni sürüm denetimi için https://github.com/amule-org/amule/releases/latest "
 "adresini ziyaret ediniz."
 
-#: src/amuleDlg.cpp:425
+#: src/amuleDlg.cpp:428
 msgid "FATAL ERROR: Failed to create Timer"
 msgstr "ÖNEMLİ HATA: Zamanlayıcı oluşturulamadı"
 
-#: src/amuleDlg.cpp:565
+#: src/amuleDlg.cpp:568
 #, fuzzy
 msgid "Transfers"
 msgstr "Aktarım"
 
-#: src/amuleDlg.cpp:566 src/amuleDlg.cpp:1963 src/amuleDlg.cpp:2132
-#: src/muuli_wdr.cpp:1402 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:2011 src/amuleDlg.cpp:2180
+#: src/muuli_wdr.cpp:1406 src/muuli_wdr.cpp:3000
 msgid "Networks"
 msgstr "Ağlar"
 
-#: src/amuleDlg.cpp:567 src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches"
 msgstr "Aramalar"
 
-#: src/amuleDlg.cpp:568 src/muuli_wdr.cpp:2991 src/SharedFilesCtrl.cpp:141
+#: src/amuleDlg.cpp:571 src/muuli_wdr.cpp:3004 src/SharedFilesCtrl.cpp:141
 #: src/Statistics.cpp:864
 msgid "Shared Files"
 msgstr "Paylaşılan Dosyalar"
 
-#: src/amuleDlg.cpp:569 src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2520
-#: src/muuli_wdr.cpp:2945 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:572 src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:2533
+#: src/muuli_wdr.cpp:2958 src/muuli_wdr.cpp:3005
 msgid "Messages"
 msgstr "Sohbet"
 
-#: src/amuleDlg.cpp:570 src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:573 src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 #: src/PrefsUnifiedDlg.cpp:290 src/Statistics.cpp:776 src/Statistics.cpp:1073
 msgid "Statistics"
 msgstr "İstatistikler"
 
-#: src/amuleDlg.cpp:571
+#: src/amuleDlg.cpp:574
 msgid "Kad Routing Table"
 msgstr ""
 
-#: src/amuleDlg.cpp:667
+#: src/amuleDlg.cpp:670
 #, fuzzy
 msgid "&Reset Layout"
 msgstr "Günlük kayıtlarını sıfırla."
 
-#: src/amuleDlg.cpp:670
+#: src/amuleDlg.cpp:673
+msgid "&Import a playlist..."
+msgstr ""
+
+#: src/amuleDlg.cpp:676
 msgid "&View"
 msgstr ""
 
-#: src/amuleDlg.cpp:930
+#: src/amuleDlg.cpp:677
+msgid "&Tools"
+msgstr ""
+
+#: src/amuleDlg.cpp:978
 #, fuzzy
 msgid "About aMule"
 msgstr "aMule'yi Göster"
 
-#: src/amuleDlg.cpp:976 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
+#: src/amuleDlg.cpp:1024 src/KadRoutingWnd.cpp:337 src/ServerListCtrl.cpp:102
 #: src/SharedFilePeersListCtrl.cpp:34 src/SourceListCtrl.cpp:33
 #: src/Statistics.cpp:1008
 msgid "Version"
 msgstr "Sürüm"
 
-#: src/amuleDlg.cpp:983
+#: src/amuleDlg.cpp:1031
 msgid "built against"
 msgstr ""
 
-#: src/amuleDlg.cpp:984
+#: src/amuleDlg.cpp:1032
 #, fuzzy
 msgid "running"
 msgstr "Çalışıyor"
 
-#: src/amuleDlg.cpp:987
+#: src/amuleDlg.cpp:1035
 #, fuzzy
 msgid "Compiler"
 msgstr "Tamamlandı"
 
-#: src/amuleDlg.cpp:990
+#: src/amuleDlg.cpp:1038
 msgid "Built"
 msgstr ""
 
-#: src/amuleDlg.cpp:992
+#: src/amuleDlg.cpp:1040
 #, fuzzy
 msgid "Paths"
 msgstr "FTP Yolu"
 
-#: src/amuleDlg.cpp:993
+#: src/amuleDlg.cpp:1041
 #, fuzzy
 msgid "Configuration"
 msgstr ""
 "\n"
 "EC yapılandırması"
 
-#: src/amuleDlg.cpp:994 src/PrefsUnifiedDlg.cpp:1244
+#: src/amuleDlg.cpp:1042 src/PrefsUnifiedDlg.cpp:1244
 msgid "Temporary files"
 msgstr "Geçici dosya(lar)"
 
-#: src/amuleDlg.cpp:995 src/PrefsUnifiedDlg.cpp:1249
+#: src/amuleDlg.cpp:1043 src/PrefsUnifiedDlg.cpp:1249
 msgid "Incoming files"
 msgstr "Gelen dosya(lar)"
 
-#: src/amuleDlg.cpp:997
+#: src/amuleDlg.cpp:1045
 #, fuzzy
 msgid "Operating system"
 msgstr "İşletim Sistemi"
 
-#: src/amuleDlg.cpp:1007
+#: src/amuleDlg.cpp:1055
 msgid "aMule remote control "
 msgstr "aMule uzak denetimi "
 
-#: src/amuleDlg.cpp:1013
+#: src/amuleDlg.cpp:1061
 msgid "Snapshot:"
 msgstr "Bilgileri:"
 
-#: src/amuleDlg.cpp:1019
+#: src/amuleDlg.cpp:1067
 msgid ""
 "'All-Platform' p2p client based on eMule \n"
 "\n"
@@ -671,25 +679,25 @@ msgstr ""
 "eMule üzerine kurulu 'Sistem-Üstü' p2p  yazılımı \n"
 "\n"
 
-#: src/amuleDlg.cpp:1020
+#: src/amuleDlg.cpp:1068
 msgid "Website: https://amule-org.github.io \n"
 msgstr "Web Sitemiz: https://amule-org.github.io \n"
 
-#: src/amuleDlg.cpp:1021
+#: src/amuleDlg.cpp:1069
 msgid "Forum: https://github.com/amule-org/amule/discussions \n"
 msgstr "Forumumuz: https://github.com/amule-org/amule/discussions \n"
 
-#: src/amuleDlg.cpp:1022
+#: src/amuleDlg.cpp:1070
 msgid "Documentation: https://amule-org.github.io/docs \n"
 msgstr "Belgelendirme: https://amule-org.github.io/docs \n"
 
-#: src/amuleDlg.cpp:1023
+#: src/amuleDlg.cpp:1071
 msgid ""
 "Issues: https://github.com/amule-org/amule/issues \n"
 "\n"
 msgstr "Hata raporları: https://github.com/amule-org/amule/issues \n"
 
-#: src/amuleDlg.cpp:1024
+#: src/amuleDlg.cpp:1072
 msgid ""
 "Copyright (c) 2003-2026 aMule Team \n"
 "\n"
@@ -697,215 +705,215 @@ msgstr ""
 "Copyright (c) 2003-2026 aMule Ekibi \n"
 "\n"
 
-#: src/amuleDlg.cpp:1025
+#: src/amuleDlg.cpp:1073
 msgid "Part of aMule is based on \n"
 msgstr "aMule'nin üzerinde kurulduğu parçalar: \n"
 
-#: src/amuleDlg.cpp:1026
+#: src/amuleDlg.cpp:1074
 msgid "Kademlia: Peer-to-peer routing based on the XOR metric.\n"
 msgstr "Kademlia: XOR matrisi üzerine kurulu eşten eşe iletişim.\n"
 
-#: src/amuleDlg.cpp:1027
+#: src/amuleDlg.cpp:1075
 msgid " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 msgstr " Copyright (c) 2002-2011 Petar Maymounkov ( petar@maymounkov.org )\n"
 
-#: src/amuleDlg.cpp:1028
+#: src/amuleDlg.cpp:1076
 msgid "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 msgstr ""
 "https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf\n"
 
-#: src/amuleDlg.cpp:1077
+#: src/amuleDlg.cpp:1125
 msgid "aMule dialog destroyed"
 msgstr "aMule diyaloğu imha edildi"
 
-#: src/amuleDlg.cpp:1101 src/DataToText.cpp:59 src/IPFilter.cpp:544
+#: src/amuleDlg.cpp:1149 src/DataToText.cpp:59 src/IPFilter.cpp:544
 msgid "Connecting"
 msgstr "Bağlanıyor"
 
-#: src/amuleDlg.cpp:1230
+#: src/amuleDlg.cpp:1278
 msgid "eD2k: Connecting"
 msgstr "eD2k: Bağlanıyor"
 
-#: src/amuleDlg.cpp:1234
+#: src/amuleDlg.cpp:1282
 msgid "eD2k: Disconnected"
 msgstr "eD2k: Bağlantı kesildi"
 
-#: src/amuleDlg.cpp:1240
+#: src/amuleDlg.cpp:1288
 msgid "Kad: Firewalled"
 msgstr "Kad: Güvenlik Duvarı"
 
-#: src/amuleDlg.cpp:1244
+#: src/amuleDlg.cpp:1292
 msgid "Kad: Connected"
 msgstr "Kad: Bağlandı"
 
-#: src/amuleDlg.cpp:1249
+#: src/amuleDlg.cpp:1297
 msgid "Kad: Connecting"
 msgstr "Kad: Bağlanıyor"
 
-#: src/amuleDlg.cpp:1253
+#: src/amuleDlg.cpp:1301
 msgid "Kad: Off"
 msgstr "Kad: Kapalı"
 
-#: src/amuleDlg.cpp:1300 src/DownloadListCtrl.cpp:427
+#: src/amuleDlg.cpp:1348 src/DownloadListCtrl.cpp:427
 #: src/DownloadListCtrl.cpp:667 src/FriendListCtrl.cpp:180
-#: src/muuli_wdr.cpp:681 src/muuli_wdr.cpp:732 src/muuli_wdr.cpp:794
-#: src/muuli_wdr.cpp:846 src/muuli_wdr.cpp:1990 src/muuli_wdr.cpp:2072
-#: src/muuli_wdr.cpp:2656 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
+#: src/muuli_wdr.cpp:685 src/muuli_wdr.cpp:736 src/muuli_wdr.cpp:798
+#: src/muuli_wdr.cpp:850 src/muuli_wdr.cpp:2003 src/muuli_wdr.cpp:2085
+#: src/muuli_wdr.cpp:2669 src/ServerListCtrl.cpp:159 src/ServerListCtrl.cpp:533
 #: src/ServerListCtrl.cpp:552 src/TransferWnd.cpp:375
 #: src/utils/wxCas/src/wxcasprefs.cpp:266
 msgid "Cancel"
 msgstr "İptal"
 
-#: src/amuleDlg.cpp:1301
+#: src/amuleDlg.cpp:1349
 msgid "Stop the current connection attempts"
 msgstr "Durdur"
 
-#: src/amuleDlg.cpp:1306 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
-#: src/muuli_wdr.cpp:2194
+#: src/amuleDlg.cpp:1354 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1058
+#: src/muuli_wdr.cpp:2207
 msgid "Disconnect"
 msgstr "Bağlantıyı Kes"
 
-#: src/amuleDlg.cpp:1307
+#: src/amuleDlg.cpp:1355
 msgid "Disconnect from the currently connected networks"
 msgstr "Bağlanılmış olan ağlar ile bağlantıyı Kes"
 
-#: src/amuleDlg.cpp:1312 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
-#: src/muuli_wdr.cpp:2343 src/muuli_wdr.cpp:2653 src/muuli_wdr.cpp:2985
+#: src/amuleDlg.cpp:1360 src/MuleTrayIcon.cpp:466 src/MuleTrayIcon.cpp:1061
+#: src/muuli_wdr.cpp:2356 src/muuli_wdr.cpp:2666 src/muuli_wdr.cpp:2998
 msgid "Connect"
 msgstr "Bağlan"
 
-#: src/amuleDlg.cpp:1313
+#: src/amuleDlg.cpp:1361
 msgid "Connect to the currently enabled networks"
 msgstr "Etkinleştirilmiş olan ağlara bağlan"
 
-#: src/amuleDlg.cpp:1391
+#: src/amuleDlg.cpp:1439
 #, c-format
 msgid "Up: %.1f%s (%.1f) | Down: %.1f%s (%.1f)"
 msgstr "Gön: %.1f%s (%.1f) | İnd: %.1f%s (%.1f)"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 msgid " MB/s"
 msgstr " MB/s"
 
-#: src/amuleDlg.cpp:1392 src/amuleDlg.cpp:1393 src/amuleDlg.cpp:1396
-#: src/amuleDlg.cpp:1397 src/amuleDlg.cpp:1408 src/amuleDlg.cpp:1409
+#: src/amuleDlg.cpp:1440 src/amuleDlg.cpp:1441 src/amuleDlg.cpp:1444
+#: src/amuleDlg.cpp:1445 src/amuleDlg.cpp:1456 src/amuleDlg.cpp:1457
 #: src/MuleTrayIcon.cpp:879 src/MuleTrayIcon.cpp:882
 #: src/utils/wxCas/src/wxcasframe.cpp:1110
 msgid " kB/s"
 msgstr " kB/sn"
 
-#: src/amuleDlg.cpp:1395
+#: src/amuleDlg.cpp:1443
 #, c-format
 msgid "Up: %.1f%s | Down: %.1f%s"
 msgstr "Gön: %.1f%s | İnd: %.1f%s"
 
-#: src/amuleDlg.cpp:1425
+#: src/amuleDlg.cpp:1473
 #, c-format
 msgid "aMule (%s | Connected)"
 msgstr "aMule (%s | Bağlandı)"
 
-#: src/amuleDlg.cpp:1427
+#: src/amuleDlg.cpp:1475
 #, c-format
 msgid "aMule (%s | Disconnected)"
 msgstr "aMule (%s | Bağlantı kesildi)"
 
-#: src/amuleDlg.cpp:1475
+#: src/amuleDlg.cpp:1523
 #, c-format
 msgid "Do you really want to exit %s?"
 msgstr "%s üzerinden çıkmayı gerçekten istiyor musunuz?"
 
-#: src/amuleDlg.cpp:1476
+#: src/amuleDlg.cpp:1524
 msgid "Exit confirmation"
 msgstr "Çıkışı onaylayınız"
 
-#: src/amuleDlg.cpp:1809
+#: src/amuleDlg.cpp:1857
 msgid "Launch Command: "
 msgstr "Çalıştırma Komutu: "
 
-#: src/amuleDlg.cpp:1829 src/muuli_wdr.cpp:1773 src/Preferences.cpp:847
+#: src/amuleDlg.cpp:1877 src/muuli_wdr.cpp:1777 src/Preferences.cpp:847
 msgid "- default -"
 msgstr "- ön tanımlı -"
 
-#: src/amuleDlg.cpp:1859
+#: src/amuleDlg.cpp:1907
 #, c-format
 msgid "Skin directory '%s' does not exist"
 msgstr "Kaplama dizini '%s' yok"
 
-#: src/amuleDlg.cpp:1864
+#: src/amuleDlg.cpp:1912
 #, c-format
 msgid "WARNING: Unable to open skin file '%s' for read"
 msgstr "UYARI: Kaplama dosyası '%s' okuma için açılamıyor"
 
-#: src/amuleDlg.cpp:1963 src/muuli_wdr.cpp:2987
+#: src/amuleDlg.cpp:2011 src/muuli_wdr.cpp:3000
 msgid "Networks Window"
 msgstr "Ağ Penceresi"
 
-#: src/amuleDlg.cpp:1964 src/muuli_wdr.cpp:2988
+#: src/amuleDlg.cpp:2012 src/muuli_wdr.cpp:3001
 msgid "Searches Window"
 msgstr "Arama Penceresi"
 
-#: src/amuleDlg.cpp:1965 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:379
-#: src/muuli_wdr.cpp:1504 src/muuli_wdr.cpp:2989 src/Statistics.cpp:806
+#: src/amuleDlg.cpp:2013 src/DownloadListCtrl.cpp:658 src/muuli_wdr.cpp:383
+#: src/muuli_wdr.cpp:1508 src/muuli_wdr.cpp:3002 src/Statistics.cpp:806
 msgid "Downloads"
 msgstr "İndirmeler"
 
-#: src/amuleDlg.cpp:1965 src/muuli_wdr.cpp:2989
+#: src/amuleDlg.cpp:2013 src/muuli_wdr.cpp:3002
 msgid "Downloads Window"
 msgstr "İndirme Penceresi"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2880
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:2893
 msgid "Shared files"
 msgstr "Paylaşılan dosyalar"
 
-#: src/amuleDlg.cpp:1966 src/muuli_wdr.cpp:2991
+#: src/amuleDlg.cpp:2014 src/muuli_wdr.cpp:3004
 msgid "Shared Files Window"
 msgstr "Paylaşılan Dosya Penceresi"
 
-#: src/amuleDlg.cpp:1967 src/muuli_wdr.cpp:2992
+#: src/amuleDlg.cpp:2015 src/muuli_wdr.cpp:3005
 msgid "Messages Window"
 msgstr "Sohbet Penceresi"
 
-#: src/amuleDlg.cpp:1968 src/muuli_wdr.cpp:2993
+#: src/amuleDlg.cpp:2016 src/muuli_wdr.cpp:3006
 msgid "Statistics Graph Window"
 msgstr "İstatistik Grafik Penceresi"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995 src/PrefsUnifiedDlg.cpp:305
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008 src/PrefsUnifiedDlg.cpp:305
 #: src/utils/wxCas/src/wxcasprefs.cpp:41
 msgid "Preferences"
 msgstr "Ayarlar"
 
-#: src/amuleDlg.cpp:1970 src/muuli_wdr.cpp:2995
+#: src/amuleDlg.cpp:2018 src/muuli_wdr.cpp:3008
 msgid "Preferences Settings Window"
 msgstr "Ayar Penceresi"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "Import"
 msgstr "İçe Aktar"
 
-#: src/amuleDlg.cpp:1972 src/muuli_wdr.cpp:2996
+#: src/amuleDlg.cpp:2020 src/muuli_wdr.cpp:3009
 msgid "The partfile importer tool"
 msgstr "Parça dosyası içe aktarım aracı"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 #: src/utils/aLinkCreator/src/alcframe.cpp:265
 msgid "About"
 msgstr "Hakkında"
 
-#: src/amuleDlg.cpp:1974 src/muuli_wdr.cpp:2997
+#: src/amuleDlg.cpp:2022 src/muuli_wdr.cpp:3010
 msgid "About/Help"
 msgstr "Hakkında/Yardım"
 
-#: src/amuleDlg.cpp:2136
+#: src/amuleDlg.cpp:2184
 msgid "eD2k network"
 msgstr "eD2k ağı"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "Kad network"
 msgstr "Kademlia ağı"
 
-#: src/amuleDlg.cpp:2140
+#: src/amuleDlg.cpp:2188
 msgid "No network"
 msgstr "Ağ yok"
 
@@ -1111,7 +1119,7 @@ msgstr "%s dosyası kaydedilirken hata: %s"
 msgid "Enter Captcha"
 msgstr "Captcha Gir"
 
-#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:240
+#: src/CatDialog.cpp:60 src/DownloadListCtrl.cpp:710 src/muuli_wdr.cpp:244
 #: src/SearchListCtrl.cpp:668 src/TransferWnd.cpp:335
 msgid "Category"
 msgstr "Sınıf"
@@ -1359,7 +1367,7 @@ msgstr "Puanlama"
 msgid "Comment"
 msgstr "Yorum"
 
-#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:756
+#: src/CommentDialogLst.cpp:131 src/muuli_wdr.cpp:760
 msgid "No comments"
 msgstr "Yorum yok"
 
@@ -1394,19 +1402,19 @@ msgstr "Oto (Yük)"
 msgid "Very low"
 msgstr "Çok düşük"
 
-#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2041
+#: src/DataToText.cpp:42 src/DownloadListCtrl.cpp:661 src/muuli_wdr.cpp:2054
 #: src/ServerListCtrl.cpp:241 src/ServerListCtrl.cpp:404
 #: src/SharedFilesCtrl.cpp:144
 msgid "Low"
 msgstr "Düşük"
 
-#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2042
+#: src/DataToText.cpp:43 src/DownloadListCtrl.cpp:662 src/muuli_wdr.cpp:2055
 #: src/ServerListCtrl.cpp:242 src/ServerListCtrl.cpp:405
 #: src/SharedFilesCtrl.cpp:145
 msgid "Normal"
 msgstr "Normal"
 
-#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2043
+#: src/DataToText.cpp:44 src/DownloadListCtrl.cpp:663 src/muuli_wdr.cpp:2056
 #: src/ServerListCtrl.cpp:243 src/ServerListCtrl.cpp:406
 #: src/SharedFilesCtrl.cpp:146
 msgid "High"
@@ -1438,7 +1446,7 @@ msgid "On Queue"
 msgstr "Sırada"
 
 #: src/DataToText.cpp:63 src/libs/ec/cpp/ECSpecialTags.cpp:53
-#: src/OtherFunctions.cpp:631 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
+#: src/OtherFunctions.cpp:632 src/PartFile.cpp:4282 src/TransferWnd.cpp:348
 msgid "Downloading"
 msgstr "Aktarılıyor"
 
@@ -1498,8 +1506,8 @@ msgstr "Sunucu"
 msgid "Remote Server"
 msgstr "Uzak Sunucu"
 
-#: src/DataToText.cpp:128 src/muuli_wdr.cpp:204 src/muuli_wdr.cpp:2773
-#: src/SearchDlg.cpp:110 src/TextClient.cpp:813
+#: src/DataToText.cpp:128 src/muuli_wdr.cpp:206 src/muuli_wdr.cpp:2786
+#: src/PlaylistImportDlg.cpp:212 src/SearchDlg.cpp:112 src/TextClient.cpp:813
 msgid "Kad"
 msgstr "Kademlia"
 
@@ -1524,7 +1532,7 @@ msgid "Search Result"
 msgstr "Arama Sonucu"
 
 #: src/DataToText.cpp:143 src/DownloadListCtrl.cpp:176
-#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:346
+#: src/OtherFunctions.cpp:630 src/TransferWnd.cpp:346
 msgid "Completed"
 msgstr "Tamamlandı"
 
@@ -1565,11 +1573,12 @@ msgid "Part"
 msgstr "Parça"
 
 #: src/DownloadListCtrl.cpp:174 src/PartFileConvertDlg.cpp:95
-#: src/SearchListCtrl.cpp:88 src/SharedFilesCtrl.cpp:109
+#: src/PlaylistImportDlg.cpp:195 src/SearchListCtrl.cpp:88
+#: src/SharedFilesCtrl.cpp:109
 msgid "Size"
 msgstr "Boyut"
 
-#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2840
+#: src/DownloadListCtrl.cpp:175 src/muuli_wdr.cpp:2853
 msgid "Transferred"
 msgstr "Aktarıldı"
 
@@ -1582,7 +1591,8 @@ msgid "Progress"
 msgstr "İşlem"
 
 #: src/DownloadListCtrl.cpp:179 src/FileDetailListCtrl.cpp:43
-#: src/PartFile.cpp:4328 src/SearchListCtrl.cpp:89
+#: src/PartFile.cpp:4328 src/PlaylistImportDlg.cpp:196
+#: src/SearchListCtrl.cpp:89
 msgid "Sources"
 msgstr "Kaynaklar"
 
@@ -1625,7 +1635,7 @@ msgstr ""
 "Geri besleme: %s (%s)\n"
 "\n"
 
-#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2044
+#: src/DownloadListCtrl.cpp:664 src/muuli_wdr.cpp:2057
 #: src/SharedFilesCtrl.cpp:149
 msgid "Auto"
 msgstr "Otomatik"
@@ -1670,7 +1680,7 @@ msgstr "Ön İzleme"
 msgid "Show file &details"
 msgstr "Dosya &ayrıntılarını göster"
 
-#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:656
+#: src/DownloadListCtrl.cpp:694 src/muuli_wdr.cpp:660
 msgid "Show all comments"
 msgstr "Tüm yorumları göster"
 
@@ -2308,7 +2318,7 @@ msgstr "Arkadaş listesi  'emfriends.met'  dosyasına yazılamıyor!"
 msgid "CRITICAL - no client on StartChatSession"
 msgstr "KRİTİK - SohbetOturumunuBaşlat' ta istemci yok"
 
-#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2408 src/muuli_wdr.cpp:2921
+#: src/FriendListCtrl.cpp:128 src/muuli_wdr.cpp:2421 src/muuli_wdr.cpp:2934
 msgid "Friends"
 msgstr "Arkadaşlar"
 
@@ -2624,7 +2634,8 @@ msgstr "Adres"
 msgid "TCP port"
 msgstr "TCP portu:"
 
-#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:198 src/SearchListCtrl.cpp:90
+#: src/KadRoutingWnd.cpp:338 src/muuli_wdr.cpp:200
+#: src/PlaylistImportDlg.cpp:207 src/SearchListCtrl.cpp:90
 #: src/SharedFilesCtrl.cpp:110
 msgid "Type"
 msgstr "Tür"
@@ -2642,7 +2653,7 @@ msgstr ""
 msgid "The Kad routing table is only available with a local core."
 msgstr ""
 
-#: src/KadRoutingWnd.cpp:373
+#: src/KadRoutingWnd.cpp:373 src/PlaylistImportDlg.cpp:630
 #, fuzzy
 msgid "Kad is not running."
 msgstr "İşlemdeki Kad-düğümleri"
@@ -2714,7 +2725,7 @@ msgstr "Paylaşım oranı"
 msgid "Uploaded"
 msgstr "Gönderilen"
 
-#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2824
+#: src/KnownFile.cpp:1697 src/muuli_wdr.cpp:2837
 msgid "Requested"
 msgstr "İstenen"
 
@@ -2761,17 +2772,17 @@ msgstr "Tamamlanıyor"
 msgid "Complete"
 msgstr "Tamamlandı"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:633
+#: src/libs/ec/cpp/ECSpecialTags.cpp:48 src/OtherFunctions.cpp:634
 #: src/PartFile.cpp:4272 src/TransferWnd.cpp:350
 msgid "Paused"
 msgstr "Duraklatıldı"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:632
+#: src/libs/ec/cpp/ECSpecialTags.cpp:50 src/OtherFunctions.cpp:633
 #: src/PartFile.cpp:4275 src/TransferWnd.cpp:349
 msgid "Erroneous"
 msgstr "Hatalı"
 
-#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:630
+#: src/libs/ec/cpp/ECSpecialTags.cpp:55 src/OtherFunctions.cpp:631
 #: src/PartFile.cpp:4284 src/TransferWnd.cpp:347
 msgid "Waiting"
 msgstr "Bekliyor"
@@ -2862,8 +2873,8 @@ msgstr ""
 msgid "Copy selection to clipboard"
 msgstr "eD2k bağlantısını panoya kopyala"
 
-#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:765 src/muuli_wdr.cpp:1181
-#: src/muuli_wdr.cpp:2728 src/muuli_wdr.cpp:2961
+#: src/MuleNotebook.cpp:181 src/muuli_wdr.cpp:769 src/muuli_wdr.cpp:1185
+#: src/muuli_wdr.cpp:2741 src/muuli_wdr.cpp:2974 src/PlaylistImportDlg.cpp:254
 msgid "Close"
 msgstr "Kapat"
 
@@ -2880,7 +2891,7 @@ msgstr "Kopyala"
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:345 src/muuli_wdr.cpp:707
+#: src/MuleTextCtrl.cpp:82 src/muuli_wdr.cpp:349 src/muuli_wdr.cpp:711
 #: src/utils/aLinkCreator/src/alcframe.cpp:146
 msgid "Clear"
 msgstr "Temizle"
@@ -2971,8 +2982,8 @@ msgid "Exit"
 msgstr "Çıkış"
 
 #: src/MuleTrayIcon.cpp:572 src/MuleTrayIcon.cpp:1026 src/MuleTrayIcon.cpp:1047
-#: src/muuli_wdr.cpp:1324 src/muuli_wdr.cpp:1332 src/muuli_wdr.cpp:1339
-#: src/muuli_wdr.cpp:1648 src/muuli_wdr.cpp:1654 src/OtherFunctions.cpp:94
+#: src/muuli_wdr.cpp:1328 src/muuli_wdr.cpp:1336 src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1652 src/muuli_wdr.cpp:1658 src/OtherFunctions.cpp:95
 #: src/StatisticsDlg.cpp:101 src/StatisticsDlg.cpp:103
 msgid "kB/s"
 msgstr "kB/s"
@@ -3077,22 +3088,22 @@ msgstr "Toplam İND: %s"
 msgid "Total UL: %s"
 msgstr "Toplam GÖN: %s"
 
-#: src/muuli_wdr.cpp:97
+#: src/muuli_wdr.cpp:99
 msgid "eD2k Link: "
 msgstr "eD2k Bağlantısı: "
 
-#: src/muuli_wdr.cpp:102
+#: src/muuli_wdr.cpp:104
 msgid "Commit"
 msgstr "Onayla"
 
-#: src/muuli_wdr.cpp:103
+#: src/muuli_wdr.cpp:105
 msgid ""
 "Click here to add the eD2k link in the text control to your download queue."
 msgstr ""
 "Metin denetimindeki eD2k bağlantısını indirme sırasına eklemek için burayı "
 "tıklayın."
 
-#: src/muuli_wdr.cpp:109
+#: src/muuli_wdr.cpp:111
 msgid ""
 "Events are displayed here. For a complete list of events, refer to the log "
 "in the Servers-tab."
@@ -3100,29 +3111,29 @@ msgstr ""
 "Olaylar burada gösterilir. Olayların tam listesi için Sunucu sekmesine "
 "bakınız."
 
-#: src/muuli_wdr.cpp:112
+#: src/muuli_wdr.cpp:114
 msgid "Loading ..."
 msgstr "Yükleniyor…"
 
-#: src/muuli_wdr.cpp:119
+#: src/muuli_wdr.cpp:121
 msgid "Number of users on the server you are connected to ..."
 msgstr "Sunucu üzerinden bağlandığınız kullanıcı sayısı…"
 
-#: src/muuli_wdr.cpp:122
+#: src/muuli_wdr.cpp:124
 msgid "Users: 0"
 msgstr "Kullanıcılar: 0"
 
-#: src/muuli_wdr.cpp:123
+#: src/muuli_wdr.cpp:125
 msgid ""
 "Users connected to the current server and an estimate of the total number of "
 "users."
 msgstr "Şu anki sunucuya bağlı kullanıcılar ve kullanıcıların yaklaşık sayısı."
 
-#: src/muuli_wdr.cpp:131
+#: src/muuli_wdr.cpp:133
 msgid "Up: 0.0 | Down: 0.0"
 msgstr "Gön: 0.0 | İnd: 0.0"
 
-#: src/muuli_wdr.cpp:132
+#: src/muuli_wdr.cpp:134
 msgid ""
 "Current average upload and download rates. If enabled the numbers in the "
 "braces signify the overhead from client communication."
@@ -3130,7 +3141,7 @@ msgstr ""
 "Şu anki ortalama gönderim ve aktarım oranları. Etkinleştirilirse, ızgaralar "
 "üzerindeki rakamlar kullanıcı iletişiminden kaynaklanan ek yükü gösterir."
 
-#: src/muuli_wdr.cpp:139
+#: src/muuli_wdr.cpp:141
 msgid ""
 "Displays the connected status and active transfers. Red arrows signifies "
 "that you are currently not connected, yellow arrows signify that you have "
@@ -3141,135 +3152,145 @@ msgstr ""
 "bağlanmadığınızı, sarı ok düşük ID (güvenlik duvarı)aldığınızı ve yeşil ok "
 "ise yüksek ID (En verimli bağlantı türü) aldığınızı simgeler."
 
-#: src/muuli_wdr.cpp:142
+#: src/muuli_wdr.cpp:144
 msgid "Not Connected ..."
 msgstr "Bağlanmadı …"
 
-#: src/muuli_wdr.cpp:143
+#: src/muuli_wdr.cpp:145
 msgid "Currently connected server."
 msgstr "Şu an bağlanılan sunucu."
 
-#: src/muuli_wdr.cpp:186
+#: src/muuli_wdr.cpp:188
 msgid "Search"
 msgstr "Ara"
 
-#: src/muuli_wdr.cpp:192
+#: src/muuli_wdr.cpp:194
 msgid "Name:"
 msgstr "Ad:"
 
-#: src/muuli_wdr.cpp:202 src/SearchDlg.cpp:109
+#: src/muuli_wdr.cpp:204 src/PlaylistImportDlg.cpp:210 src/SearchDlg.cpp:111
 msgid "Local"
 msgstr "Sunucu"
 
-#: src/muuli_wdr.cpp:203
+#: src/muuli_wdr.cpp:205 src/PlaylistImportDlg.cpp:211
 msgid "Global"
 msgstr "Genel"
 
-#: src/muuli_wdr.cpp:210
+#: src/muuli_wdr.cpp:212
 msgid "Extended Parameters"
 msgstr "Genişletilmiş Parametreler"
 
-#: src/muuli_wdr.cpp:214
+#: src/muuli_wdr.cpp:216
 msgid "Filtering"
 msgstr "Süzgeç"
 
-#: src/muuli_wdr.cpp:223
+#: src/muuli_wdr.cpp:225
 msgid "File Type"
 msgstr "Dosya Türü"
 
-#: src/muuli_wdr.cpp:227 src/OtherFunctions.cpp:196
+#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:197
 msgid "Any"
 msgstr "Herhangi"
 
-#: src/muuli_wdr.cpp:228 src/OtherFunctions.cpp:161
+#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:162
 msgid "Archives"
 msgstr "Sıkıştırılmış Dosyalar"
 
-#: src/muuli_wdr.cpp:229 src/OtherFunctions.cpp:154 src/OtherFunctions.cpp:636
+#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:155 src/OtherFunctions.cpp:637
 #: src/TransferWnd.cpp:357
 msgid "Audio"
 msgstr "Ses"
 
-#: src/muuli_wdr.cpp:230 src/OtherFunctions.cpp:168 src/OtherFunctions.cpp:638
+#: src/muuli_wdr.cpp:232
+#, fuzzy
+msgid "Audio (HD)"
+msgstr "Ses"
+
+#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:169 src/OtherFunctions.cpp:639
 #: src/TransferWnd.cpp:359
 msgid "CD-Images"
 msgstr "CD-Kalıbı"
 
-#: src/muuli_wdr.cpp:231 src/OtherFunctions.cpp:175 src/OtherFunctions.cpp:639
+#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:176 src/OtherFunctions.cpp:640
 #: src/TransferWnd.cpp:360
 msgid "Pictures"
 msgstr "Resim"
 
-#: src/muuli_wdr.cpp:232 src/OtherFunctions.cpp:189
+#: src/muuli_wdr.cpp:235 src/OtherFunctions.cpp:190
 msgid "Programs"
 msgstr "Programlar"
 
-#: src/muuli_wdr.cpp:233 src/OtherFunctions.cpp:182
+#: src/muuli_wdr.cpp:236 src/OtherFunctions.cpp:183
 msgid "Texts"
 msgstr "Belgeler"
 
-#: src/muuli_wdr.cpp:234 src/OtherFunctions.cpp:147
+#: src/muuli_wdr.cpp:237 src/OtherFunctions.cpp:148
 msgid "Videos"
 msgstr "Videolar"
 
-#: src/muuli_wdr.cpp:247
+#: src/muuli_wdr.cpp:238
+#, fuzzy
+msgid "Videos (HD)"
+msgstr "Videolar"
+
+#: src/muuli_wdr.cpp:251
 msgid "Extension"
 msgstr "Uzantı"
 
-#: src/muuli_wdr.cpp:251
+#: src/muuli_wdr.cpp:255
 msgid "Min Size"
 msgstr "En Az Boyut"
 
-#: src/muuli_wdr.cpp:259 src/muuli_wdr.cpp:278
+#: src/muuli_wdr.cpp:263 src/muuli_wdr.cpp:282
 msgid "Bytes"
 msgstr "Bayt"
 
-#: src/muuli_wdr.cpp:260 src/muuli_wdr.cpp:279
+#: src/muuli_wdr.cpp:264 src/muuli_wdr.cpp:283
 msgid "KB"
 msgstr "KB"
 
-#: src/muuli_wdr.cpp:261 src/muuli_wdr.cpp:280 src/muuli_wdr.cpp:1536
-#: src/OtherFunctions.cpp:65
+#: src/muuli_wdr.cpp:265 src/muuli_wdr.cpp:284 src/muuli_wdr.cpp:1540
+#: src/OtherFunctions.cpp:66
 msgid "MB"
 msgstr "MB"
 
-#: src/muuli_wdr.cpp:262 src/muuli_wdr.cpp:281 src/OtherFunctions.cpp:67
+#: src/muuli_wdr.cpp:266 src/muuli_wdr.cpp:285 src/OtherFunctions.cpp:68
 msgid "GB"
 msgstr "GB"
 
-#: src/muuli_wdr.cpp:270
+#: src/muuli_wdr.cpp:274
 msgid "Max Size"
 msgstr "En Fazla Boyut"
 
-#: src/muuli_wdr.cpp:289
+#: src/muuli_wdr.cpp:293
 msgid "Availability"
 msgstr "Uygunluk"
 
-#: src/muuli_wdr.cpp:299
+#: src/muuli_wdr.cpp:303
 msgid "Filter:"
 msgstr "Süz:"
 
-#: src/muuli_wdr.cpp:305
+#: src/muuli_wdr.cpp:309
 msgid "Filter Results"
 msgstr "Süzme Sonuçları"
 
-#: src/muuli_wdr.cpp:309
+#: src/muuli_wdr.cpp:313
 msgid "Invert Result"
 msgstr "Sonuçları tersine çevir"
 
-#: src/muuli_wdr.cpp:313
+#: src/muuli_wdr.cpp:317
 msgid "Hide Known Files"
 msgstr "Bilinen Dosyaları Gizle"
 
-#: src/muuli_wdr.cpp:319 src/utils/aLinkCreator/src/alcframe.cpp:223
+#: src/muuli_wdr.cpp:323 src/utils/aLinkCreator/src/alcframe.cpp:223
 msgid "Start"
 msgstr "Başlat"
 
-#: src/muuli_wdr.cpp:324
+#: src/muuli_wdr.cpp:328
 msgid "More"
 msgstr "Daha Fazla"
 
-#: src/muuli_wdr.cpp:325
+#: src/muuli_wdr.cpp:329
 msgid ""
 "Ask already-responded Kad peers to widen the search. Each click queries the "
 "next-closest peer for more contacts (KADEMLIA_FIND_VALUE_MORE), surfacing "
@@ -3280,152 +3301,152 @@ msgstr ""
 "her bir tıklama bir sonraki en yakın eşten daha fazla irtibat talep eder "
 "(KADEMLIA_FIND_VALUE_MORE)."
 
-#: src/muuli_wdr.cpp:330
+#: src/muuli_wdr.cpp:334 src/PlaylistImportDlg.cpp:249
 msgid "Stop"
 msgstr "Durdur"
 
-#: src/muuli_wdr.cpp:335 src/muuli_wdr.cpp:1318 src/SearchListCtrl.cpp:666
+#: src/muuli_wdr.cpp:339 src/muuli_wdr.cpp:1322 src/SearchListCtrl.cpp:666
 msgid "Download"
 msgstr "İndir"
 
-#: src/muuli_wdr.cpp:340
+#: src/muuli_wdr.cpp:344
 msgid "Reset Fields"
 msgstr "Alanları Sıfırla"
 
-#: src/muuli_wdr.cpp:350
+#: src/muuli_wdr.cpp:354
 msgid "Results"
 msgstr "Sonuçlar"
 
-#: src/muuli_wdr.cpp:376
+#: src/muuli_wdr.cpp:380
 msgid "Clears completed downloads"
 msgstr "Tamamlanan aktarımları temizler."
 
-#: src/muuli_wdr.cpp:415
+#: src/muuli_wdr.cpp:419
 msgid "File sources:"
 msgstr "Dosya kaynakları:"
 
-#: src/muuli_wdr.cpp:466 src/muuli_wdr.cpp:1017 src/PrefsUnifiedDlg.cpp:283
+#: src/muuli_wdr.cpp:470 src/muuli_wdr.cpp:1021 src/PrefsUnifiedDlg.cpp:283
 msgid "General"
 msgstr "Genel"
 
-#: src/muuli_wdr.cpp:471
+#: src/muuli_wdr.cpp:475
 msgid "Full Name :"
 msgstr "Tam Ad :"
 
-#: src/muuli_wdr.cpp:474 src/muuli_wdr.cpp:482 src/muuli_wdr.cpp:490
-#: src/muuli_wdr.cpp:502 src/muuli_wdr.cpp:510 src/muuli_wdr.cpp:518
-#: src/muuli_wdr.cpp:535 src/muuli_wdr.cpp:543 src/muuli_wdr.cpp:551
-#: src/muuli_wdr.cpp:559 src/muuli_wdr.cpp:567 src/muuli_wdr.cpp:575
-#: src/muuli_wdr.cpp:583 src/muuli_wdr.cpp:593 src/muuli_wdr.cpp:600
-#: src/muuli_wdr.cpp:622 src/muuli_wdr.cpp:630 src/muuli_wdr.cpp:638
-#: src/muuli_wdr.cpp:1032 src/muuli_wdr.cpp:1035 src/muuli_wdr.cpp:1047
-#: src/muuli_wdr.cpp:1054 src/muuli_wdr.cpp:1059 src/muuli_wdr.cpp:1066
-#: src/muuli_wdr.cpp:1071 src/muuli_wdr.cpp:1078 src/muuli_wdr.cpp:1083
-#: src/muuli_wdr.cpp:1090 src/muuli_wdr.cpp:1102 src/muuli_wdr.cpp:1112
-#: src/muuli_wdr.cpp:1119 src/muuli_wdr.cpp:1124 src/muuli_wdr.cpp:1131
-#: src/muuli_wdr.cpp:1136 src/muuli_wdr.cpp:1143 src/muuli_wdr.cpp:1157
-#: src/muuli_wdr.cpp:1164 src/muuli_wdr.cpp:1169 src/muuli_wdr.cpp:1176
-#: src/muuli_wdr.cpp:2826 src/muuli_wdr.cpp:2834 src/muuli_wdr.cpp:2842
+#: src/muuli_wdr.cpp:478 src/muuli_wdr.cpp:486 src/muuli_wdr.cpp:494
+#: src/muuli_wdr.cpp:506 src/muuli_wdr.cpp:514 src/muuli_wdr.cpp:522
+#: src/muuli_wdr.cpp:539 src/muuli_wdr.cpp:547 src/muuli_wdr.cpp:555
+#: src/muuli_wdr.cpp:563 src/muuli_wdr.cpp:571 src/muuli_wdr.cpp:579
+#: src/muuli_wdr.cpp:587 src/muuli_wdr.cpp:597 src/muuli_wdr.cpp:604
+#: src/muuli_wdr.cpp:626 src/muuli_wdr.cpp:634 src/muuli_wdr.cpp:642
+#: src/muuli_wdr.cpp:1036 src/muuli_wdr.cpp:1039 src/muuli_wdr.cpp:1051
+#: src/muuli_wdr.cpp:1058 src/muuli_wdr.cpp:1063 src/muuli_wdr.cpp:1070
+#: src/muuli_wdr.cpp:1075 src/muuli_wdr.cpp:1082 src/muuli_wdr.cpp:1087
+#: src/muuli_wdr.cpp:1094 src/muuli_wdr.cpp:1106 src/muuli_wdr.cpp:1116
+#: src/muuli_wdr.cpp:1123 src/muuli_wdr.cpp:1128 src/muuli_wdr.cpp:1135
+#: src/muuli_wdr.cpp:1140 src/muuli_wdr.cpp:1147 src/muuli_wdr.cpp:1161
+#: src/muuli_wdr.cpp:1168 src/muuli_wdr.cpp:1173 src/muuli_wdr.cpp:1180
+#: src/muuli_wdr.cpp:2839 src/muuli_wdr.cpp:2847 src/muuli_wdr.cpp:2855
 msgid "N/A"
 msgstr "N/A"
 
-#: src/muuli_wdr.cpp:480
+#: src/muuli_wdr.cpp:484
 msgid "met-File :"
 msgstr "met-Dosyası :"
 
-#: src/muuli_wdr.cpp:488
+#: src/muuli_wdr.cpp:492
 msgid "Hash :"
 msgstr "Adresleme:"
 
-#: src/muuli_wdr.cpp:500
+#: src/muuli_wdr.cpp:504
 msgid "Filesize :"
 msgstr "Dosya Boyutu :"
 
-#: src/muuli_wdr.cpp:508
+#: src/muuli_wdr.cpp:512
 msgid "Partfilestatus :"
 msgstr "Parça Dosya Durumu :"
 
-#: src/muuli_wdr.cpp:516
+#: src/muuli_wdr.cpp:520
 msgid "Last seen complete :"
 msgstr "Son Görülen Tamamlama :"
 
-#: src/muuli_wdr.cpp:524 src/Statistics.cpp:783
+#: src/muuli_wdr.cpp:528 src/Statistics.cpp:783
 msgid "Transfer"
 msgstr "Aktarım"
 
-#: src/muuli_wdr.cpp:533
+#: src/muuli_wdr.cpp:537
 msgid "Found Sources :"
 msgstr "Bulunan Kaynaklar:"
 
-#: src/muuli_wdr.cpp:541
+#: src/muuli_wdr.cpp:545
 msgid "Transferring Sources :"
 msgstr "Aktarılan Kaynaklar:"
 
-#: src/muuli_wdr.cpp:549
+#: src/muuli_wdr.cpp:553
 msgid "Filepart-Count :"
 msgstr "Dosya Parçası-Sayısı:"
 
-#: src/muuli_wdr.cpp:557
+#: src/muuli_wdr.cpp:561
 msgid "Available :"
 msgstr "Uygun:"
 
-#: src/muuli_wdr.cpp:565
+#: src/muuli_wdr.cpp:569
 msgid "Datarate :"
 msgstr "Veri Oranı:"
 
-#: src/muuli_wdr.cpp:573
+#: src/muuli_wdr.cpp:577
 msgid "Download Active Time: "
 msgstr "Aktarım Süresi: "
 
-#: src/muuli_wdr.cpp:581
+#: src/muuli_wdr.cpp:585
 msgid "Transferred :"
 msgstr "Aktarılan:"
 
-#: src/muuli_wdr.cpp:589
+#: src/muuli_wdr.cpp:593
 msgid "Completed Size :"
 msgstr "Tamamlanmış Boyut:"
 
-#: src/muuli_wdr.cpp:611
+#: src/muuli_wdr.cpp:615
 msgid "Intelligent Corruption Handling"
 msgstr "Akıllı Bozulma Yakalayıcısı"
 
-#: src/muuli_wdr.cpp:620
+#: src/muuli_wdr.cpp:624
 msgid "Lost to corruption :"
 msgstr "Bozulma ile kaybedilen:"
 
-#: src/muuli_wdr.cpp:628
+#: src/muuli_wdr.cpp:632
 msgid "Gained by compression :"
 msgstr "Sıkıştırma ile kazanılan:"
 
-#: src/muuli_wdr.cpp:636
+#: src/muuli_wdr.cpp:640
 msgid "Packages saved by I.C.H. :"
 msgstr "I.C.H ile kurtarılan paketler :"
 
-#: src/muuli_wdr.cpp:644
+#: src/muuli_wdr.cpp:648
 msgid "File Names"
 msgstr "Dosya Adları"
 
-#: src/muuli_wdr.cpp:652
+#: src/muuli_wdr.cpp:656
 msgid "Takeover"
 msgstr "Devral"
 
-#: src/muuli_wdr.cpp:659
+#: src/muuli_wdr.cpp:663
 msgid "Cleanup"
 msgstr "Temizle"
 
-#: src/muuli_wdr.cpp:673 src/muuli_wdr.cpp:729
+#: src/muuli_wdr.cpp:677 src/muuli_wdr.cpp:733
 msgid "Apply"
 msgstr "Uygula"
 
-#: src/muuli_wdr.cpp:677
+#: src/muuli_wdr.cpp:681
 msgid "Ok"
 msgstr "Tamam"
 
-#: src/muuli_wdr.cpp:699
+#: src/muuli_wdr.cpp:703
 msgid "Comment/Rate file (Text will be visible to all users)"
 msgstr "Dosyayı Yorumla/Puanla (İçerik tüm kullanıcılara gösterilecektir.)"
 
-#: src/muuli_wdr.cpp:705
+#: src/muuli_wdr.cpp:709
 msgid ""
 "For a film you can say its length, its story, language ...\\n\\nand if it's "
 "a fake, you can tell that to other users of aMule."
@@ -3433,250 +3454,250 @@ msgstr ""
 "Bir film için süresini, öyküsünü, dilini …\\n\\nve sahte bir dosya ise bunu "
 "diğer aMule kullanıcılarına bildirebilirsiniz."
 
-#: src/muuli_wdr.cpp:713
+#: src/muuli_wdr.cpp:717
 msgid "File Quality"
 msgstr "Dosya Kalitesi"
 
-#: src/muuli_wdr.cpp:718 src/OtherFunctions.cpp:216 src/OtherFunctions.cpp:222
+#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:217 src/OtherFunctions.cpp:223
 msgid "Not rated"
 msgstr "Derecelendirilmemiş"
 
-#: src/muuli_wdr.cpp:719 src/OtherFunctions.cpp:217
+#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:218
 msgid "Invalid / Corrupt / Fake"
 msgstr "Geçersiz / Bozuk / Sahte"
 
-#: src/muuli_wdr.cpp:720 src/OtherFunctions.cpp:218
+#: src/muuli_wdr.cpp:724 src/OtherFunctions.cpp:219
 msgid "Poor"
 msgstr "Zayıf"
 
-#: src/muuli_wdr.cpp:721 src/OtherFunctions.cpp:219
+#: src/muuli_wdr.cpp:725 src/OtherFunctions.cpp:220
 msgid "Fair"
 msgstr "Doğru"
 
-#: src/muuli_wdr.cpp:722 src/OtherFunctions.cpp:220
+#: src/muuli_wdr.cpp:726 src/OtherFunctions.cpp:221
 msgid "Good"
 msgstr "İyi"
 
-#: src/muuli_wdr.cpp:723 src/OtherFunctions.cpp:221
+#: src/muuli_wdr.cpp:727 src/OtherFunctions.cpp:222
 msgid "Excellent"
 msgstr "Mükemmel"
 
-#: src/muuli_wdr.cpp:726
+#: src/muuli_wdr.cpp:730
 msgid "Choose the file rating or advice users if the file is invalid ..."
 msgstr ""
 "Dosya puanlaması seçiniz veya geçersiz ise diğer kullanıcıları uyarınız."
 
-#: src/muuli_wdr.cpp:763
+#: src/muuli_wdr.cpp:767
 msgid "Refresh"
 msgstr "Yenile"
 
-#: src/muuli_wdr.cpp:786
+#: src/muuli_wdr.cpp:790
 msgid "Downloading, please wait ..."
 msgstr "Aktarılıyor, lütfen bekleyiniz …"
 
-#: src/muuli_wdr.cpp:790
+#: src/muuli_wdr.cpp:794
 msgid "Unknown size"
 msgstr "Boyut bilinmiyor"
 
-#: src/muuli_wdr.cpp:811
+#: src/muuli_wdr.cpp:815
 msgid "Required Information"
 msgstr "Gerekli Bilgiler"
 
-#: src/muuli_wdr.cpp:816
+#: src/muuli_wdr.cpp:820
 msgid "IP Address :"
 msgstr "IP Adresi:"
 
-#: src/muuli_wdr.cpp:820
+#: src/muuli_wdr.cpp:824
 msgid "Port :"
 msgstr "Port:"
 
-#: src/muuli_wdr.cpp:826
+#: src/muuli_wdr.cpp:830
 msgid "Additional Information"
 msgstr "Ek Bilgi"
 
-#: src/muuli_wdr.cpp:831
+#: src/muuli_wdr.cpp:835
 msgid "Username :"
 msgstr "Kullanıcı Adı :"
 
-#: src/muuli_wdr.cpp:835
+#: src/muuli_wdr.cpp:839
 msgid "Userhash :"
 msgstr "Kullanıcı Adreslemesi :"
 
-#: src/muuli_wdr.cpp:843 src/muuli_wdr.cpp:2189
+#: src/muuli_wdr.cpp:847 src/muuli_wdr.cpp:2202
 #: src/utils/aLinkCreator/src/alcframe.cpp:139
 msgid "Add"
 msgstr "Ekle"
 
-#: src/muuli_wdr.cpp:886
+#: src/muuli_wdr.cpp:890
 msgid "Download-Speed"
 msgstr "İndirme Hızı"
 
-#: src/muuli_wdr.cpp:902 src/muuli_wdr.cpp:939 src/muuli_wdr.cpp:2287
+#: src/muuli_wdr.cpp:906 src/muuli_wdr.cpp:943 src/muuli_wdr.cpp:2300
 msgid "Current"
 msgstr "Şimdiki"
 
-#: src/muuli_wdr.cpp:910 src/muuli_wdr.cpp:947 src/muuli_wdr.cpp:2295
+#: src/muuli_wdr.cpp:914 src/muuli_wdr.cpp:951 src/muuli_wdr.cpp:2308
 msgid "Running average"
 msgstr "Çalışma ortalaması"
 
-#: src/muuli_wdr.cpp:918 src/muuli_wdr.cpp:955 src/muuli_wdr.cpp:2303
+#: src/muuli_wdr.cpp:922 src/muuli_wdr.cpp:959 src/muuli_wdr.cpp:2316
 msgid "Session average"
 msgstr "Oturum ortalaması"
 
-#: src/muuli_wdr.cpp:923
+#: src/muuli_wdr.cpp:927
 msgid "Upload-Speed"
 msgstr "Gönderim Hızı"
 
-#: src/muuli_wdr.cpp:960
+#: src/muuli_wdr.cpp:964
 msgid "Connections"
 msgstr "Bağlantılar"
 
-#: src/muuli_wdr.cpp:976 src/muuli_wdr.cpp:1673
+#: src/muuli_wdr.cpp:980 src/muuli_wdr.cpp:1677
 msgid "Active downloads"
 msgstr "Aktif İndirmeler"
 
-#: src/muuli_wdr.cpp:984
+#: src/muuli_wdr.cpp:988
 msgid "Active connections (1:1)"
 msgstr "Aktif Bağlantılar (1:1)"
 
-#: src/muuli_wdr.cpp:992 src/muuli_wdr.cpp:1674
+#: src/muuli_wdr.cpp:996 src/muuli_wdr.cpp:1678
 msgid "Active uploads"
 msgstr "Aktif Göndermeler"
 
-#: src/muuli_wdr.cpp:997
+#: src/muuli_wdr.cpp:1001
 msgid "Statistics Tree"
 msgstr "İstatistik Ağacı"
 
-#: src/muuli_wdr.cpp:1024
+#: src/muuli_wdr.cpp:1028
 msgid "Username:"
 msgstr "Kullanıcı Adı:"
 
-#: src/muuli_wdr.cpp:1026
+#: src/muuli_wdr.cpp:1030
 msgid "Userhash:"
 msgstr "Kullanıcı Adreslemesi:"
 
-#: src/muuli_wdr.cpp:1045
+#: src/muuli_wdr.cpp:1049
 msgid "Client software:"
 msgstr "Yazılım:"
 
-#: src/muuli_wdr.cpp:1052
+#: src/muuli_wdr.cpp:1056
 msgid "Client version:"
 msgstr "Yazılım Sürümü:"
 
-#: src/muuli_wdr.cpp:1057 src/ServerWnd.cpp:263
+#: src/muuli_wdr.cpp:1061 src/ServerWnd.cpp:263
 msgid "IP address:"
 msgstr "IP :"
 
-#: src/muuli_wdr.cpp:1064
+#: src/muuli_wdr.cpp:1068
 msgid "User ID:"
 msgstr "Kullanıcı ID:"
 
-#: src/muuli_wdr.cpp:1069
+#: src/muuli_wdr.cpp:1073
 msgid "Server IP:"
 msgstr "Sunucu IP:"
 
-#: src/muuli_wdr.cpp:1076
+#: src/muuli_wdr.cpp:1080
 msgid "Server name:"
 msgstr "Sunucu:"
 
-#: src/muuli_wdr.cpp:1081
+#: src/muuli_wdr.cpp:1085
 msgid "Obfuscation:"
 msgstr "Gizleme:"
 
-#: src/muuli_wdr.cpp:1088
+#: src/muuli_wdr.cpp:1092
 msgid "Kad:"
 msgstr "Kademlia:"
 
-#: src/muuli_wdr.cpp:1095
+#: src/muuli_wdr.cpp:1099
 msgid "Transfers to client"
 msgstr "Yapılan aktarımlar"
 
-#: src/muuli_wdr.cpp:1100
+#: src/muuli_wdr.cpp:1104
 msgid "Current request:"
 msgstr "Şimdiki İstek:"
 
-#: src/muuli_wdr.cpp:1110
+#: src/muuli_wdr.cpp:1114
 msgid "Average upload rate:"
 msgstr "Ortalama gönderim oranı:"
 
-#: src/muuli_wdr.cpp:1117
+#: src/muuli_wdr.cpp:1121
 msgid "Average download rate:"
 msgstr "Ortalama aktarım oranı:"
 
-#: src/muuli_wdr.cpp:1122
+#: src/muuli_wdr.cpp:1126
 msgid "Uploaded (session):"
 msgstr "Gönderilen (oturum):"
 
-#: src/muuli_wdr.cpp:1129
+#: src/muuli_wdr.cpp:1133
 msgid "Downloaded (session):"
 msgstr "İndirilen (oturum):"
 
-#: src/muuli_wdr.cpp:1134
+#: src/muuli_wdr.cpp:1138
 msgid "Uploaded (total):"
 msgstr "Gönderilen (toplam):"
 
-#: src/muuli_wdr.cpp:1141
+#: src/muuli_wdr.cpp:1145
 msgid "Downloaded (total):"
 msgstr "İndirilen (toplam):"
 
-#: src/muuli_wdr.cpp:1148
+#: src/muuli_wdr.cpp:1152
 msgid "Scores"
 msgstr "Skor"
 
-#: src/muuli_wdr.cpp:1155
+#: src/muuli_wdr.cpp:1159
 msgid "DL/UP modifier:"
 msgstr "İND./GÖN. niteleyici:"
 
-#: src/muuli_wdr.cpp:1162
+#: src/muuli_wdr.cpp:1166
 msgid "Secure ident:"
 msgstr "Güvenli Kimlik:"
 
-#: src/muuli_wdr.cpp:1167
+#: src/muuli_wdr.cpp:1171
 msgid "Queue rank:"
 msgstr "Kuyruk sırası:"
 
-#: src/muuli_wdr.cpp:1174
+#: src/muuli_wdr.cpp:1178
 msgid "Queue score:"
 msgstr "Sıra skoru:"
 
-#: src/muuli_wdr.cpp:1198
+#: src/muuli_wdr.cpp:1202
 msgid "Nick"
 msgstr "Rumuz"
 
-#: src/muuli_wdr.cpp:1201
+#: src/muuli_wdr.cpp:1205
 msgid "https://amule-org.github.io - the multi-platform Mule"
 msgstr "https://amule-org.github.io - çok-sistemli Katır"
 
-#: src/muuli_wdr.cpp:1202
+#: src/muuli_wdr.cpp:1206
 msgid "This is the name that other users will see when connecting to you."
 msgstr "Bağlandığınızda diğerlerinin göreceği isminiz budur."
 
-#: src/muuli_wdr.cpp:1208
+#: src/muuli_wdr.cpp:1212
 msgid "Language: "
 msgstr "Dil: "
 
-#: src/muuli_wdr.cpp:1209 src/muuli_wdr.cpp:1256 src/muuli_wdr.cpp:1260
-#: src/muuli_wdr.cpp:1263
+#: src/muuli_wdr.cpp:1213 src/muuli_wdr.cpp:1260 src/muuli_wdr.cpp:1264
+#: src/muuli_wdr.cpp:1267
 msgid "The delay before showing tool-tips."
 msgstr "İpuçlarını göstermeden önce geçecek süreyi belirler."
 
-#: src/muuli_wdr.cpp:1214
+#: src/muuli_wdr.cpp:1218
 msgid "This specifies the language used on controls."
 msgstr "Arayüzde kullanılacak dil."
 
-#: src/muuli_wdr.cpp:1217
+#: src/muuli_wdr.cpp:1221
 msgid "Check for new version at startup"
 msgstr "Yeni sürümü başlangıçta denetle."
 
-#: src/muuli_wdr.cpp:1218
+#: src/muuli_wdr.cpp:1222
 msgid "Enabling this will make aMule check for new version at startup"
 msgstr "Bunu etkinleştirmek, aMule'nin yeni sürümleri aramasını sağlar."
 
-#: src/muuli_wdr.cpp:1225
+#: src/muuli_wdr.cpp:1229
 msgid "Start aMule automatically when I log in"
 msgstr "aMule'ü oturum açtığımda otomatik olarak başlat"
 
-#: src/muuli_wdr.cpp:1226
+#: src/muuli_wdr.cpp:1230
 msgid ""
 "Registers a per-user autostart entry with the OS so aMule launches at login. "
 "If you move the aMule binary, launch aMule once manually afterwards to "
@@ -3686,51 +3707,51 @@ msgstr ""
 "başı bir otomatik başlatma unsuru kaydeder. Eğer aMule ikilisini taşırsanız, "
 "sonrasında onu bir kere el ile başlatın ki bu unsur güncellensin."
 
-#: src/muuli_wdr.cpp:1229
+#: src/muuli_wdr.cpp:1233
 msgid "Start minimized"
 msgstr "Küçültülmüş başla"
 
-#: src/muuli_wdr.cpp:1230
+#: src/muuli_wdr.cpp:1234
 msgid "Enabling this makes aMule minimize itself upon start."
 msgstr "Bunu etkinleştirmek aMule'nin küçültülmüş durumda başlamasını sağlar."
 
-#: src/muuli_wdr.cpp:1233
+#: src/muuli_wdr.cpp:1237
 msgid "Prompt on exit"
 msgstr "Çıkışta uyar"
 
-#: src/muuli_wdr.cpp:1235
+#: src/muuli_wdr.cpp:1239
 msgid "Makes aMule prompt before exiting."
 msgstr "aMule'nin çıkıştan önce uyarmasını sağlar."
 
-#: src/muuli_wdr.cpp:1238
+#: src/muuli_wdr.cpp:1242
 msgid "Enable Tray Icon"
 msgstr "Sistem tablası simgesini etkinleştir."
 
-#: src/muuli_wdr.cpp:1239
+#: src/muuli_wdr.cpp:1243
 msgid "This Enables/Disables the system tray (or taskbar) icon."
 msgstr ""
 "Bu, sistem tablası (ya da görev çubuğu) simgesini Etkinleştirir/Devre dışı "
 "bırakır."
 
-#: src/muuli_wdr.cpp:1242
+#: src/muuli_wdr.cpp:1246
 msgid "Hide application window when close button is pressed"
 msgstr "Kapatma butonuna tıklandığında uygulamayı sakla"
 
-#: src/muuli_wdr.cpp:1245
+#: src/muuli_wdr.cpp:1249
 msgid "Minimize to Tray Icon"
 msgstr "Sistem tablasına küçült."
 
-#: src/muuli_wdr.cpp:1246
+#: src/muuli_wdr.cpp:1250
 msgid ""
 "Enabling this will make aMule minimize to the System Tray, rather than the "
 "taskbar."
 msgstr "Bu, aMule'nin görev çubuğu yerine sistem tablasına küçülmesini sağlar."
 
-#: src/muuli_wdr.cpp:1249
+#: src/muuli_wdr.cpp:1253
 msgid "Show notifications when finished downloading"
 msgstr "İndirme sona erdiğinde bildirimleri göster"
 
-#: src/muuli_wdr.cpp:1250
+#: src/muuli_wdr.cpp:1254
 msgid ""
 "Enabling this will make aMule to show notifications when finished "
 "downloading."
@@ -3738,19 +3759,19 @@ msgstr ""
 "Bu şık etkinleştirilirse, indirmeler sona erdiğinde aMule bildirimleri "
 "gösterecektir."
 
-#: src/muuli_wdr.cpp:1255
+#: src/muuli_wdr.cpp:1259
 msgid "Tooltip delay time: "
 msgstr "İpucu gecikme süresi: "
 
-#: src/muuli_wdr.cpp:1262
+#: src/muuli_wdr.cpp:1266
 msgid "seconds"
 msgstr "saniye"
 
-#: src/muuli_wdr.cpp:1266
+#: src/muuli_wdr.cpp:1270
 msgid "Browser Selection"
 msgstr "Tarayıcı Seçimi"
 
-#: src/muuli_wdr.cpp:1272
+#: src/muuli_wdr.cpp:1276
 msgid ""
 "Enter your browser name here. Leave this field empty to use the system "
 "default browser."
@@ -3758,78 +3779,78 @@ msgstr ""
 "Tarayıcı adını buraya giriniz. Sisteminizin ön tanımlı tarayıcısını "
 "kullanmak için boş bırakınız."
 
-#: src/muuli_wdr.cpp:1275 src/muuli_wdr.cpp:1292 src/muuli_wdr.cpp:1569
-#: src/muuli_wdr.cpp:1581 src/muuli_wdr.cpp:2502
+#: src/muuli_wdr.cpp:1279 src/muuli_wdr.cpp:1296 src/muuli_wdr.cpp:1573
+#: src/muuli_wdr.cpp:1585 src/muuli_wdr.cpp:2515
 #: src/utils/aLinkCreator/src/alcframe.cpp:136
 #: src/utils/wxCas/src/wxcasprefs.cpp:56 src/utils/wxCas/src/wxcasprefs.cpp:131
 msgid "Browse"
 msgstr "Göz at"
 
-#: src/muuli_wdr.cpp:1279
+#: src/muuli_wdr.cpp:1283
 msgid "Open in new tab if possible"
 msgstr "Mümkünse yeni sekmede aç"
 
-#: src/muuli_wdr.cpp:1281
+#: src/muuli_wdr.cpp:1285
 msgid "Open the web page in a new tab instead of in a new window when possible"
 msgstr "Web sayfasını, yeni pencere yerine mümkünse yeni sekmede açar."
 
-#: src/muuli_wdr.cpp:1285
+#: src/muuli_wdr.cpp:1289
 msgid "Video Player"
 msgstr "Ortam Çalıcısı"
 
-#: src/muuli_wdr.cpp:1312
+#: src/muuli_wdr.cpp:1316
 msgid "Bandwidth limits"
 msgstr "Bağlantı sınırları"
 
-#: src/muuli_wdr.cpp:1326
+#: src/muuli_wdr.cpp:1330
 msgid "Upload"
 msgstr "Gönderme"
 
-#: src/muuli_wdr.cpp:1334
+#: src/muuli_wdr.cpp:1338
 msgid "Slot Allocation"
 msgstr "Slot Tahsis Boyutu"
 
-#: src/muuli_wdr.cpp:1343
+#: src/muuli_wdr.cpp:1347
 msgid "Ports"
 msgstr "Portlar"
 
-#: src/muuli_wdr.cpp:1349
+#: src/muuli_wdr.cpp:1353
 msgid "Standard TCP Port "
 msgstr "Standart TCP Portu "
 
-#: src/muuli_wdr.cpp:1353
+#: src/muuli_wdr.cpp:1357
 msgid "This is the standard eD2k port and cannot be disabled."
 msgstr "Bu, standart eD2k bağlantı noktasıdır ve devre dışı bırakılamaz."
 
-#: src/muuli_wdr.cpp:1356
+#: src/muuli_wdr.cpp:1360
 msgid "UDP port for server requests (TCP+3):"
 msgstr "Sunucu istemleri için UDP Portu (TCP+3):"
 
-#: src/muuli_wdr.cpp:1358
+#: src/muuli_wdr.cpp:1362
 msgid "4665"
 msgstr "4665"
 
-#: src/muuli_wdr.cpp:1361
+#: src/muuli_wdr.cpp:1365
 msgid "Extended UDP port (Kad / global search) "
 msgstr "Genişletilmiş UDP portu (Kad / Genel arama) "
 
-#: src/muuli_wdr.cpp:1365
+#: src/muuli_wdr.cpp:1369
 msgid "This UDP port is used for extended eD2k requests and Kad network"
 msgstr "Bu UDP portu genişletilmiş eD2k istemleri ve Kad ağı için kullanılır"
 
-#: src/muuli_wdr.cpp:1368
+#: src/muuli_wdr.cpp:1372
 msgid "Enable UPnP for router port forwarding"
 msgstr "Yönlendirici port iletimi için UPnP'yi etkinleştir"
 
-#: src/muuli_wdr.cpp:1372
+#: src/muuli_wdr.cpp:1376
 msgid "UPnP TCP Port (Optional):"
 msgstr "UPnP TCP Portu (İsteğe bağlı):"
 
-#: src/muuli_wdr.cpp:1382
+#: src/muuli_wdr.cpp:1386
 msgid "Bind local address to IP (empty for any):"
 msgstr "Yerel adresi IP' ye bağla (herhangi biri için boş bırakın):"
 
-#: src/muuli_wdr.cpp:1385
+#: src/muuli_wdr.cpp:1389
 msgid ""
 "Advanced users only: If you have multiple network interfaces, enter the "
 "address of the interface to which aMule should be bound."
@@ -3837,115 +3858,115 @@ msgstr ""
 "Sadece ileri düzey kullanıcılar: Birden fazla ağ arayüzünüz varsa; aMule'nin "
 "izleyeceği arayüz adresini giriniz."
 
-#: src/muuli_wdr.cpp:1391
+#: src/muuli_wdr.cpp:1395
 msgid "Max sources per downloading file:"
 msgstr "İndirilen dosya başına en fazla kaynak sayısı:"
 
-#: src/muuli_wdr.cpp:1395
+#: src/muuli_wdr.cpp:1399
 msgid "Max simultaneous connections:"
 msgstr "En cazla eş bağlantı sayısı:"
 
-#: src/muuli_wdr.cpp:1405
+#: src/muuli_wdr.cpp:1409
 msgid "Kademlia"
 msgstr "Kademlia"
 
-#: src/muuli_wdr.cpp:1408 src/muuli_wdr.cpp:2768
+#: src/muuli_wdr.cpp:1412 src/muuli_wdr.cpp:2781
 msgid "ED2K"
 msgstr "ED2K"
 
-#: src/muuli_wdr.cpp:1415
+#: src/muuli_wdr.cpp:1419
 msgid "Autoconnect on startup"
 msgstr "Başlangıçta otomatik bağlan"
 
-#: src/muuli_wdr.cpp:1418
+#: src/muuli_wdr.cpp:1422
 msgid "Reconnect on loss"
 msgstr "Bağlantı koptuğunda yeniden bağlan"
 
-#: src/muuli_wdr.cpp:1440
+#: src/muuli_wdr.cpp:1444
 msgid "Remove dead server after"
 msgstr "Ölü sunucuları"
 
-#: src/muuli_wdr.cpp:1444
+#: src/muuli_wdr.cpp:1448
 msgid "retries"
 msgstr "denemeden sonra kaldır"
 
-#: src/muuli_wdr.cpp:1449
+#: src/muuli_wdr.cpp:1453
 msgid "Auto-update server list at startup"
 msgstr "Otomatik başlangıç"
 
-#: src/muuli_wdr.cpp:1452
+#: src/muuli_wdr.cpp:1456
 msgid "List"
 msgstr "Liste"
 
-#: src/muuli_wdr.cpp:1455
+#: src/muuli_wdr.cpp:1459
 msgid "Update server list when connecting to a server"
 msgstr "Bir sunucuya bağlandığında sunucu listesini güncelle"
 
-#: src/muuli_wdr.cpp:1458
+#: src/muuli_wdr.cpp:1462
 msgid "Update server list when a client connects"
 msgstr "Bir kullanıcı bağlandığında sunucu listesini güncelle"
 
-#: src/muuli_wdr.cpp:1461
+#: src/muuli_wdr.cpp:1465
 msgid "Use priority system"
 msgstr "Öncelik sistemini kullan"
 
-#: src/muuli_wdr.cpp:1465
+#: src/muuli_wdr.cpp:1469
 msgid "Use smart LowID check on connect"
 msgstr "Bağlanırken akıllı DüşükID denetimi yap"
 
-#: src/muuli_wdr.cpp:1469
+#: src/muuli_wdr.cpp:1473
 msgid "Safe connect"
 msgstr "Güvenli Bağlantı"
 
-#: src/muuli_wdr.cpp:1473
+#: src/muuli_wdr.cpp:1477
 msgid "Autoconnect to servers in static list only"
 msgstr "Sadece statik listesindeki sunuculara otomatikman  bağlan"
 
-#: src/muuli_wdr.cpp:1476
+#: src/muuli_wdr.cpp:1480
 msgid "Set manually added servers to High Priority"
 msgstr "Elle eklenmiş sunuculara Yüksek Öncelik ata"
 
-#: src/muuli_wdr.cpp:1494
+#: src/muuli_wdr.cpp:1498
 msgid "Intelligent Corruption Handling (I.C.H.)"
 msgstr "Akıllı Bozulma Yakalayıcısı (I.C.H.)"
 
-#: src/muuli_wdr.cpp:1497
+#: src/muuli_wdr.cpp:1501
 msgid "Enable"
 msgstr "Etkinleştir"
 
-#: src/muuli_wdr.cpp:1500
+#: src/muuli_wdr.cpp:1504
 msgid "Advanced I.C.H. trusts every hash (not recommended)"
 msgstr "Gelişmiş I.C.H. her adreslemeye güvensin. ( önerilmez )"
 
-#: src/muuli_wdr.cpp:1507
+#: src/muuli_wdr.cpp:1511
 msgid "Add files to download in pause mode"
 msgstr "Dosyaları aktarımlara duraklatılmış kipte ekle"
 
-#: src/muuli_wdr.cpp:1509
+#: src/muuli_wdr.cpp:1513
 msgid "Add files to download with auto priority"
 msgstr "Dosyaları, aktarımlara otomatik öncelikle ekle"
 
-#: src/muuli_wdr.cpp:1512
+#: src/muuli_wdr.cpp:1516
 msgid "Try to download first and last chunks first"
 msgstr "İlk ve son parçaları en önce indirmeye çalış"
 
-#: src/muuli_wdr.cpp:1515
+#: src/muuli_wdr.cpp:1519
 msgid "Start next paused file when a file completes"
 msgstr "Bir dosya tamamlandığında duraklatılan sonraki dosyaya başla"
 
-#: src/muuli_wdr.cpp:1518
+#: src/muuli_wdr.cpp:1522
 msgid "From the same category"
 msgstr "Aynı sınıftan"
 
-#: src/muuli_wdr.cpp:1520
+#: src/muuli_wdr.cpp:1524
 msgid "In alphabetic order"
 msgstr "Alfabetik sırayla"
 
-#: src/muuli_wdr.cpp:1522
+#: src/muuli_wdr.cpp:1526
 msgid "Preallocate disk space for new files"
 msgstr "Yeni dosyalar için diskte yer ayır"
 
-#: src/muuli_wdr.cpp:1523
+#: src/muuli_wdr.cpp:1527
 msgid ""
 "For new files preallocates disk space for the whole file, thus reduces "
 "fragmentation"
@@ -3953,35 +3974,35 @@ msgstr ""
 "Yeni dosyalarda, dosyanın tamamı için sabit diskte yer ayrılarak parçalanma "
 "azaltılır"
 
-#: src/muuli_wdr.cpp:1528
+#: src/muuli_wdr.cpp:1532
 msgid "Stop downloads when free disk space reaches "
 msgstr "Boş disk alanı şu kadar kaldığında aktarımları durdur "
 
-#: src/muuli_wdr.cpp:1529
+#: src/muuli_wdr.cpp:1533
 msgid "Select this if you want aMule to check your disk space"
 msgstr "aMule'nin diskteki alanı denetlemesini istiyorsanız bunu seçiniz."
 
-#: src/muuli_wdr.cpp:1533
+#: src/muuli_wdr.cpp:1537
 msgid "Enter here the min disk space desired."
 msgstr "Buraya istenilen en az disk alanını giriniz."
 
-#: src/muuli_wdr.cpp:1539
+#: src/muuli_wdr.cpp:1543
 msgid "Save 10 sources on rare files (< 20 sources)"
 msgstr "Nadir bulunan dosyalarda 10 kaynak sakla (<20 kaynak)"
 
-#: src/muuli_wdr.cpp:1543 src/Statistics.cpp:785
+#: src/muuli_wdr.cpp:1547 src/Statistics.cpp:785
 msgid "Uploads"
 msgstr "Gönderilenler"
 
-#: src/muuli_wdr.cpp:1546
+#: src/muuli_wdr.cpp:1550
 msgid "Add new shared files with auto priority"
 msgstr "Dosyaları paylaşılanlara otomatik öncelikle ekle"
 
-#: src/muuli_wdr.cpp:1563
+#: src/muuli_wdr.cpp:1567
 msgid "Destination folder for downloads"
 msgstr "İndirmeler için hedef dizin"
 
-#: src/muuli_wdr.cpp:1567
+#: src/muuli_wdr.cpp:1571
 msgid ""
 "Completed downloads are stored here. All files in this folder are "
 "automatically shared with other peers.\n"
@@ -3993,7 +4014,7 @@ msgstr ""
 "Şayet bu dizin paylaşmak istemediğiniz dosyalar da içeriyorsa, aMule'e özel "
 "bir alt dizini seçin."
 
-#: src/muuli_wdr.cpp:1570
+#: src/muuli_wdr.cpp:1574
 msgid ""
 "Pick the folder where completed downloads will be stored. All files in that "
 "folder will be shared with other peers."
@@ -4001,260 +4022,260 @@ msgstr ""
 "Tamamlanmış indirmelerin muhafaza edilecekleri dizini seçin. Bu dizindeki "
 "tüm dosyalar diğer eşler ile paylaşılacaktır."
 
-#: src/muuli_wdr.cpp:1574
+#: src/muuli_wdr.cpp:1578
 msgid "(All files in this folder are shared with other peers)"
 msgstr "(Bu dizindeki tüm dosyalar diğer eşler ile paylaşılmaktadır)"
 
-#: src/muuli_wdr.cpp:1576
+#: src/muuli_wdr.cpp:1580
 msgid "Folder for temporary download files"
 msgstr "Geçici dosyalar için dizin"
 
-#: src/muuli_wdr.cpp:1584
+#: src/muuli_wdr.cpp:1588
 msgid "Shared folders"
 msgstr "Paylaşılan dizinler"
 
-#: src/muuli_wdr.cpp:1587
+#: src/muuli_wdr.cpp:1591
 msgid "(Right click on folder icon for recursive share)"
 msgstr "(Özyinelemeli paylaşım için dizin simgesine sağ tıklayınız.)"
 
-#: src/muuli_wdr.cpp:1593
+#: src/muuli_wdr.cpp:1597
 msgid "Share hidden files"
 msgstr "Gizli dosyaları paylaş"
 
-#: src/muuli_wdr.cpp:1599
+#: src/muuli_wdr.cpp:1603
 msgid "Automatically rescan shared folders for changes"
 msgstr "Paylaşılan dizinleri değişiklikler için otomatik olarak tekrar tara"
 
-#: src/muuli_wdr.cpp:1605
+#: src/muuli_wdr.cpp:1609
 msgid "Follow symbolic links in shared folders"
 msgstr "Paylaşılan dizinlerdeki simgesel bağlantıları takip et"
 
-#: src/muuli_wdr.cpp:1624
+#: src/muuli_wdr.cpp:1628
 msgid "Graphs"
 msgstr "Grafikler"
 
-#: src/muuli_wdr.cpp:1627 src/muuli_wdr.cpp:1689
+#: src/muuli_wdr.cpp:1631 src/muuli_wdr.cpp:1693
 msgid "Update delay : 5 secs"
 msgstr "Güncelleme gecikmesi: 5 sn"
 
-#: src/muuli_wdr.cpp:1631
+#: src/muuli_wdr.cpp:1635
 msgid "Time for average graph: 100 mins"
 msgstr "Ortalama grafiği için süre: 100 dk"
 
-#: src/muuli_wdr.cpp:1635
+#: src/muuli_wdr.cpp:1639
 msgid "Connections Graph Scale: 100 "
 msgstr "Bağlantı Grafik Ölçüsü: 100 "
 
-#: src/muuli_wdr.cpp:1642
+#: src/muuli_wdr.cpp:1646
 msgid "Download graph scale:"
 msgstr "İndirme grafik ölçüsü:"
 
-#: src/muuli_wdr.cpp:1650
+#: src/muuli_wdr.cpp:1654
 msgid "Upload graph scale:"
 msgstr "Gönderme grafik ölçüsü:"
 
-#: src/muuli_wdr.cpp:1660
+#: src/muuli_wdr.cpp:1664
 msgid "Colors: "
 msgstr "Renkler: "
 
-#: src/muuli_wdr.cpp:1664
+#: src/muuli_wdr.cpp:1668
 msgid "Background"
 msgstr "Arka plan"
 
-#: src/muuli_wdr.cpp:1665
+#: src/muuli_wdr.cpp:1669
 msgid "Grid"
 msgstr "Izgara"
 
-#: src/muuli_wdr.cpp:1666
+#: src/muuli_wdr.cpp:1670
 msgid "Download current"
 msgstr "Şu anki aktarımlar"
 
-#: src/muuli_wdr.cpp:1667
+#: src/muuli_wdr.cpp:1671
 msgid "Download running average"
 msgstr "Aktarım çalışma ortalaması"
 
-#: src/muuli_wdr.cpp:1668
+#: src/muuli_wdr.cpp:1672
 msgid "Download session average"
 msgstr "Aktarım oturum ortalaması"
 
-#: src/muuli_wdr.cpp:1669
+#: src/muuli_wdr.cpp:1673
 msgid "Upload current"
 msgstr "Şu anki gönderme"
 
-#: src/muuli_wdr.cpp:1670
+#: src/muuli_wdr.cpp:1674
 msgid "Upload running average"
 msgstr "Gönderme çalışma Ortalaması"
 
-#: src/muuli_wdr.cpp:1671
+#: src/muuli_wdr.cpp:1675
 msgid "Upload session average"
 msgstr "Gönderme oturum ortalaması"
 
-#: src/muuli_wdr.cpp:1672
+#: src/muuli_wdr.cpp:1676
 msgid "Active connections"
 msgstr "Aktif bağlantılar"
 
-#: src/muuli_wdr.cpp:1675
+#: src/muuli_wdr.cpp:1679
 msgid "Systray Icon Speed Bar"
 msgstr "Sistem Tepsisi İkonu Hız Göstergesi"
 
-#: src/muuli_wdr.cpp:1676
+#: src/muuli_wdr.cpp:1680
 msgid "Kad-nodes current"
 msgstr "Şu anki Kad düğümleri"
 
-#: src/muuli_wdr.cpp:1677
+#: src/muuli_wdr.cpp:1681
 msgid "Kad-nodes running"
 msgstr "İşlemdeki Kad-düğümleri"
 
-#: src/muuli_wdr.cpp:1678
+#: src/muuli_wdr.cpp:1682
 msgid "Kad-nodes session"
 msgstr "Oturumdaki Kad-düğümleri"
 
-#: src/muuli_wdr.cpp:1682 src/muuli_wdr.cpp:2062
+#: src/muuli_wdr.cpp:1686 src/muuli_wdr.cpp:2075
 msgid "Select"
 msgstr "Seçiniz"
 
-#: src/muuli_wdr.cpp:1686
+#: src/muuli_wdr.cpp:1690
 msgid "Tree"
 msgstr "Ağaç"
 
-#: src/muuli_wdr.cpp:1696
+#: src/muuli_wdr.cpp:1700
 msgid "Number of Client Versions shown (0=unlimited)"
 msgstr "Gösterilen Yazılım Sürümü Sayısı (0=sınırsız)"
 
-#: src/muuli_wdr.cpp:1721
+#: src/muuli_wdr.cpp:1725
 msgid "!!! WARNING !!!"
 msgstr "!!! UYARI !!!"
 
-#: src/muuli_wdr.cpp:1733
+#: src/muuli_wdr.cpp:1737
 msgid "Max new connections / 5 secs"
 msgstr "En fazla yeni bağlantı / 5 sn"
 
-#: src/muuli_wdr.cpp:1738
+#: src/muuli_wdr.cpp:1742
 msgid "File Buffer Size: 240000 bytes"
 msgstr "Dosya Tampon Boyutu: 240000 bayt"
 
-#: src/muuli_wdr.cpp:1742
+#: src/muuli_wdr.cpp:1746
 msgid "Upload Queue Size: 5000 clients"
 msgstr "Gönderme Sıra Boyutu: 5000 kullanıcı"
 
-#: src/muuli_wdr.cpp:1746
+#: src/muuli_wdr.cpp:1750
 msgid "Server connection refresh interval: Disable"
 msgstr "Sunucu bağlantısı yenileme sıklığı: devre dışı"
 
-#: src/muuli_wdr.cpp:1750
+#: src/muuli_wdr.cpp:1754
 msgid "Disable computer's timed standby mode"
 msgstr "Bilgisayarın devre dışı kalma kipini etkisiz hale getir"
 
-#: src/muuli_wdr.cpp:1769
+#: src/muuli_wdr.cpp:1773
 msgid "Skin to use: "
 msgstr "Kullanılacak kaplama: "
 
-#: src/muuli_wdr.cpp:1781
+#: src/muuli_wdr.cpp:1785
 #, fuzzy
 msgid "Colour scheme: "
 msgstr "Renkler: "
 
-#: src/muuli_wdr.cpp:1788 src/utils/wxCas/src/wxcasframe.cpp:142
+#: src/muuli_wdr.cpp:1792 src/utils/wxCas/src/wxcasframe.cpp:142
 msgid "System"
 msgstr "Sistem"
 
-#: src/muuli_wdr.cpp:1789
+#: src/muuli_wdr.cpp:1793
 msgid "Light"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1790
+#: src/muuli_wdr.cpp:1794
 msgid "Dark"
 msgstr ""
 
-#: src/muuli_wdr.cpp:1793
+#: src/muuli_wdr.cpp:1806
 msgid ""
 "Menus and some native controls keep the system colours; the lists, panels "
 "and graphs follow this setting."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1796
+#: src/muuli_wdr.cpp:1809
 msgid "Show \"Fast eD2k Links Handler\" in every window."
 msgstr "\"Hızlı eD2k Bağlantı Yakalayıcısı\"nı her pencerede göster.."
 
-#: src/muuli_wdr.cpp:1799
+#: src/muuli_wdr.cpp:1812
 msgid "Show extended info on categories tabs"
 msgstr "Sınıf sekmelerinde genişletilmiş bilgi göster."
 
-#: src/muuli_wdr.cpp:1802
+#: src/muuli_wdr.cpp:1815
 msgid "Show application version on title"
 msgstr "Başlık çubuğunda uygulama sürümünü göster"
 
-#: src/muuli_wdr.cpp:1804
+#: src/muuli_wdr.cpp:1817
 msgid "Show transfer rates on title"
 msgstr "Başlık çubuğunda aktarım oranlarını göster."
 
-#: src/muuli_wdr.cpp:1806
+#: src/muuli_wdr.cpp:1819
 msgid "Before application name"
 msgstr "Uygulama adından önce"
 
-#: src/muuli_wdr.cpp:1808
+#: src/muuli_wdr.cpp:1821
 msgid "After application name"
 msgstr "Uygulama adından sonra"
 
-#: src/muuli_wdr.cpp:1811
+#: src/muuli_wdr.cpp:1824
 msgid "Show overhead bandwidth"
 msgstr "Ek yük ağ genişliğini göster"
 
-#: src/muuli_wdr.cpp:1815
+#: src/muuli_wdr.cpp:1828
 msgid "Vertical toolbar orientation"
 msgstr "Dikey araç çubuğu yerleşimi"
 
-#: src/muuli_wdr.cpp:1822
+#: src/muuli_wdr.cpp:1835
 #, fuzzy
 msgid "Show a flag for clients"
 msgstr "İstemciler için ülke bayraklarını göster"
 
-#: src/muuli_wdr.cpp:1823
+#: src/muuli_wdr.cpp:1836
 msgid ""
 "Every peer flies the same colours. There is no country lookup in this build."
 msgstr ""
 
-#: src/muuli_wdr.cpp:1825
+#: src/muuli_wdr.cpp:1838
 msgid "Download Queue Files"
 msgstr "Sıradaki Dosyaları İndir"
 
-#: src/muuli_wdr.cpp:1828
+#: src/muuli_wdr.cpp:1841
 msgid "Show progress percentage"
 msgstr "İşlem yüzdesini göster"
 
-#: src/muuli_wdr.cpp:1834
+#: src/muuli_wdr.cpp:1847
 msgid "Show progress bar"
 msgstr "İşlem çubuğunu göster"
 
-#: src/muuli_wdr.cpp:1837
+#: src/muuli_wdr.cpp:1850
 msgid "Flat"
 msgstr "Düz"
 
-#: src/muuli_wdr.cpp:1841
+#: src/muuli_wdr.cpp:1854
 msgid "Round"
 msgstr "Yuvarlatılmış"
 
-#: src/muuli_wdr.cpp:1844
+#: src/muuli_wdr.cpp:1857
 msgid "Auto-sort files (high CPU)"
 msgstr "Dosyaları otomatik sırala (yüksek CPU)"
 
-#: src/muuli_wdr.cpp:1846
+#: src/muuli_wdr.cpp:1859
 msgid "aMule will sort the columns in your download list automatically"
 msgstr "aMule aktarım listenizdeki sütunları otomatikman sıralayacaktır."
 
-#: src/muuli_wdr.cpp:1863
+#: src/muuli_wdr.cpp:1876
 msgid "External Connection Parameters"
 msgstr "Dışarıdan Bağlantı Parametreleri"
 
-#: src/muuli_wdr.cpp:1866
+#: src/muuli_wdr.cpp:1879
 msgid "Accept external connections"
 msgstr "Dışarıdan bağlantıları kabul et."
 
-#: src/muuli_wdr.cpp:1873
+#: src/muuli_wdr.cpp:1886
 msgid "IP of the listening interface:"
 msgstr "Dinlenen arayüzün IP' si:"
 
-#: src/muuli_wdr.cpp:1876
+#: src/muuli_wdr.cpp:1889
 msgid ""
 "Enter here a valid ip in the a.b.c.d format for the listening EC interface. "
 "An empty field or 0.0.0.0 will mean any interface."
@@ -4262,115 +4283,115 @@ msgstr ""
 "Dinleme EC arayüzü için a.b.c.d biçiminde geçerli bir ip giriniz. Boş "
 "bırakılan alan veya 0.0.0.0 arayüz yok demektir."
 
-#: src/muuli_wdr.cpp:1882 src/muuli_wdr.cpp:1928
+#: src/muuli_wdr.cpp:1895 src/muuli_wdr.cpp:1941
 msgid "TCP port:"
 msgstr "TCP portu:"
 
-#: src/muuli_wdr.cpp:1888
+#: src/muuli_wdr.cpp:1901
 msgid "Enable UPnP port forwarding on the EC port"
 msgstr "EC portuna UPnP port yönlendirmesi etkin."
 
-#: src/muuli_wdr.cpp:1892 src/muuli_wdr.cpp:2640
+#: src/muuli_wdr.cpp:1905 src/muuli_wdr.cpp:2653
 #: src/utils/wxCas/src/wxcasprefs.cpp:188
 msgid "Password"
 msgstr "Şifre"
 
-#: src/muuli_wdr.cpp:1898
+#: src/muuli_wdr.cpp:1911
 msgid "Web server parameters"
 msgstr "Web sunucusu değerleri"
 
-#: src/muuli_wdr.cpp:1901
+#: src/muuli_wdr.cpp:1914
 msgid "Run webserver on startup"
 msgstr "Başlangıçta web sunucusunu başlat"
 
-#: src/muuli_wdr.cpp:1907
+#: src/muuli_wdr.cpp:1920
 msgid "Web template"
 msgstr "Web şablonu"
 
-#: src/muuli_wdr.cpp:1912
+#: src/muuli_wdr.cpp:1925
 msgid "Full rights password"
 msgstr "Tam hak şifresi"
 
-#: src/muuli_wdr.cpp:1916
+#: src/muuli_wdr.cpp:1929
 msgid "Enable Low rights User"
 msgstr "Düşük hakka sahip kullanıcıyı etkin kıl."
 
-#: src/muuli_wdr.cpp:1921
+#: src/muuli_wdr.cpp:1934
 msgid "Low rights password"
 msgstr "Düşük hak şifresi"
 
-#: src/muuli_wdr.cpp:1935
+#: src/muuli_wdr.cpp:1948
 msgid "Enable UPnP port forwarding of the web server port"
 msgstr "Web sunucu portunun UPnp port iletimini etkinleştir"
 
-#: src/muuli_wdr.cpp:1940
+#: src/muuli_wdr.cpp:1953
 msgid "Web server UPnP TCP port (Optional)"
 msgstr "Web sunucusu UPnp TCP portu (İsteğe bağlı)"
 
-#: src/muuli_wdr.cpp:1948
+#: src/muuli_wdr.cpp:1961
 msgid "Page Refresh Time (in secs)"
 msgstr "Sayfa yenileme zamanı (sn)"
 
-#: src/muuli_wdr.cpp:1955
+#: src/muuli_wdr.cpp:1968
 msgid "Enable Gzip compression"
 msgstr "Gzip sıkıştırmayı etkinleştir."
 
-#: src/muuli_wdr.cpp:1986 src/muuli_wdr.cpp:2069 src/ServerWnd.cpp:232
+#: src/muuli_wdr.cpp:1999 src/muuli_wdr.cpp:2082 src/ServerWnd.cpp:232
 #: src/ServerWnd.cpp:237
 msgid "OK"
 msgstr "Tamam"
 
-#: src/muuli_wdr.cpp:1988
+#: src/muuli_wdr.cpp:2001
 msgid "Click here to apply any changes made to the preferences."
 msgstr "Ayarlarda yapılan değişikliklerin uygulanması için buraya tıklayınız."
 
-#: src/muuli_wdr.cpp:1991
+#: src/muuli_wdr.cpp:2004
 msgid "Reset any changes made to the preferences."
 msgstr "Ayarlarda yapılan değişiklikleri sil."
 
-#: src/muuli_wdr.cpp:2013
+#: src/muuli_wdr.cpp:2026
 msgid "Title :"
 msgstr "Başlık :"
 
-#: src/muuli_wdr.cpp:2020
+#: src/muuli_wdr.cpp:2033
 msgid "Comment :"
 msgstr "Yorum:"
 
-#: src/muuli_wdr.cpp:2027
+#: src/muuli_wdr.cpp:2040
 msgid "Incoming Dir :"
 msgstr "Gelen Dosyalar Dizini :"
 
-#: src/muuli_wdr.cpp:2036
+#: src/muuli_wdr.cpp:2049
 msgid "Change priority for new assigned files :"
 msgstr "Yeni eklenen dosyalar için öncelikleri değiştir:"
 
-#: src/muuli_wdr.cpp:2040
+#: src/muuli_wdr.cpp:2053
 msgid "Don't change"
 msgstr "Değiştirme"
 
-#: src/muuli_wdr.cpp:2052
+#: src/muuli_wdr.cpp:2065
 msgid "Select color for this Category (currently selected) :"
 msgstr "Bu sınıf için renk seçiniz (varsayılan) :"
 
-#: src/muuli_wdr.cpp:2117 src/muuli_wdr.cpp:2139
+#: src/muuli_wdr.cpp:2130 src/muuli_wdr.cpp:2152
 #: src/utils/wxCas/src/wxcasframe.cpp:133
 #: src/utils/wxCas/src/wxcasframe.cpp:137
 msgid "Reset"
 msgstr "Sıfırla"
 
-#: src/muuli_wdr.cpp:2118 src/muuli_wdr.cpp:2140
+#: src/muuli_wdr.cpp:2131 src/muuli_wdr.cpp:2153
 msgid "Click this button to reset the log."
 msgstr "Günlük kayıtlarını silmek için bu düğmeye basınız."
 
-#: src/muuli_wdr.cpp:2160
+#: src/muuli_wdr.cpp:2173
 msgid "Click on this button to update the servers list from URL ..."
 msgstr "Sunucu listesini İnternet'den güncellemek için bu düğmeye basınız…"
 
-#: src/muuli_wdr.cpp:2164
+#: src/muuli_wdr.cpp:2177
 msgid "Server list"
 msgstr "Sunucu"
 
-#: src/muuli_wdr.cpp:2168
+#: src/muuli_wdr.cpp:2181
 msgid ""
 "Enter the url to a server.met file here and press the button to the left to "
 "update the list of known servers."
@@ -4378,55 +4399,55 @@ msgstr ""
 "Adresi server.met dosyasına buradan giriniz. Sonra, bilinen sunucuları "
 "güncellemek için soldaki düğmeye tıklayınız."
 
-#: src/muuli_wdr.cpp:2173
+#: src/muuli_wdr.cpp:2186
 msgid "Add server manually: Name"
 msgstr "Sunucuyu elle ekle: İsim"
 
-#: src/muuli_wdr.cpp:2176
+#: src/muuli_wdr.cpp:2189
 msgid "Enter the name of the new server here"
 msgstr "Yeni sunucunun adını buraya giriniz."
 
-#: src/muuli_wdr.cpp:2178 src/ServerWnd.cpp:188
+#: src/muuli_wdr.cpp:2191 src/ServerWnd.cpp:188
 msgid "IP:Port"
 msgstr "IP:Port"
 
-#: src/muuli_wdr.cpp:2181
+#: src/muuli_wdr.cpp:2194
 msgid "Enter the IP of the server here, using the x.x.x.x format."
 msgstr "Yeni sunucun IP numarasını x.x.x.x biçiminde buraya giriniz."
 
-#: src/muuli_wdr.cpp:2187
+#: src/muuli_wdr.cpp:2200
 msgid "Enter the port of the server here."
 msgstr "Sunucunu portunu buraya giriniz."
 
-#: src/muuli_wdr.cpp:2190
+#: src/muuli_wdr.cpp:2203
 msgid "Add manually a server (fill fields to the left before) ..."
 msgstr "Sunucuyu elle ekle (önce soldaki alanları doldurunuz) …"
 
-#: src/muuli_wdr.cpp:2219
+#: src/muuli_wdr.cpp:2232
 msgid "aMule Log"
 msgstr "aMule Günlüğü"
 
-#: src/muuli_wdr.cpp:2223
+#: src/muuli_wdr.cpp:2236
 msgid "Server Info"
 msgstr "Sunucu Bilgisi"
 
-#: src/muuli_wdr.cpp:2227
+#: src/muuli_wdr.cpp:2240
 msgid "ED2K Info"
 msgstr "ED2K Bilgileri"
 
-#: src/muuli_wdr.cpp:2231
+#: src/muuli_wdr.cpp:2244
 msgid "Kad Info"
 msgstr "Kademlia Bilgileri"
 
-#: src/muuli_wdr.cpp:2259
+#: src/muuli_wdr.cpp:2272
 msgid "Click on this button to update the nodes list from URL ..."
 msgstr "Düğüm listesini İnternet'den güncellemek için bu düğmeye tıklayınız."
 
-#: src/muuli_wdr.cpp:2263
+#: src/muuli_wdr.cpp:2276
 msgid "Nodes (0)"
 msgstr "Düğümler (0)"
 
-#: src/muuli_wdr.cpp:2267
+#: src/muuli_wdr.cpp:2280
 msgid ""
 "Enter the url to a nodes.dat file here and press the button to the left to "
 "update the list of known nodes."
@@ -4434,54 +4455,54 @@ msgstr ""
 "Bilinen düğümleri güncellemek için buraya adresi giriniz ve soldaki düğmeye "
 "tıklayınız."
 
-#: src/muuli_wdr.cpp:2270
+#: src/muuli_wdr.cpp:2283
 msgid "Nodes stats"
 msgstr "Düğüm istatistikleri"
 
-#: src/muuli_wdr.cpp:2310
+#: src/muuli_wdr.cpp:2323
 msgid "Bootstrap"
 msgstr "Ön Yükleme"
 
-#: src/muuli_wdr.cpp:2313
+#: src/muuli_wdr.cpp:2326
 msgid "New node"
 msgstr "Yeni düğüm"
 
-#: src/muuli_wdr.cpp:2318
+#: src/muuli_wdr.cpp:2331
 msgid "IP:"
 msgstr "IP:"
 
-#: src/muuli_wdr.cpp:2338
+#: src/muuli_wdr.cpp:2351
 msgid "Port:"
 msgstr "Port:"
 
-#: src/muuli_wdr.cpp:2349
+#: src/muuli_wdr.cpp:2362
 msgid "Bootstrap from known clients"
 msgstr "Bilinen kullanıcılardan Ön Yükleme"
 
-#: src/muuli_wdr.cpp:2352
+#: src/muuli_wdr.cpp:2365
 msgid "Disconnect Kad"
 msgstr "Kad Bağlantısını Kes"
 
-#: src/muuli_wdr.cpp:2386
+#: src/muuli_wdr.cpp:2399
 msgid "Use Secure User Identification"
 msgstr "Güvenli Kullanıcı Kimlik Doğrulamasını Kullan"
 
-#: src/muuli_wdr.cpp:2388
+#: src/muuli_wdr.cpp:2401
 msgid ""
 "It is recommended to enable this option. You will not receive credits if SUI "
 "is not enabled."
 msgstr ""
 "Bu seçeneği aktifleştirmeniz önerilir. SUI aktif değilse, kredi alamazsınız."
 
-#: src/muuli_wdr.cpp:2390
+#: src/muuli_wdr.cpp:2403
 msgid "Protocol Obfuscation"
 msgstr "Protokol Gizleme"
 
-#: src/muuli_wdr.cpp:2393
+#: src/muuli_wdr.cpp:2406
 msgid "Support Protocol Obfuscation"
 msgstr "Protokol Gizleme etkin"
 
-#: src/muuli_wdr.cpp:2395
+#: src/muuli_wdr.cpp:2408
 msgid ""
 "This option enabled Protocol Obfuscation, and makes aMule accept obfuscated "
 "connections from other clients."
@@ -4489,11 +4510,11 @@ msgstr ""
 "Bu seçenek Protokol Gizleme'yi etkinleştirir ve aMule'nin gizlenmiş "
 "bağlantıları kabul etmesini sağlar."
 
-#: src/muuli_wdr.cpp:2397
+#: src/muuli_wdr.cpp:2410
 msgid "Use obfuscation for outgoing connections"
 msgstr "Giden bağlantılar için gizleme kullan"
 
-#: src/muuli_wdr.cpp:2399
+#: src/muuli_wdr.cpp:2412
 msgid ""
 "This option makes aMule use Protocol Obfuscation when connecting other "
 "clients/servers."
@@ -4501,11 +4522,11 @@ msgstr ""
 "Bu seçenek diğer kullanıcı veya sunucularla olan bağlantılarda Protokol "
 "Gizleme'yi etkinleştirir."
 
-#: src/muuli_wdr.cpp:2401
+#: src/muuli_wdr.cpp:2414
 msgid "Accept only obfuscated connections"
 msgstr "Sadece gizlenmiş bağlantıları kabul et"
 
-#: src/muuli_wdr.cpp:2402
+#: src/muuli_wdr.cpp:2415
 msgid ""
 "This option makes aMule only accept obfuscated connections. You will have "
 "less sources, but all your traffic will be obfuscated"
@@ -4513,81 +4534,81 @@ msgstr ""
 "Bu seçenek aMule'nin sadece gizlenmiş bağlantıları kabul etmesini sağlar. "
 "Daha az kaynak bulursunuz; ancak tüm trafiğiniz de karartılmış olur."
 
-#: src/muuli_wdr.cpp:2407
+#: src/muuli_wdr.cpp:2420
 msgid "Everybody"
 msgstr "Herkes"
 
-#: src/muuli_wdr.cpp:2409
+#: src/muuli_wdr.cpp:2422
 msgid "No one"
 msgstr "Hiç kimse"
 
-#: src/muuli_wdr.cpp:2411
+#: src/muuli_wdr.cpp:2424
 msgid "Who can see my shared files:"
 msgstr "Paylaşılan dosyalarımı kim görebilir:"
 
-#: src/muuli_wdr.cpp:2412
+#: src/muuli_wdr.cpp:2425
 msgid "Select who can request to view a list of your shared files."
 msgstr "Paylaşılan dosyalarınızı kime göstereceğinizi seçiniz."
 
-#: src/muuli_wdr.cpp:2414
+#: src/muuli_wdr.cpp:2427
 msgid "IP-Filtering"
 msgstr "IP_Süzme"
 
-#: src/muuli_wdr.cpp:2421
+#: src/muuli_wdr.cpp:2434
 msgid "Filter clients"
 msgstr "Kullanıcıları Süz"
 
-#: src/muuli_wdr.cpp:2423
+#: src/muuli_wdr.cpp:2436
 msgid ""
 "Enable filtering of the client IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "~/.aMule/ipfilter.dat dosyasında tanımlanan kullanıcı IP'lerini süzmeyi "
 "etkinleştir."
 
-#: src/muuli_wdr.cpp:2425
+#: src/muuli_wdr.cpp:2438
 msgid "Filter servers"
 msgstr "Sunucuları süz"
 
-#: src/muuli_wdr.cpp:2427
+#: src/muuli_wdr.cpp:2440
 msgid ""
 "Enable filtering of the server IPs defined in the file ~/.aMule/ipfilter.dat."
 msgstr ""
 "~/.aMule/ipfilter.dat dosyasında tanımlanan sunucu IP'lerini süzmeyi "
 "etkinleştir."
 
-#: src/muuli_wdr.cpp:2431
+#: src/muuli_wdr.cpp:2444
 msgid "Reload List"
 msgstr "Listeyi yeniden yükle"
 
-#: src/muuli_wdr.cpp:2432
+#: src/muuli_wdr.cpp:2445
 msgid "Reload the list of IPs to filter from the file ~/.aMule/ipfilter.dat"
 msgstr "~/.aMule/ipfilter.dat dosyasından IP'leri süzgece yeniden yükle."
 
-#: src/muuli_wdr.cpp:2438
+#: src/muuli_wdr.cpp:2451
 msgid "URL:"
 msgstr "Adres:"
 
-#: src/muuli_wdr.cpp:2442
+#: src/muuli_wdr.cpp:2455
 msgid "Update now"
 msgstr "Şimdi güncelle"
 
-#: src/muuli_wdr.cpp:2445
+#: src/muuli_wdr.cpp:2458
 msgid "Auto-update ipfilter at startup"
 msgstr "Ip süzgecini başlangıçta otomatikman güncelle."
 
-#: src/muuli_wdr.cpp:2449
+#: src/muuli_wdr.cpp:2462
 msgid "Filtering Level:"
 msgstr "Süzme Seviyesi:"
 
-#: src/muuli_wdr.cpp:2455
+#: src/muuli_wdr.cpp:2468
 msgid "Always filter LAN IPs"
 msgstr "Her zaman LAN IP'lerini süz."
 
-#: src/muuli_wdr.cpp:2458
+#: src/muuli_wdr.cpp:2471
 msgid "Paranoid handling of non-matching IPs"
 msgstr "Uyuşmayan IP'lere şüpheci yaklaşım."
 
-#: src/muuli_wdr.cpp:2460
+#: src/muuli_wdr.cpp:2473
 msgid ""
 "Rejects packet if the client ip is different from the ip where the packet is "
 "received from. Use with caution."
@@ -4595,11 +4616,11 @@ msgstr ""
 "Paketin alındığı ip ile kullanıcı ip numarası farklıysa paket reddedilir. "
 "Dikkatli kullanın."
 
-#: src/muuli_wdr.cpp:2462
+#: src/muuli_wdr.cpp:2475
 msgid "Use system-wide ipfilter.dat if available"
 msgstr "Varsa, sistem geneli ipfilter.dat kullan"
 
-#: src/muuli_wdr.cpp:2463
+#: src/muuli_wdr.cpp:2476
 msgid ""
 "If there's no local ipfilter.dat found, allow usage of a system-wide "
 "ipfilter file."
@@ -4607,11 +4628,11 @@ msgstr ""
 "Yerel bir ipfilter.dat dosyası bulunamazsa, sistem geneli ipfilter "
 "kullanımına izin ver."
 
-#: src/muuli_wdr.cpp:2480
+#: src/muuli_wdr.cpp:2493
 msgid "Enable Online-Signature"
 msgstr "Çevrimiçi-İmza' yı Etkinleştir"
 
-#: src/muuli_wdr.cpp:2482
+#: src/muuli_wdr.cpp:2495
 msgid ""
 "Enables the writing of the OS file, which can be used by external apps to "
 "create signatures and the like."
@@ -4619,216 +4640,216 @@ msgstr ""
 "Diğer uygulamaların imzalar ve benzerlerini  oluşturabilmesi için "
 "kullanabileceği Çev.İmza dosyasını yazmayı etkinleştirir."
 
-#: src/muuli_wdr.cpp:2486
+#: src/muuli_wdr.cpp:2499
 msgid "Update Frequency (Secs):"
 msgstr "Güncelleme Sıklığı (Sn.):"
 
-#: src/muuli_wdr.cpp:2489
+#: src/muuli_wdr.cpp:2502
 msgid "Change the frequency (in seconds) of Online Signature updates."
 msgstr ""
 "Çevrim içi İmza güncellemeleri için (saniye bazında) sıklığı değiştirir."
 
-#: src/muuli_wdr.cpp:2497
+#: src/muuli_wdr.cpp:2510
 msgid "Save online signature file in: "
 msgstr "Çevrim içi imza dosyasını buraya sakla: "
 
-#: src/muuli_wdr.cpp:2503
+#: src/muuli_wdr.cpp:2516
 msgid ""
 "Click here to select the directory containing the the Online Signature files."
 msgstr "Çevrim içi İmza dosyalarını içeren dizini seçiniz."
 
-#: src/muuli_wdr.cpp:2523
+#: src/muuli_wdr.cpp:2536
 msgid "Filter incoming messages (except current chat):"
 msgstr "Gelen iletileri süz (o anki sohbet dışında.)"
 
-#: src/muuli_wdr.cpp:2525
+#: src/muuli_wdr.cpp:2538
 msgid "Filter all messages"
 msgstr "Hepsini süz."
 
-#: src/muuli_wdr.cpp:2527
+#: src/muuli_wdr.cpp:2540
 msgid "Filter messages from people not on your friend list"
 msgstr "Arkadaş listesindekiler dışında herkesi süz."
 
-#: src/muuli_wdr.cpp:2529
+#: src/muuli_wdr.cpp:2542
 msgid "Filter messages from unknown clients"
 msgstr "Bilinmeyen yazılımlardan gelenleri süz."
 
-#: src/muuli_wdr.cpp:2531
+#: src/muuli_wdr.cpp:2544
 msgid "Filter messages containing (use ',' as separator):"
 msgstr "Şu içerikteki iletileri süz (ayraç olarak ','  kullanınız.):"
 
-#: src/muuli_wdr.cpp:2534 src/muuli_wdr.cpp:2545
+#: src/muuli_wdr.cpp:2547 src/muuli_wdr.cpp:2558
 msgid "add here the words amule should filter and block messages including it"
 msgstr ""
 "buraya ekleyeceğiniz sözcükleri içeren iletiler aMule tarafından engellenir."
 
-#: src/muuli_wdr.cpp:2536
+#: src/muuli_wdr.cpp:2549
 msgid "Show received messages in the log"
 msgstr "Günlükte alınan iletileri göster"
 
-#: src/muuli_wdr.cpp:2539
+#: src/muuli_wdr.cpp:2552
 msgid "Comments"
 msgstr "Yorumlar"
 
-#: src/muuli_wdr.cpp:2542
+#: src/muuli_wdr.cpp:2555
 msgid "Filter comments containing (use ',' as separator):"
 msgstr "Şu içerikteki iletileri süz (ayraç olarak ',' kullanınız.):"
 
-#: src/muuli_wdr.cpp:2565
+#: src/muuli_wdr.cpp:2578
 msgid "Enable authentication"
 msgstr "Yetkilendirmeyi etkinleştir."
 
-#: src/muuli_wdr.cpp:2566
+#: src/muuli_wdr.cpp:2579
 msgid "Enable/disable username/password authentication"
 msgstr "Kullanıcı adı/şifre yetkilendirmeyi etkinleştir/devre dışı bırak."
 
-#: src/muuli_wdr.cpp:2569
+#: src/muuli_wdr.cpp:2582
 msgid "Username: "
 msgstr "Kullanıcı adı: "
 
-#: src/muuli_wdr.cpp:2572
+#: src/muuli_wdr.cpp:2585
 msgid "The username to use to connect to the proxy"
 msgstr "Vekil sunucuya bağlanmak için gerekli kullanıcı adı"
 
-#: src/muuli_wdr.cpp:2574
+#: src/muuli_wdr.cpp:2587
 msgid "Password:"
 msgstr "Şifre:"
 
-#: src/muuli_wdr.cpp:2577
+#: src/muuli_wdr.cpp:2590
 msgid "The password to use to connect to the proxy"
 msgstr "Vekil sunucuya bağlanmak için gerekli şifre"
 
-#: src/muuli_wdr.cpp:2579
+#: src/muuli_wdr.cpp:2592
 msgid "Enable Proxy"
 msgstr "Vekil sunucuyu Etkinleştir."
 
-#: src/muuli_wdr.cpp:2580
+#: src/muuli_wdr.cpp:2593
 msgid "Enable/disable proxy support"
 msgstr "Vekil sunucu desteğini etkinleştir/devre dışı bırak"
 
-#: src/muuli_wdr.cpp:2583
+#: src/muuli_wdr.cpp:2596
 msgid "Proxy type:"
 msgstr "Vekil sunucu Türü:"
 
-#: src/muuli_wdr.cpp:2594
+#: src/muuli_wdr.cpp:2607
 msgid "Proxy host:"
 msgstr "Vekil sunucu makine:"
 
-#: src/muuli_wdr.cpp:2597
+#: src/muuli_wdr.cpp:2610
 msgid "The proxy host name"
 msgstr "Vekil sunucu makine adı"
 
-#: src/muuli_wdr.cpp:2599
+#: src/muuli_wdr.cpp:2612
 msgid "Proxy port:"
 msgstr "Vekil sunucu Portu:"
 
-#: src/muuli_wdr.cpp:2602
+#: src/muuli_wdr.cpp:2615
 msgid "The proxy port"
 msgstr "Vekil sunucu portu"
 
-#: src/muuli_wdr.cpp:2621
+#: src/muuli_wdr.cpp:2634
 msgid "Connect to:"
 msgstr "Bağlan:"
 
-#: src/muuli_wdr.cpp:2630
+#: src/muuli_wdr.cpp:2643
 msgid "Login to remote amule"
 msgstr "Uzaktan aMule'ye giriş yapınız."
 
-#: src/muuli_wdr.cpp:2635
+#: src/muuli_wdr.cpp:2648
 msgid "User name"
 msgstr "Kullanıcı adı"
 
-#: src/muuli_wdr.cpp:2646
+#: src/muuli_wdr.cpp:2659
 msgid "Remember those settings"
 msgstr "Bu ayarları hatırla"
 
-#: src/muuli_wdr.cpp:2649
+#: src/muuli_wdr.cpp:2662
 msgid "Force ZLIB compression"
 msgstr "ZLIB sıkıştırmasını zorla"
 
-#: src/muuli_wdr.cpp:2673
+#: src/muuli_wdr.cpp:2686
 msgid "Enable Verbose Debug-Logging."
 msgstr "Fazladan Hata Çıktısı Kaydını Etkinleştir."
 
-#: src/muuli_wdr.cpp:2675
+#: src/muuli_wdr.cpp:2688
 msgid "Only to Logfile"
 msgstr "Sadece Kütük Dosyasına"
 
-#: src/muuli_wdr.cpp:2677
+#: src/muuli_wdr.cpp:2690
 msgid "Message Categories:"
 msgstr "İleti Sınıfları:"
 
-#: src/muuli_wdr.cpp:2701 src/PartFileConvertDlg.cpp:155
+#: src/muuli_wdr.cpp:2714 src/PartFileConvertDlg.cpp:155
 msgid "Waiting..."
 msgstr "Bekliyor…"
 
-#: src/muuli_wdr.cpp:2721
+#: src/muuli_wdr.cpp:2734
 msgid "Add imports"
 msgstr "İçe aktarımları ekle"
 
-#: src/muuli_wdr.cpp:2724
+#: src/muuli_wdr.cpp:2737
 msgid "Retry selected"
 msgstr "Seçileni tekrar dene"
 
-#: src/muuli_wdr.cpp:2726
+#: src/muuli_wdr.cpp:2739
 msgid "Remove selected"
 msgstr "Seçileni çıkar"
 
-#: src/muuli_wdr.cpp:2789
+#: src/muuli_wdr.cpp:2802
 msgid "Event Types"
 msgstr "Olay Türleri"
 
-#: src/muuli_wdr.cpp:2808
+#: src/muuli_wdr.cpp:2821
 msgid "Statistics and queued clients for selected file(s) : Session / All time"
 msgstr ""
 "Seçili dosya(lar) için kuyruktaki istemciler ve istatistikler: Oturum / "
 "Bütün zamanlar"
 
-#: src/muuli_wdr.cpp:2832
+#: src/muuli_wdr.cpp:2845
 msgid "Active Uploads"
 msgstr "Etkin Göndermeler"
 
-#: src/muuli_wdr.cpp:2846
+#: src/muuli_wdr.cpp:2859
 msgid "Percent of total files"
 msgstr "Toplam dosyaların yüzdesi"
 
-#: src/muuli_wdr.cpp:2885
+#: src/muuli_wdr.cpp:2898
 msgid "All files"
 msgstr "Tüm dosyalar"
 
-#: src/muuli_wdr.cpp:2886
+#: src/muuli_wdr.cpp:2899
 msgid "Selected files"
 msgstr "Seçilen dosyalar"
 
-#: src/muuli_wdr.cpp:2887
+#: src/muuli_wdr.cpp:2900
 msgid "Active uploads only"
 msgstr "Sadece aktif Göndermeler"
 
-#: src/muuli_wdr.cpp:2889
+#: src/muuli_wdr.cpp:2902
 msgid "Show Clients for"
 msgstr "Kullanıcıları Göster"
 
-#: src/muuli_wdr.cpp:2891
+#: src/muuli_wdr.cpp:2904
 msgid "Reload:"
 msgstr "Yeniden yükle:"
 
-#: src/muuli_wdr.cpp:2895
+#: src/muuli_wdr.cpp:2908
 msgid "Reload your shared files"
 msgstr "Paylaşılan dosyalarınızı yeniden yükleyin"
 
-#: src/muuli_wdr.cpp:2957
+#: src/muuli_wdr.cpp:2970
 msgid "Send"
 msgstr "Gönder"
 
-#: src/muuli_wdr.cpp:2958
+#: src/muuli_wdr.cpp:2971
 msgid "Sends the specified message."
 msgstr "Belirlenen iletiyi gönderir."
 
-#: src/muuli_wdr.cpp:2962
+#: src/muuli_wdr.cpp:2975
 msgid "Close this chat-session."
 msgstr "Bu sohbet oturumunu kapatır."
 
-#: src/muuli_wdr.cpp:2985
+#: src/muuli_wdr.cpp:2998
 msgid "Connect to any server and/or Kad"
 msgstr "Herhangi bir sunucuya ve/veya Kad'a bağlan."
 
@@ -4837,95 +4858,95 @@ msgstr "Herhangi bir sunucuya ve/veya Kad'a bağlan."
 msgid "Disabled [%s]"
 msgstr "Devre dışı [%s]"
 
-#: src/OtherFunctions.cpp:61
+#: src/OtherFunctions.cpp:62
 msgid "byte"
 msgid_plural "bytes"
 msgstr[0] "bayt"
 msgstr[1] "bayt"
 
-#: src/OtherFunctions.cpp:63
+#: src/OtherFunctions.cpp:64
 msgid "kB"
 msgstr "kB"
 
-#: src/OtherFunctions.cpp:69
+#: src/OtherFunctions.cpp:70
 msgid "TB"
 msgstr "TB"
 
-#: src/OtherFunctions.cpp:79
+#: src/OtherFunctions.cpp:80
 msgid "k"
 msgstr "k"
 
-#: src/OtherFunctions.cpp:81
+#: src/OtherFunctions.cpp:82
 msgid "M"
 msgstr "M"
 
-#: src/OtherFunctions.cpp:83
+#: src/OtherFunctions.cpp:84
 msgid "G"
 msgstr "G"
 
-#: src/OtherFunctions.cpp:85
+#: src/OtherFunctions.cpp:86
 msgid "T"
 msgstr "T"
 
-#: src/OtherFunctions.cpp:92
+#: src/OtherFunctions.cpp:93
 msgid "byte/sec"
 msgid_plural "bytes/sec"
 msgstr[0] "bayt/sn"
 msgstr[1] "bayt/sn"
 
-#: src/OtherFunctions.cpp:96
+#: src/OtherFunctions.cpp:97
 msgid "MB/s"
 msgstr "MB/s"
 
-#: src/OtherFunctions.cpp:105 src/OtherFunctions.cpp:108
+#: src/OtherFunctions.cpp:106 src/OtherFunctions.cpp:109
 msgid "secs"
 msgstr "sn"
 
-#: src/OtherFunctions.cpp:112
+#: src/OtherFunctions.cpp:113
 msgid "mins"
 msgstr "dk"
 
-#: src/OtherFunctions.cpp:115 src/OtherFunctions.cpp:119
+#: src/OtherFunctions.cpp:116 src/OtherFunctions.cpp:120
 msgid "hours"
 msgstr "saat"
 
-#: src/OtherFunctions.cpp:118
+#: src/OtherFunctions.cpp:119
 msgid "Days"
 msgstr "Gün"
 
-#: src/OtherFunctions.cpp:626
+#: src/OtherFunctions.cpp:627
 msgid "all"
 msgstr "tümü"
 
-#: src/OtherFunctions.cpp:627
+#: src/OtherFunctions.cpp:628
 msgid "all others"
 msgstr "diğerleri"
 
-#: src/OtherFunctions.cpp:628 src/TransferWnd.cpp:345
+#: src/OtherFunctions.cpp:629 src/TransferWnd.cpp:345
 msgid "Incomplete"
 msgstr "Tamamlanmamış"
 
-#: src/OtherFunctions.cpp:634 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
+#: src/OtherFunctions.cpp:635 src/PartFile.cpp:4289 src/TransferWnd.cpp:351
 msgid "Stopped"
 msgstr "Durduruldu"
 
-#: src/OtherFunctions.cpp:635 src/TransferWnd.cpp:356
+#: src/OtherFunctions.cpp:636 src/TransferWnd.cpp:356
 msgid "Video"
 msgstr "Görüntü"
 
-#: src/OtherFunctions.cpp:637 src/TransferWnd.cpp:358
+#: src/OtherFunctions.cpp:638 src/TransferWnd.cpp:358
 msgid "Archive"
 msgstr "Sıkıştırılmış"
 
-#: src/OtherFunctions.cpp:640 src/TransferWnd.cpp:361
+#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:361
 msgid "Text"
 msgstr "Belge"
 
-#: src/OtherFunctions.cpp:641 src/TransferWnd.cpp:352
+#: src/OtherFunctions.cpp:642 src/TransferWnd.cpp:352
 msgid "Active"
 msgstr "Etkin"
 
-#: src/OtherFunctions.cpp:1059
+#: src/OtherFunctions.cpp:1071
 #, c-format
 msgid "Using config dir: %s"
 msgstr "Kullanılan yapılandırma dizini: %s"
@@ -4973,7 +4994,7 @@ msgstr "Aktarım ekleniyor ve yeni parça dosyası kaydediliyor."
 msgid "Import partfiles"
 msgstr "Parça dosyalarını içe aktar"
 
-#: src/PartFileConvertDlg.cpp:94
+#: src/PartFileConvertDlg.cpp:94 src/PlaylistImportDlg.cpp:193
 msgid "State"
 msgstr "Durum"
 
@@ -5220,6 +5241,239 @@ msgstr "İndirildi"
 #, c-format
 msgid "ERROR: Failed to open partfile '%s'"
 msgstr "HATA: Parça dosyası '%s' açılamıyor"
+
+#: src/Playlist.cpp:310
+msgid "No list of tracks was found in this file."
+msgstr ""
+
+#: src/Playlist.cpp:339
+msgid "This playlist holds no track with a title."
+msgstr ""
+
+#: src/Playlist.cpp:356
+msgid "The file could not be opened."
+msgstr ""
+
+#: src/Playlist.cpp:364
+msgid "The file could not be read as UTF-8 text."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:131 src/PlaylistImportDlg.cpp:593
+#: src/PlaylistImportDlg.cpp:630 src/PlaylistImportDlg.cpp:636
+#, fuzzy
+msgid "Import a playlist"
+msgstr "Parça dosyalarını içe aktar"
+
+#: src/PlaylistImportDlg.cpp:157
+msgid "Choose a playlist file to begin."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:158
+msgid ""
+"Choose a playlist file to begin. This build has no tick boxes, so the "
+"highlighted rows are the ones that get downloaded."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:176
+msgid "Playlist:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:181
+#, fuzzy
+msgid "Browse..."
+msgstr "Göz at"
+
+#: src/PlaylistImportDlg.cpp:190
+msgid "#"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:191
+#, fuzzy
+msgid "Title"
+msgstr "Başlık :"
+
+#: src/PlaylistImportDlg.cpp:192
+msgid "Artist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:194
+msgid "Best match"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:219
+msgid "Seconds per track:"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:227
+msgid ""
+"A global search does not stop when it has found something: it asks every "
+"server it knows, one every 750 ms. This is how long a track is given before "
+"the queue moves on."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:232
+#, fuzzy
+msgid "Category:"
+msgstr "Sınıf"
+
+#: src/PlaylistImportDlg.cpp:235 src/SearchDlg.cpp:711
+#: src/SearchListCtrl.cpp:669
+msgid "Main"
+msgstr "Ana"
+
+#: src/PlaylistImportDlg.cpp:244
+msgid "Tick all found"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:247
+#, fuzzy
+msgid "Start searching"
+msgstr "Arama uyarısı."
+
+#: src/PlaylistImportDlg.cpp:252
+#, fuzzy
+msgid "Download ticked"
+msgstr "İndirildi"
+
+#: src/PlaylistImportDlg.cpp:341
+msgid "Search for this track by hand..."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:349
+msgid "Tick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:351
+msgid "Untick the highlighted rows"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:355
+msgid "Tick all found\tCtrl+A"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:356
+msgid "Tick none"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:357
+#, fuzzy
+msgid "Invert the ticks"
+msgstr "Sonuçları tersine çevir"
+
+#: src/PlaylistImportDlg.cpp:384
+msgid ""
+"The search panel is ready, but this import is using the one search the "
+"network allows. Stop it to search by hand."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:463 src/PlaylistImportDlg.cpp:536
+#, fuzzy
+msgid "waiting"
+msgstr "Bekliyor"
+
+#: src/PlaylistImportDlg.cpp:526
+#, fuzzy
+msgid "queued"
+msgstr "Sıraya girdi"
+
+#: src/PlaylistImportDlg.cpp:528
+#, fuzzy
+msgid "found"
+msgstr "Yuvarlatılmış"
+
+#: src/PlaylistImportDlg.cpp:530
+msgid "already have"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:532
+#, fuzzy
+msgid "not found"
+msgstr "Dosya bulunamadı."
+
+#: src/PlaylistImportDlg.cpp:534 src/PlaylistImportDlg.cpp:709
+#, fuzzy
+msgid "searching..."
+msgstr "Adresleniyor…"
+
+#: src/PlaylistImportDlg.cpp:580
+msgid "Choose a playlist"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:581
+msgid "Playlist files (*.json)|*.json|All files (*.*)|*.*"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:592
+#, c-format
+msgid ""
+"This playlist could not be read:\n"
+"\n"
+"%s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:611
+#, c-format
+msgid "\"%s\": %u track. Only lossless files will be kept."
+msgid_plural "\"%s\": %u tracks. Only lossless files will be kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:635
+#, fuzzy
+msgid "Not connected to an eD2k server."
+msgstr "Sunucuya yeniden bağlan"
+
+#: src/PlaylistImportDlg.cpp:667
+msgid "Done."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:698
+#, c-format
+msgid "Playlist import: %s"
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:712
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s"
+msgstr "ParçaDosyası %u, %u'da kaydediliyor"
+
+#: src/PlaylistImportDlg.cpp:826
+#, fuzzy, c-format
+msgid "Searching %u of %u: %s (%ds of %ds)"
+msgstr "ParçaDosyası %u, %u'da kaydediliyor"
+
+#: src/PlaylistImportDlg.cpp:856
+#, fuzzy
+msgid "Stopped."
+msgstr "Durduruldu"
+
+#: src/PlaylistImportDlg.cpp:880
+#, c-format
+msgid "%s %u of %u tracks have a lossless candidate."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:885
+#, c-format
+msgid "%u was skipped: aMule already has it."
+msgid_plural "%u were skipped: aMule already has them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/PlaylistImportDlg.cpp:928
+msgid "Nothing was ticked, so nothing was queued."
+msgstr ""
+
+#: src/PlaylistImportDlg.cpp:932
+#, fuzzy, c-format
+msgid "%u track sent to the download queue."
+msgid_plural "%u tracks sent to the download queue."
+msgstr[0] "İndirme sırasını göster."
+msgstr[1] "İndirme sırasını göster."
+
+#: src/PlaylistImportDlg.cpp:942
+#, fuzzy
+msgid "Closed."
+msgstr "Kapat"
 
 #: src/Preferences.cpp:633
 msgid "System default"
@@ -5784,21 +6038,21 @@ msgstr "%u dizin tarandı…"
 msgid "Reloading shared files: %u files scanned"
 msgstr "Paylaşılmış dosyalar yeniden yükleniyor: %u dosya tarandı"
 
-#: src/SearchDlg.cpp:282
+#: src/SearchDlg.cpp:291
 msgid "It's impossible to search when both eD2k and Kademlia are disabled."
 msgstr ""
 "Hem eD2k hem de Kademlia devre dışı bırakıldığında arama yapmak mümkün "
 "değildir."
 
-#: src/SearchDlg.cpp:283
+#: src/SearchDlg.cpp:292
 msgid "Search error"
 msgstr "Arama hatası"
 
-#: src/SearchDlg.cpp:432
+#: src/SearchDlg.cpp:441
 msgid "Kad search: requested wider results from one more peer."
 msgstr "Kad araması: bir eşten daha daha geniş sonuçlar talep edildi."
 
-#: src/SearchDlg.cpp:438
+#: src/SearchDlg.cpp:447
 msgid ""
 "Kad search: no peer left to reask for more results (cap reached or no "
 "responses yet)."
@@ -5806,19 +6060,15 @@ msgstr ""
 "Kad araması: daha fazla sonucu tekrar talep edecek eş kalmadı (sınıra "
 "ulaşıldı veya henüz cevap alınamadı)."
 
-#: src/SearchDlg.cpp:543
+#: src/SearchDlg.cpp:589
 msgid "Min size must be smaller than max size. Max size ignored."
 msgstr ""
 "En küçük boyut, en büyük boyuttan küçük olmalıdır. En büyük boyut göz ardı "
 "ediliyor."
 
-#: src/SearchDlg.cpp:544 src/SearchDlg.cpp:603
+#: src/SearchDlg.cpp:590 src/SearchDlg.cpp:651
 msgid "Search warning"
 msgstr "Arama uyarısı."
-
-#: src/SearchDlg.cpp:663 src/SearchListCtrl.cpp:669
-msgid "Main"
-msgstr "Ana"
 
 #: src/SearchList.cpp:313
 msgid "Kad search can't be done if Kad is not running"
@@ -7242,6 +7492,7 @@ msgid "Execute a search."
 msgstr "Kad araması yapar."
 
 #: src/TextClient.cpp:1050
+#, fuzzy
 msgid ""
 "A search type has to be specified by giving the type:\n"
 "    GLOBAL\n"
@@ -7251,7 +7502,7 @@ msgid ""
 "\n"
 "Optional filters can be added before, after, or interleaved with\n"
 "the search keyword(s):\n"
-"    --type <Audio|Video|Image|Doc|Pro|Arc|Iso>\n"
+"    --type <Audio|AudioHD|Video|VideoHD|Image|Doc|Pro|Arc|Iso>\n"
 "    --extension <ext>      (alias: --ext)\n"
 "    --avail <N>            minimum number of sources\n"
 "    --min-size <N[KMG]>    smallest file size; K=1024, M=K*1024, G=M*1024\n"
