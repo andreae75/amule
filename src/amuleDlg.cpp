@@ -79,6 +79,7 @@
 #include "TransferWnd.h"			// Needed for CTransferWnd
 #ifndef CLIENT_GUI
 #include "PartFileConvertDlg.h"
+#include "PlaylistImportDlg.h"		// Needed for CPlaylistImportDlg
 #endif
 #include "IPFilter.h"
 
@@ -239,6 +240,7 @@ wxBEGIN_EVENT_TABLE(CamuleDlg, wxFrame)
 	// View menu: pane visibility toggles + layout reset.
 	EVT_MENU_RANGE(MP_VIEW_PANE_FIRST, MP_VIEW_PANE_LAST, CamuleDlg::OnViewPane)
 	EVT_MENU(MP_VIEW_RESET_LAYOUT, CamuleDlg::OnResetLayout)
+	EVT_MENU(MP_IMPORT_PLAYLIST, CamuleDlg::OnImportPlaylist)
 
 wxEND_EVENT_TABLE()
 
@@ -266,6 +268,7 @@ m_chatwnd(NULL),
 m_statisticswnd(NULL),
 m_kademliawnd(NULL),
 m_prefsDialog(NULL),
+m_playlistImportDlg(NULL),
 m_srv_split_pos(0),
 m_imagelist(16,16),
 m_tblist(32,32),
@@ -666,8 +669,12 @@ void CamuleDlg::CreateViewMenu()
 	viewMenu->AppendSeparator();
 	viewMenu->Append(MP_VIEW_RESET_LAYOUT, _("&Reset Layout"));
 
+	wxMenu* toolsMenu = new wxMenu;
+	toolsMenu->Append(MP_IMPORT_PLAYLIST, _("&Import a playlist..."));
+
 	wxMenuBar* bar = new wxMenuBar;
 	bar->Append(viewMenu, _("&View"));
+	bar->Append(toolsMenu, _("&Tools"));
 	SetMenuBar(bar);
 
 	SyncViewMenu();
@@ -734,6 +741,47 @@ void CamuleDlg::OnViewPane(wxCommandEvent& ev)
 void CamuleDlg::OnResetLayout(wxCommandEvent& WXUNUSED(ev))
 {
 	ApplyDefaultPerspective();
+}
+
+
+void CamuleDlg::RevealPane(DialogType type)
+{
+	wxWindow* win = PaneWindow(type);
+	if (!win) {
+		return;
+	}
+
+	wxAuiPaneInfo& pane = m_auiMgr.GetPane(win);
+	if (!pane.IsOk()) {
+		return;
+	}
+
+	// Shown and raised, not toggled: this is for code that wants a view in
+	// front of the user, and a pane that was already open must not be sent
+	// away by the very thing meant to bring it forward.
+	if (!pane.IsShown()) {
+		pane.Show(true);
+	}
+	if (pane.IsFloating() && (pane.frame != NULL)) {
+		pane.frame->Raise();
+	}
+
+	m_auiMgr.Update();
+	SyncViewMenu();
+}
+
+
+void CamuleDlg::OnImportPlaylist(wxCommandEvent& WXUNUSED(ev))
+{
+	// One window, kept alive once opened: an import takes the better part
+	// of an hour and its results are worth coming back to, so closing it
+	// hides it (see CPlaylistImportDlg::OnCloseWindow).
+	if (m_playlistImportDlg == NULL) {
+		m_playlistImportDlg = new CPlaylistImportDlg(this);
+	}
+
+	m_playlistImportDlg->Show();
+	m_playlistImportDlg->Raise();
 }
 
 

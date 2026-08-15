@@ -35,6 +35,7 @@
 #include <wx/stdpaths.h>			// Do_not_auto_remove
 #include <common/StringFunctions.h>
 #include <common/ClientVersion.h>
+#include <common/Macros.h>			// Needed for itemsof
 #include <common/MD5Sum.h>
 #include <common/Path.h>
 #include "Logger.h"
@@ -659,6 +660,7 @@ public:
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".aif",   ED2KFT_AUDIO));		// Audio Interchange File Format
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".aifc",  ED2KFT_AUDIO));		// Audio Interchange File Format
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".aiff",  ED2KFT_AUDIO));		// Audio Interchange File Format
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".alac",  ED2KFT_AUDIO));		// Apple Lossless Audio Codec File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".amf",   ED2KFT_AUDIO));		// DSMI Advanced Module Format
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".amr",   ED2KFT_AUDIO));		// Adaptive Multi-Rate Codec File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ams",   ED2KFT_AUDIO));		// Extreme Tracker Module
@@ -669,6 +671,9 @@ public:
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".cda",   ED2KFT_AUDIO));		// CD Audio Track
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dbm",   ED2KFT_AUDIO));
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dmf",   ED2KFT_AUDIO));		// Delusion Digital Music File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dff",   ED2KFT_AUDIO));		// DSDIFF Audio File (DSD)
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dsd",   ED2KFT_AUDIO));		// Raw DSD Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dsf",   ED2KFT_AUDIO));		// DSD Stream File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dsm",   ED2KFT_AUDIO));		// Digital Sound Module
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dts",   ED2KFT_AUDIO));		// DTS Encoded Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".far",   ED2KFT_AUDIO));		// Farandole Composer Module
@@ -694,18 +699,24 @@ public:
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".nst",   ED2KFT_AUDIO));		// NoiseTracker
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ogg",   ED2KFT_AUDIO));		// Ogg Vorbis Compressed Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".okt",   ED2KFT_AUDIO));		// Oktalyzer Module (Amiga)
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ofr",   ED2KFT_AUDIO));		// OptimFROG Lossless Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ofs",   ED2KFT_AUDIO));		// OptimFROG DualStream Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".psm",   ED2KFT_AUDIO));		// Protracker Studio Module
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ptm",   ED2KFT_AUDIO));		// PolyTracker Module
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ra",    ED2KFT_AUDIO));		// Real Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".rmi",   ED2KFT_AUDIO));		// MIDI File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".s3m",   ED2KFT_AUDIO));		// Scream Tracker 3 Module
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".shn",   ED2KFT_AUDIO));		// Shorten Lossless Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".snd",   ED2KFT_AUDIO));		// Audio File (Sun, Unix)
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".stm",   ED2KFT_AUDIO));		// Scream Tracker 2 Module
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".tak",   ED2KFT_AUDIO));		// Tom's Lossless Audio Kompressor File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".tta",   ED2KFT_AUDIO));		// True Audio Lossless Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ult",   ED2KFT_AUDIO));		// UltraTracker
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".umx",   ED2KFT_AUDIO));		// Unreal Music Package
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".wav",   ED2KFT_AUDIO));		// WAVE Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".wma",   ED2KFT_AUDIO));		// Windows Media Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".wow",   ED2KFT_AUDIO));		// Grave Composer audio tracker
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".wv",    ED2KFT_AUDIO));		// WavPack Lossless Audio File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".xm",    ED2KFT_AUDIO));		// Fasttracker 2 Extended Module
 
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".3g2",   ED2KFT_VIDEO));		// 3GPP Multimedia File
@@ -741,6 +752,7 @@ public:
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mpeg",  ED2KFT_VIDEO));		// MPEG Video File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mpg",   ED2KFT_VIDEO));		// MPEG Video File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mps",   ED2KFT_VIDEO));		// MPEG Video File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mts",   ED2KFT_VIDEO));		// AVCHD Video Transport Stream
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mpv",   ED2KFT_VIDEO));		// MPEG Video File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mpv1",  ED2KFT_VIDEO));		// MPEG-1 Video File
 		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".mpv2",  ED2KFT_VIDEO));		// MPEG-2 Video File

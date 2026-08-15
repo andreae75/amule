@@ -571,10 +571,21 @@ bool CSearchList::AddToList(CSearchFile* toadd, bool clientResponse)
 
 	// If the result was not the type the user wanted, drop it.
 	if ((clientResponse == false) && !m_resultType.IsEmpty()) {
-		if (GetFileTypeByName(toadd->GetFileName()) != m_resultType) {
+		const wxString resultType = GetFileTypeByName(toadd->GetFileName());
+		bool typeMatches;
+		if (m_resultType == ED2KFTSTR_AUDIO_HD) {
+			// HD audio is an audio result in one of the lossless formats
+			typeMatches = (resultType == ED2KFTSTR_AUDIO) && IsHDAudioFileName(toadd->GetFileName());
+		} else if (m_resultType == ED2KFTSTR_VIDEO_HD) {
+			typeMatches = (resultType == ED2KFTSTR_VIDEO) && IsHDVideoFileName(toadd->GetFileName());
+		} else {
+			typeMatches = (resultType == m_resultType);
+		}
+
+		if (!typeMatches) {
 			AddDebugLogLineN(logSearch,
 				CFormat( "Dropped result type %s != %s, file %s" )
-					% GetFileTypeByName(toadd->GetFileName())
+					% resultType
 					% m_resultType
 					% toadd->GetFileName());
 
@@ -693,6 +704,13 @@ CSearchList::CMemFilePtr CSearchList::CreateSearchData(CSearchParams& params, Se
 		// eDonkeyHybrid 0.48 uses *no* type for iso/nrg/cue/img files
 		// www.filedonkey.com uses type "Pro" for CD-image files
 		typeText = ED2KFTSTR_PROGRAM;
+	} else if (typeText == ED2KFTSTR_AUDIO_HD){
+		// The network knows no HD audio: search for audio, the lossless
+		// formats are then filtered out of the results in AddToList().
+		typeText = ED2KFTSTR_AUDIO;
+	} else if (typeText == ED2KFTSTR_VIDEO_HD){
+		// Same for HD video: search for video, filter in AddToList().
+		typeText = ED2KFTSTR_VIDEO;
 	}
 
 	// Must write parametercount - 1 parameter headers
@@ -938,9 +956,9 @@ CSearchList::CMemFilePtr CSearchList::CreateSearchData(CSearchParams& params, Se
 			}
 		}
 
-		if (!params.typeText.IsEmpty()) {
+		if (!typeText.IsEmpty()) {
 			// Type is always ASCII string
-			target.WriteMetaDataSearchParamASCII(FT_FILETYPE, params.typeText);
+			target.WriteMetaDataSearchParamASCII(FT_FILETYPE, typeText);
 		}
 
 		if (params.minSize > 0) {

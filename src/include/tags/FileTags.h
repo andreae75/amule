@@ -131,6 +131,8 @@
 #define	ED2KFTSTR_PROGRAM		wxT("Pro")
 #define	ED2KFTSTR_ARCHIVE		wxT("Arc")	// *Mule internal use only
 #define	ED2KFTSTR_CDIMAGE		wxT("Iso")	// *Mule internal use only
+#define	ED2KFTSTR_AUDIO_HD		wxT("AudioHD")	// *Mule internal use only, searched as "Audio"
+#define	ED2KFTSTR_VIDEO_HD		wxT("VideoHD")	// *Mule internal use only, searched as "Video"
 
 // Additional media meta data tags from eDonkeyHybrid (note also the uppercase/lowercase)
 #define	FT_ED2K_MEDIA_ARTIST		"Artist"	// <string>

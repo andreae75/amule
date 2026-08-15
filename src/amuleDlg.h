@@ -50,6 +50,7 @@ class CSearchDlg;
 class CChatWnd;
 class CKadDlg;
 class CKadRoutingWnd;
+class CPlaylistImportDlg;
 class PrefsUnifiedDlg;
 
 
@@ -71,6 +72,9 @@ struct PageType {
 #define MP_VIEW_PANE_FIRST	4020
 #define MP_VIEW_PANE_LAST	4029
 #define MP_VIEW_RESET_LAYOUT	4030
+
+// Tools menu
+#define MP_IMPORT_PLAYLIST	4031
 
 
 #define DEFAULT_SIZE_X  800
@@ -214,6 +218,8 @@ public:
 	CKadRoutingWnd*		m_kadroutingwnd;
 	//! Pointer to the current preference dialog, if any.
 	PrefsUnifiedDlg*	m_prefsDialog;
+	//! The playlist importer, created the first time it is asked for.
+	CPlaylistImportDlg*	m_playlistImportDlg;
 
 	int			m_srv_split_pos;
 
@@ -224,6 +230,16 @@ protected:
 	void OnToolBarButton(wxCommandEvent& ev);
 	void OnViewPane(wxCommandEvent& ev);
 	void OnResetLayout(wxCommandEvent& ev);
+	void OnImportPlaylist(wxCommandEvent& ev);
+
+public:
+	/**
+	 * Brings a docked view in front of the user, opening it if it was
+	 * closed. Unlike the View menu's toggle this never hides anything.
+	 */
+	void RevealPane(DialogType type);
+
+protected:
 	void OnAboutButton(wxCommandEvent& ev);
 
 	/**

@@ -36,6 +36,8 @@
 // Include private header
 #include "muuli_wdr.h"
 
+#include "config.h"			// Needed for ENABLE_DARK_THEME
+
 #include <wx/intl.h>
 
 // Euro sign hack of the year
@@ -224,16 +226,18 @@ wxSizer *searchDlg( wxWindow *parent, bool call_fit, bool set_sizer )
     item13->Add( item14, wxSizerFlags().CenterVertical().Border(wxALL, 5) );
     wxString strs15[] = 
     {
-        _("Any"), 
-        _("Archives"), 
-        _("Audio"), 
-        _("CD-Images"), 
-        _("Pictures"), 
-        _("Programs"), 
-        _("Texts"), 
-        _("Videos")
+        _("Any"),
+        _("Archives"),
+        _("Audio"),
+        _("Audio (HD)"),
+        _("CD-Images"),
+        _("Pictures"),
+        _("Programs"),
+        _("Texts"),
+        _("Videos"),
+        _("Videos (HD)")
     };
-    wxChoice *item15 = new wxChoice( parent, IDC_TypeSearch, wxDefaultPosition, wxDefaultSize, 8, strs15, 0 );
+    wxChoice *item15 = new wxChoice( parent, IDC_TypeSearch, wxDefaultPosition, wxDefaultSize, 10, strs15, 0 );
     item13->Add( item15, wxSizerFlags().Expand().CenterVertical().Border(wxALL, 5) );
     wxStaticLine *item16 = new wxStaticLine( parent, -1, wxDefaultPosition, wxDefaultSize, wxLI_VERTICAL );
     item13->Add( item16, wxSizerFlags(1).CenterHorizontal().Border(wxALL, 5) );
@@ -1789,7 +1793,16 @@ wxSizer *PreferencesGuiTweaksTab( wxWindow *parent, bool call_fit, bool set_size
         _("Light"),
         _("Dark")
     };
-    wxChoice *itemCSChoice = new wxChoice( parent, IDC_COLOURSCHEME, wxDefaultPosition, wxSize(200,-1), 3, strsCS, 0 );
+    // Dark is offered only when it is built; without ENABLE_DARK_THEME the
+    // entry is left out of the choice rather than left in to do nothing.
+    // The string stays in the array so the enum and the indices keep
+    // matching, and so the catalogs do not churn when it comes back.
+#ifdef ENABLE_DARK_THEME
+    const int countCS = 3;
+#else
+    const int countCS = 2;
+#endif
+    wxChoice *itemCSChoice = new wxChoice( parent, IDC_COLOURSCHEME, wxDefaultPosition, wxSize(200,-1), countCS, strsCS, 0 );
     itemCSChoice->SetToolTip( _("Menus and some native controls keep the system colours; the lists, panels and graphs follow this setting.") );
     itemCS->Add( itemCSChoice, wxSizerFlags().Center().Border(wxLEFT|wxRIGHT, 0) );
     item0->Add( itemCS, wxSizerFlags().Expand().CenterVertical().Border(wxTOP|wxBOTTOM, 5) );

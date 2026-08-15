@@ -54,6 +54,8 @@ src/OtherFunctions.cpp
 src/PartFileConvert.cpp
 src/PartFileConvertDlg.cpp
 src/PartFile.cpp
+src/Playlist.cpp
+src/PlaylistImportDlg.cpp
 src/Preferences.cpp
 src/PrefsUnifiedDlg.cpp
 src/SearchDlg.cpp

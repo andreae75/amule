@@ -1055,7 +1055,7 @@ void CamulecmdApp::OnInitCommandSet()
 				  "\n"
 				  "Optional filters can be added before, after, or interleaved with\n"
 				  "the search keyword(s):\n"
-				  "    --type <Audio|Video|Image|Doc|Pro|Arc|Iso>\n"
+				  "    --type <Audio|AudioHD|Video|VideoHD|Image|Doc|Pro|Arc|Iso>\n"
 				  "    --extension <ext>      (alias: --ext)\n"
 				  "    --avail <N>            minimum number of sources\n"
 				  "    --min-size <N[KMG]>    smallest file size; K=1024, M=K*1024, G=M*1024\n"

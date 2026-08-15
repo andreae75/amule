@@ -77,6 +77,8 @@ if (BUILD_MONOLITHIC OR BUILD_REMOTEGUI)
 		KadRoutingWnd.cpp
 		MuleTrayIcon.cpp
 		OScopeCtrl.cpp
+		Playlist.cpp
+		PlaylistImportDlg.cpp
 		PrefsUnifiedDlg.cpp
 		SearchDlg.cpp
 		SearchListCtrl.cpp

@@ -1,7 +1,9 @@
 add_library (mulecommon STATIC
 	FileFunctions.cpp
 	Format.cpp
+	JsonReader.cpp
 	MD5Sum.cpp
+	MediaFormats.cpp
 	MuleDebug.cpp
 	Path.cpp
 	strerror_r.c
