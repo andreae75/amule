@@ -14,6 +14,66 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.6.0 — 2026-08-15
+
+### Added
+- **Two more entries in the search File Type list: *Audio (HD)* and *Videos (HD)*.**
+  The eD2k network has no file type for high definition — a search can ask for
+  audio or for video and no more — so these are internal pseudo-types
+  (`AudioHD`, `VideoHD`) carried in the search parameters, translated to the
+  real type before the packet goes out, and used to narrow the results on this
+  side. The same trick `Arc` and `Iso` have always used, so they travel over
+  EC unchanged and work from `amulegui` and from `amulecmd --type AudioHD`.
+  HD audio is the lossless formats, the DSD family included; HD video is a
+  modern container **and** a name that does not advertise an SD source, because
+  a DVDRip remuxed into an mkv is still a DVDRip. Ten lossless extensions the
+  type table had never heard of (`.wv .tta .tak .shn .ofr .ofs .dsf .dff .dsd
+  .alac`, plus `.mts` for video) were being dropped even by an ordinary audio
+  search, and are now recognised.
+- **Import a playlist** (Tools menu). Reads a JSON playlist — the shape Apple
+  Music exports, forgivingly — and searches the network for each track in turn,
+  one at a time because that is all `CSearchList` allows. What it finds goes
+  into a review list with the best candidate per track: it proposes, the user
+  ticks, and only then does anything reach the download queue. Names on this
+  network are written by whoever shared the file, and the best match for a
+  track is regularly a sped-up edit, a live take or an album that merely
+  contains it — no filter can tell those apart from a file name, so a person
+  has to look. Results already downloading, shared or cancelled are skipped and
+  the row says so. A right-click opens the track in the ordinary search panel
+  with the same keywords, for when the automatic pick is wrong.
+- **A JSON reader** in `mulecommon` (`CJsonValue`), with the escapes, the
+  surrogate pairs and the number formats RFC 8259 asks for, and access that
+  never throws: a missing key or an index out of range gives the null value, so
+  a caller can walk the shape it expects and check once at the end. Covered by
+  `JsonReaderTest`; the playlist matching by `PlaylistTest`.
+
+### Changed
+- **The dark colour scheme is no longer built by default**, and Preferences →
+  Interface now offers System and Light only. It is not gone: the whole thing
+  is behind `-DENABLE_DARK_THEME=YES`, and both branches are kept compiling.
+  The reason is that painting a dark UI on top of wxWidgets 3.2 means fighting
+  the platform for every control it draws itself, and the bill came due — the
+  group box alone took three attempts (`ecf72e9`, `7f5abb3` and its follow-up),
+  the last of which left the search panel's buttons and choices unpainted and
+  the panel unusable. wx 3.3 does this from the inside with
+  `MSWEnableDarkMode()`; the switch goes back on when that is out of alpha and
+  this tree builds against it. Note that with the option off,
+  `MuleTheme::IsDark()` is false even under Scheme_System on a dark desktop:
+  asking the OS is how a user who never chose a dark aMule ended up with one.
+
+### Fixed
+- **The search panel left the rows it had moved behind it.** Showing or hiding
+  the extended parameters or the filter row relayouts the panel, and the strip
+  a control vacates is not repainted on its own, so the group box caption and
+  the row that moved down stayed on screen next to their new selves. Invisible
+  while every surface was the same system grey, glaring once the panel went
+  dark. `CSearchDlg` now refreshes after it relayouts.
+- **A search with an OR or a NOT in it sent the internal file type onto the
+  wire.** `CreateSearchData()` maps `Arc` and `Iso` to `Pro` before writing the
+  packet, but the branch that handles boolean expressions wrote the unmapped
+  string, which no server understands. Long-standing; found while adding the HD
+  types, which would have leaked the same way.
+
 ## 0.5.0 — 2026-08-02
 
 ### Added
