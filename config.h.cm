@@ -10,6 +10,11 @@
 /* Define this to the include prefix of crypto++ */
 #cmakedefine CRYPTOPP_INCLUDE_PREFIX ${CRYPTOPP_INCLUDE_PREFIX}
 
+/* Define to build the hand-painted dark colour scheme. Off by default
+   until wxWidgets' own dark mode support is out of alpha; see the comment
+   on the option in cmake/options.cmake. */
+#cmakedefine ENABLE_DARK_THEME
+
 /* Define if upnp was found. */
 #cmakedefine ENABLE_UPNP
 

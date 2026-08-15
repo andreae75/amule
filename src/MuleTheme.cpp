@@ -24,6 +24,8 @@
 
 #include "MuleTheme.h"
 
+#include "config.h"			// Needed for ENABLE_DARK_THEME
+
 #include <wx/window.h>
 #include <wx/checkbox.h>
 #include <wx/dcclient.h>
@@ -86,14 +88,22 @@ void DisableVisualStyles(wxWindow* window)
 //! a matter of taste: the controls of a group are siblings of the box,
 //! not children of it, and they sit inside its rectangle. wxStaticBox's
 //! own handler can afford to draw the whole box because it blits back
-//! through a region with those siblings punched out; a handler that
-//! replaces it has no such region, so anything it paints over the
-//! interior lands on top of real controls, which then have to be
-//! invalidated and drawn again -- a repaint of the group for every
-//! repaint of the box. A first attempt cleared the client area and did
-//! exactly that (ecf72e9, reverted in 40b02f5, the dialogs visibly
-//! slow). A hairline and a caption touch no pixel a sibling owns, so
-//! there is nothing to put back and no region to compute.
+//! through a region with those siblings punched out, which is what
+//! MSWGetRegionWithoutChildren() is for; a handler that replaces it has
+//! no such region, so anything it paints over the interior lands on top
+//! of real controls. A first attempt cleared the client area flat and
+//! did exactly that (ecf72e9, reverted in 40b02f5, the dialogs visibly
+//! slow). A second computed the region here, by subtracting every
+//! sibling rectangle, and clipped the clear to it -- which still blanked
+//! the native buttons and choices of the search panel, so it went the
+//! same way.
+//!
+//! The cost of painting neither is that nothing clears the box's
+//! surface, so a group whose layout changes underneath it can leave
+//! stale pixels behind. That is for the code doing the changing to fix,
+//! by refreshing after it relayouts -- see CSearchDlg -- and it is the
+//! cheaper problem by a distance: leftovers until the next repaint,
+//! rather than controls that are not drawn at all.
 void PaintStaticBox(wxPaintEvent& event)
 {
 	wxStaticBox* const box =
@@ -199,12 +209,31 @@ ColourScheme GetScheme()
 
 void SetScheme(ColourScheme scheme)
 {
+#ifdef ENABLE_DARK_THEME
 	g_scheme = scheme;
+#else
+	// A config file written while the dark scheme was compiled in still
+	// says Dark. It reads back as a scheme this build cannot honour, so
+	// it is taken to mean the next best thing rather than left to sit in
+	// the preferences claiming to be in force.
+	g_scheme = (scheme == Scheme_Dark) ? Scheme_System : scheme;
+#endif
 }
 
 
 bool IsDark()
 {
+#ifndef ENABLE_DARK_THEME
+	// The one place the whole thing hangs from. Nailed to false here, and
+	// ApplyToWindowTree(), NeedsOwnerDrawnHeader(), GetColour() and every
+	// owner-drawn row below them return to the platform's own colours
+	// without knowing anything changed.
+	//
+	// Note that this also covers Scheme_System on a machine whose desktop
+	// is dark: asking the OS is exactly how a user who never chose a dark
+	// aMule ended up with one.
+	return false;
+#else
 	switch (g_scheme) {
 		case Scheme_Dark:
 			return true;
@@ -217,6 +246,7 @@ bool IsDark()
 			// cached at startup.
 			return wxSystemSettings::GetAppearance().IsDark();
 	}
+#endif
 }
 
 

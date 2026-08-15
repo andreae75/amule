@@ -188,6 +188,22 @@ if (NEED_LIB_MULEAPPGUI)
 	set (wx_NEED_GUI TRUE)
 	# CamuleDlg's main window is a wxAuiManager-managed dock layout.
 	set (wx_NEED_AUI TRUE)
+
+	# Off by design, not by accident. Painting a dark UI on top of wx 3.2
+	# means fighting the platform for every control it draws itself: the
+	# theme engine ignores the window's colours, so each class has to be
+	# either repainted by hand or left native, and the two look nothing
+	# alike side by side. Three attempts at the group box alone went in
+	# and came back out (ecf72e9, 7f5abb3), the last of them leaving the
+	# search panel's buttons unpainted.
+	#
+	# wx 3.3 has MSWEnableDarkMode() and does this properly, from inside,
+	# where the information is. Until that is out of alpha and this tree
+	# builds against it, the scheme selector offers System and Light, and
+	# MuleTheme::IsDark() is nailed to false -- which switches off every
+	# path that follows from it. The code stays: it is not wrong, it is
+	# early.
+	option (ENABLE_DARK_THEME "compile the hand-painted dark colour scheme" OFF)
 endif()
 
 if (NEED_LIB_MULESOCKET)
