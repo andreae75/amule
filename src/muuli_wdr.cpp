@@ -286,12 +286,12 @@ wxSizer *searchDlg( wxWindow *parent, bool call_fit, bool set_sizer )
         _("Any"), 
         _("Archives"), 
         _("Audio"), 
-        _("Audio (HD)"), 
         _("Disc images"), 
         _("Pictures"), 
         _("Programs"), 
         _("Texts"), 
         _("Videos"), 
+        _("Audio (HD)"), // NeRvOuX: HD entries last, see SearchFormFileTypes()
         _("Videos (HD)")
     };
     wxChoice *item15 = new wxChoice( item2, IDC_TypeSearch, wxDefaultPosition, wxDefaultSize, 10, strs15, 0 );
@@ -393,11 +393,14 @@ wxSizer *searchDlg( wxWindow *parent, bool call_fit, bool set_sizer )
     item43->Add( item48, wxSizerFlags().Center().Border(wxALL, 5) );
     wxStaticLine *item49 = new wxStaticLine( item2, -1, wxDefaultPosition, wxSize(-1,20), wxLI_VERTICAL );
     item43->Add( item49, wxSizerFlags().Center().Border(wxALL, 5) );
-    // NeRvOuX: searches every track of a playlist in turn; handled by CamuleDlg.
+#ifndef CLIENT_GUI
+    // NeRvOuX: searches every track of a playlist in turn; handled by CamuleDlg. Local core
+    // only: the importer works on the core's own search results, which amulegui does not have.
     wxButton *itemPL = new wxButton( item2, IDC_IMPORT_PLAYLIST, _("Import a playlist..."), wxDefaultPosition, wxDefaultSize, 0 );
     item43->Add( itemPL, wxSizerFlags().Center().Border(wxALL, 5) );
     wxStaticLine *itemPLSep = new wxStaticLine( item2, -1, wxDefaultPosition, wxSize(-1,20), wxLI_VERTICAL );
     item43->Add( itemPLSep, wxSizerFlags().Center().Border(wxALL, 5) );
+#endif
     wxButton *item50 = new wxButton( item2, IDC_SDOWNLOAD, _("Download"), wxDefaultPosition, wxDefaultSize, 0 );
     item50->Enable( false );
     item43->Add( item50, wxSizerFlags().Center().Border(wxALL, 5) );
