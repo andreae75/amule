@@ -301,6 +301,20 @@ static std::vector<int> OfferedDebugCategories()
 	return offered;
 }
 
+// NeRvOuX: removes the UPnP controls from the dialog when the core cannot forward ports, so a
+// build without ENABLE_UPNP shows no trace of it rather than dead, greyed toggles.
+static void HideUPnPControls(wxWindow *parent)
+{
+	for (int id : {IDC_UPNP_ENABLED, IDC_UPNPTCPPORTTEXT, IDC_UPNPTCPPORT, IDC_UPNP_EC_ENABLED}) {
+		if (wxWindow *control = parent->FindWindow(id)) {
+			control->Hide();
+			if (wxWindow *page = control->GetParent()) {
+				page->Layout();
+			}
+		}
+	}
+}
+
 static void SendCheckBoxEvent(wxWindow *parent, int id)
 {
 	wxCheckBox *widget = CastByID(id, parent, wxCheckBox);
@@ -1078,17 +1092,14 @@ bool PrefsUnifiedDlg::TransferToWindow()
 		FindWindow(IDC_UPNPTCPPORT)->Enable(thePrefs::GetUPnPEnabled());
 		FindWindow(IDC_UPNPTCPPORTTEXT)->Enable(thePrefs::GetUPnPEnabled());
 	} else {
-		FindWindow(IDC_UPNP_ENABLED)->Enable(false);
-		FindWindow(IDC_UPNPTCPPORT)->Enable(false);
-		FindWindow(IDC_UPNPTCPPORTTEXT)->Enable(false);
+		// NeRvOuX: a core without UPnP gets no UPnP controls at all, not greyed ones -- the
+		// fork builds without it on purpose (router port forwarding is an attack surface).
+		HideUPnPControls(this);
 	}
 #else
 #ifndef ENABLE_UPNP
-	FindWindow(IDC_UPNP_ENABLED)->Enable(false);
-	FindWindow(IDC_UPNPTCPPORT)->Enable(false);
-	FindWindow(IDC_UPNPTCPPORTTEXT)->Enable(false);
+	HideUPnPControls(this);
 	thePrefs::SetUPnPEnabled(false);
-	FindWindow(IDC_UPNP_EC_ENABLED)->Enable(false);
 	thePrefs::SetUPnPECEnabled(false);
 #else
 	FindWindow(IDC_UPNPTCPPORT)->Enable(thePrefs::GetUPnPEnabled());
