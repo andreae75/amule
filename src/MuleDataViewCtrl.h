@@ -93,7 +93,19 @@ public:
 	/// out of the header menu, the persisted widths and any cross-list synchronisation.
 	unsigned RealColumnCount() const;
 
+	/// NeRvOuX: appends the "Copy selection to clipboard" submenu (plain text, CSV, JSON, HTML).
+	/// The ids are handled here, so a list only has to call this from its context menu. Ctrl+C
+	/// copies as plain text on every list, menu or not.
+	void AppendCopySelectionMenu(wxMenu *menu);
+
 protected:
+	/// NeRvOuX: one cell's text for the export. The default reads the model's string or
+	/// icon-text value and leaves other variants (bars) empty; a list overrides it for those.
+	virtual wxString GetCellExportText(const wxDataViewItem &item, unsigned modelColumn) const;
+	/// NeRvOuX: the untranslated JSON key of a column. The default derives one from the header,
+	/// which is translated -- a list whose JSON is meant to be consumed should override it.
+	virtual wxString GetColumnExportKey(unsigned modelColumn) const;
+
 	typedef std::pair<unsigned, unsigned> CColPair;
 	typedef std::list<CColPair> CSortingList;
 
@@ -332,6 +344,8 @@ protected:
 	void OnIdle(wxIdleEvent &event);
 	void OnChar(wxKeyEvent &evt);
 	void OnKeyDown(wxKeyEvent &evt);
+	void OnCopySelection(wxCommandEvent &evt); // NeRvOuX
+	void CopySelection(int format);           // NeRvOuX, a SelectionExport::Format
 	void OnContextMenuKey(wxContextMenuEvent &evt);
 
 	//! Synthesises wxEVT_DATAVIEW_ITEM_CONTEXT_MENU for the current item, positioned at its row
