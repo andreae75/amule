@@ -4,11 +4,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository status
 
-This checkout is the **archived `amule-project/amule` mirror**. Active development lives at
-<https://github.com/amule-org/amule>; issues, PRs, and releases are not accepted here (see
-`README.md`, `.github/pull_request_template.md`, and the `redirect-issues` / `redirect-prs`
-workflows). The code is otherwise a full, buildable tree — treat local work as work against
-the upstream project.
+This is **aMule NeRvOuX Edition**, a personal fork of <https://github.com/amule-org/amule>
+(remote `upstream`; `origin` is the archived `amule-project/amule` mirror and no longer the
+base). The fork is upstream taken as it is plus a thin layer of its own features:
+
+- When upstream does the same job as a fork feature, upstream's version wins and ours goes.
+- Fork code goes in its own files; edits inside upstream files are small hooks marked `NeRvOuX`,
+  in upstream's clang-format style, never reformatting their code.
+- Resync with `git rebase upstream/master` (rerere is on). Don't commit regenerated `po/*.po` in
+  feature commits; `scripts/update-po.sh` only rewrites `po/amule.pot`, Weblate does the rest.
+- UPnP stays out (`ENABLE_UPNP` defaults to `OFF` here, unlike upstream).
+- The fork's home page is `.github/README.md` and its history `CHANGELOG-NeRvOuX.md`; upstream's
+  `README.md` and `docs/CHANGELOG.md` are theirs.
 
 ## Build
 
@@ -23,13 +30,14 @@ cmake --build build -j"$(nproc)"
 `scripts/compile.sh [-d] [-jN]` is the canonical full build — it wipes `build/`, configures
 with every `BUILD_*` / `ENABLE_*` flag on, builds, and runs ctest. It must be run from the
 repo root. `.github/workflows/ccpp.yml` is the authoritative reference for platform-specific
-dependency sets (Ubuntu apt, macOS brew, Windows MSYS2 MINGW64 + Ninja) and is what CI uses.
+dependency sets (Ubuntu apt, macOS brew, Windows MSYS2 CLANG64 + Ninja) and is what CI uses.
 
 Option list and install layout: `docs/INSTALL.md`; the option definitions and their
 `NEED_LIB_*` fan-out are in `cmake/options.cmake`. `cmake -LAH -B build` dumps everything.
 
-On Windows the documented path is an **MSYS2 MINGW64 shell** (`msystem: MINGW64`, Ninja
-generator). The `Bash` tool here is Git Bash, not MSYS2 — it does not have the toolchain.
+On Windows the documented path is an **MSYS2 CLANG64 shell** (`msystem: CLANG64`, Ninja
+generator, wxWidgets 3.3); `compile.ps1` drives it. The `Bash` tool here is Git Bash, not
+MSYS2 — it does not have the toolchain.
 
 `CMAKE_EXPORT_COMPILE_COMMANDS` is on, so `build/compile_commands.json` exists for clang-tidy
 and clangd. ccache is picked up automatically when present.
@@ -54,7 +62,7 @@ macros (it still describes the removed automake workflow — ignore that part).
 
 `.clang-tidy` at the root is a deliberately narrow, high-signal config; its header comment
 explains every suppression and is worth reading before adding checks. Vendored/generated trees
-have their own opt-out `.clang-tidy` files (`src/extern/`, `src/webserver/src/`). The
+have their own opt-out `.clang-tidy` files (`src/extern/`). The
 flex/bison outputs `src/Scanner.cpp`, `src/Parser.cpp`, `src/IPFilterScanner.cpp` cannot be
 directory-excluded — skip their warnings when triaging.
 
@@ -70,7 +78,7 @@ per-target source lists in `cmake/source-vars.cmake`:
 | `amule` (monolithic GUI) | `COMMON_ + CORE_ + GUI_SOURCES` | — |
 | `amuled` (daemon) | `COMMON_ + CORE_SOURCES` | `AMULE_DAEMON`, `wxUSE_GUI=0` |
 | `amulegui` (remote GUI) | `COMMON_ + GUI_SOURCES` | `CLIENT_GUI` |
-| `amulecmd`, `amuleweb`, `ed2k`, `cas`, `wxCas`, `alc`/`alcc` | small dedicated source lists | varies |
+| `amulecmd`, `amuleapi`, `ed2k`, `cas`, `wxCas`, `alc`/`alcc` | small dedicated source lists | varies |
 
 `CORE_SOURCES` is the P2P engine; `GUI_SOURCES` is the wx UI. `amulegui` gets the UI without
 the engine — it drives a remote `amuled` over EC instead. **`#ifdef CLIENT_GUI` in a shared
@@ -95,7 +103,7 @@ they compile away or route through EC. Engine code calls `Notify_*` — it does 
 ### External Connections (EC)
 
 `src/libs/ec/` is the wire protocol shared by `amuled` and its remote clients (`amulegui`,
-`amuleweb`, `amulecmd`). Tag-based, documented in `docs/EC_Protocol.md`; server side is
+`amuleapi`, `amulecmd`). Tag-based, documented in `docs/EC_Protocol.md`; server side is
 `src/ExternalConn.cpp`. **`ECCodes.h` and `ECTagTypes.h` are generated at build time** by a
 CMake script from `src/libs/ec/abstracts/*.abstract` — edit the `.abstract` files, not the
 headers (the committed `.h` copies are regenerated). Java mirrors in `src/libs/ec/java/`.
@@ -103,8 +111,7 @@ headers (the committed `.h` copies are regenerated). Java mirrors in `src/libs/e
 ### Other subsystems
 
 - `src/kademlia/` — Kad DHT (routing zones, contacts, search, `UInt128`), largely an eMule port.
-- `src/webserver/` — `amuleweb`: an embedded PHP-subset interpreter (`php_lexer.l`,
-  `php_parser.y`, `php_syntree.cpp`) rendering the templates in `src/webserver/default/`.
+- `src/webapi/` — `amuleapi`, the REST API daemon and its web UI (upstream removed `amuleweb`).
 - `src/utils/` — `cas`, `wxCas`, `aLinkCreator`, `fileview`, plus maintenance scripts in
   `src/utils/scripts/`.
 - `src/include/protocol/` — eD2k / Kad / Kad2 opcode headers, the network contract with other
