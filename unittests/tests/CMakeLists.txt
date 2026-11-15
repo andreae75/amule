@@ -1834,6 +1834,52 @@ target_link_libraries (CloneFileTest
 	muleunit
 )
 
+# NeRvOuX: the playlist importer's JSON reader and track matcher.
+add_executable (JsonReaderTest
+	JsonReaderTest.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/JsonReader.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/Format.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/strerror_r.c
+)
+
+add_test (NAME JsonReaderTest
+	COMMAND JsonReaderTest
+)
+
+target_include_directories (JsonReaderTest
+	PRIVATE ${CMAKE_SOURCE_DIR}/src
+	PRIVATE ${CMAKE_SOURCE_DIR}/src/libs
+)
+
+target_link_libraries (JsonReaderTest
+	muleunit
+)
+
+add_executable (PlaylistTest
+	PlaylistTest.cpp
+	${CMAKE_SOURCE_DIR}/src/Playlist.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/JsonReader.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/MediaFormats.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/Format.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/Path.cpp
+	${CMAKE_SOURCE_DIR}/src/libs/common/strerror_r.c
+)
+
+add_test (NAME PlaylistTest
+	COMMAND PlaylistTest
+)
+
+target_include_directories (PlaylistTest
+	PRIVATE ${CMAKE_BINARY_DIR}
+	PRIVATE ${CMAKE_SOURCE_DIR}/src
+	PRIVATE ${CMAKE_SOURCE_DIR}/src/libs
+	PRIVATE ${CMAKE_SOURCE_DIR}/src/include
+)
+
+target_link_libraries (PlaylistTest
+	muleunit
+)
+
 add_executable (FormatTest
 	FormatTest.cpp
 	${CMAKE_SOURCE_DIR}/src/libs/common/Format.cpp

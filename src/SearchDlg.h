@@ -106,6 +106,35 @@ public:
 	/// Resets the controls.
 	void ResetControls();
 
+	/**
+	 * Registers the playlist importer that is driving the searches, or
+	 * NULL when it has finished.
+	 *
+	 * Every way a search can end -- the servers run out, Kad gives up,
+	 * the user presses Stop -- arrives here as ResetControls() or
+	 * KadSearchEnd() (see MuleNotify::Search_Update_Progress()). Rather
+	 * than teach the importer about all three, this panel passes on the
+	 * one fact it needs: the search is over.
+	 */
+	void		SetPlaylistImport(class CPlaylistImportDlg* importer);
+
+	/**
+	 * Loads a search into the panel without running it.
+	 *
+	 * For the playlist importer, whose automatic pick is sometimes the
+	 * wrong recording -- a sped-up edit, a live version, an album that
+	 * merely contains the track. The way out of that is the search the
+	 * user already knows, with the same keywords in it, so the field is
+	 * filled and the panel brought forward and then it is theirs.
+	 *
+	 * Deliberately does not press Start: the reason to come here is to
+	 * change something first, and one search at a time is all the network
+	 * allows anyway.
+	 *
+	 * @param keywords What to put in the search field.
+	 */
+	void		PrepareSearch(const wxString& keywords);
+
 	// Event handler and helper function
 	void OnBnClickedDownload(wxCommandEvent &ev);
 
@@ -380,6 +409,9 @@ private:
 	// reported as un-widenable. Single home for a predicate five separate sites otherwise have
 	// to keep in step.
 	bool MoreAllowed(uint32_t searchID) const;
+
+	//! NeRvOuX: the importer driving the searches, nullptr when the user is.
+	class CPlaylistImportDlg *m_playlistImport;
 
 public:
 	// The daemon says this search can no longer be widened. Called from the remote GUI's reply
