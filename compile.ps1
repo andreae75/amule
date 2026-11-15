@@ -170,11 +170,12 @@ if ($Bootstrap) {
 
     # Stesso set di cmake_mingw_w64_deps in .github/workflows/ccpp.yml
     # (ambiente CLANG64, come la CI dell'upstream), piu' python per
-    # embed_icons.py. Niente pupnp: UPnP nel fork e' spento (ENABLE_UPNP=OFF).
+    # embed_icons.py. Niente pupnp ne' libmaxminddb: UPnP e IP2Country nel fork sono
+    # spenti (ENABLE_UPNP=OFF, ENABLE_IP2COUNTRY=OFF).
     $packages = @(
         'toolchain', 'cmake', 'ninja', 'pkgconf', 'ccache'
         'boost', 'crypto++', 'wxwidgets3.3-msw', 'zlib', 'gettext'
-        'libgd', 'libmaxminddb', 'ngtcp2', 'readline'
+        'libgd', 'ngtcp2', 'readline'
         'python'
     ) | ForEach-Object { "mingw-w64-clang-x86_64-$_" }
     # Il primo -Syuu puo' terminare la shell dopo aver aggiornato il core
