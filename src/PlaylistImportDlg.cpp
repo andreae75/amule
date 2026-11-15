@@ -22,6 +22,9 @@
 // Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301, USA
 //
 
+// NeRvOuX: local core only -- see the "Import a playlist..." button in muuli_wdr.cpp.
+#ifndef CLIENT_GUI
+
 #include "PlaylistImportDlg.h"
 
 #include <tags/FileTags.h>
@@ -960,4 +963,5 @@ void CPlaylistImportDlg::OnCloseButton(wxCommandEvent& WXUNUSED(event))
 {
 	Close();
 }
+#endif // CLIENT_GUI
 // File_checked_for_headers

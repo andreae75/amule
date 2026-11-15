@@ -89,8 +89,8 @@
 #include "TerminationProcess.h"      // Needed for CTerminationProcess
 #include "TransferWnd.h"             // Needed for CTransferWnd
 #ifndef CLIENT_GUI
+#include "PlaylistImportDlg.h" // NeRvOuX: Needed for CPlaylistImportDlg (local core only)
 #include "PartFileConvertDlg.h"
-#include "PlaylistImportDlg.h"		// Needed for CPlaylistImportDlg
 #endif
 #include "IPFilter.h"
 #include "CamuleArtProvider.h" // Needed for CamuleArtProvider::MakeId
@@ -164,7 +164,9 @@ wxBEGIN_EVENT_TABLE(CamuleDlg, wxFrame)
 	EVT_MENU(wxID_EXIT, CamuleDlg::OnExit)
 
 	// NeRvOuX: the search panel's "Import a playlist..." button.
+#ifndef CLIENT_GUI
 	EVT_BUTTON(IDC_IMPORT_PLAYLIST, CamuleDlg::OnImportPlaylist)
+#endif
 wxEND_EVENT_TABLE()
 
 #ifndef wxCLOSE_BOX
@@ -563,6 +565,7 @@ void CamuleDlg::RevealPane(DialogType type)
 	}
 }
 
+#ifndef CLIENT_GUI
 void CamuleDlg::OnImportPlaylist(wxCommandEvent &WXUNUSED(ev))
 {
 	// One window, kept alive once opened: an import takes the better part of an hour and its
@@ -575,6 +578,7 @@ void CamuleDlg::OnImportPlaylist(wxCommandEvent &WXUNUSED(ev))
 	m_playlistImportDlg->Show();
 	m_playlistImportDlg->Raise();
 }
+#endif // CLIENT_GUI
 
 void CamuleDlg::SetActiveDialog(DialogType type, wxWindow *dlg)
 {
