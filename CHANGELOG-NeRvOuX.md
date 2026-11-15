@@ -36,6 +36,10 @@ ours is dropped. That keeps the fork a thin layer and the next resync a plain re
 ### Kept, against upstream's default
 - **UPnP stays out.** Upstream builds it by default; here `ENABLE_UPNP` defaults to `OFF`,
   libupnp is not installed, and the preferences hide the UPnP controls instead of greying them.
+- **Geolocation stays out.** Upstream builds IP2Country by default; here `ENABLE_IP2COUNTRY`
+  defaults to `OFF` and libmaxminddb is not installed. Upstream's preferences already hide the
+  IP2Country page when it is not built, so no flags and no MaxMind download. The 0.6 Jolly
+  Roger in place of the flag is not carried over.
 
 ### Replaced by upstream's own version — to verify they do the job
 - **Open containing folder / open with the associated program** (downloads, shared files) →
@@ -46,8 +50,6 @@ ours is dropped. That keeps the fork a thin layer and the next resync a plain re
 - **Readable search-result colours on both themes** → upstream's result colouring.
 - **One filled bar for download progress** → upstream's chunk map, now with a completed
   strip, the percentage printed on it and a legend.
-- **Jolly Roger flag for every peer, geolocation off** → upstream's IP2Country country flags
-  (MaxMind), on by default.
 - **Kad routing table pane** (bucket tree with the contacts of each bucket) → upstream's
   contact histogram and Kad lookup diagnostics on the Kad page.
 - **About box with selectable text, Copy button and build information** → upstream's About

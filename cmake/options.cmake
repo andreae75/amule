@@ -193,7 +193,10 @@ if (NEED_LIB_MULECOMMON)
 endif()
 
 if (NEED_LIB_MULEAPPCOMMON)
-	option (ENABLE_IP2COUNTRY "compile with GeoIP IP2Country library" ON)
+	# NeRvOuX: off by default. A country lookup per connecting peer, a MaxMind database fetched
+	# under an account, and behind a VPN or relay it shows the exit node, not the person. The
+	# preferences hide the IP2Country page by themselves when it is not built.
+	option (ENABLE_IP2COUNTRY "compile with GeoIP IP2Country library" OFF)
 	# Compile the mmap file-I/O path where the platform supports it (libc
 	# capability, no external dependency). Actual use is a runtime preference
 	# (MMapEnabled, default OFF). Set OFF only to exclude the mmap code and its
