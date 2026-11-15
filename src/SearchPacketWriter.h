@@ -145,6 +145,13 @@ inline void WriteSearchPacket(
 				(type == ED2KFTSTR_ARCHIVE || type == ED2KFTSTR_CDIMAGE)) {
 				type = ED2KFTSTR_PROGRAM;
 			}
+			// NeRvOuX: the network knows no HD type. Ask for the base type; the lossless / HD-source
+			// narrowing happens on the results, in CSearchList::AddToList().
+			if (type == ED2KFTSTR_AUDIO_HD) {
+				type = ED2KFTSTR_AUDIO;
+			} else if (type == ED2KFTSTR_VIDEO_HD) {
+				type = ED2KFTSTR_VIDEO;
+			}
 			target.WriteMetaDataSearchParamASCII(FT_FILETYPE, type);
 		});
 	}

@@ -740,6 +740,14 @@ public:
 			SED2KFileTypeMapElement(".wow", ED2KFT_AUDIO)); // Grave Composer audio tracker
 		ED2KFileTypesMap.insert(
 			SED2KFileTypeMapElement(".wv", ED2KFT_AUDIO)); // WavPack Lossless Audio File
+		// NeRvOuX: lossless formats the table lacked, so an audio search kept dropping them.
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".alac", ED2KFT_AUDIO)); // Apple Lossless Audio Codec File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".dsd", ED2KFT_AUDIO)); // Raw DSD Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ofr", ED2KFT_AUDIO)); // OptimFROG Lossless Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".ofs", ED2KFT_AUDIO)); // OptimFROG DualStream Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".shn", ED2KFT_AUDIO)); // Shorten Lossless Audio File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".tak", ED2KFT_AUDIO)); // Tom's Lossless Audio Kompressor File
+		ED2KFileTypesMap.insert(SED2KFileTypeMapElement(".tta", ED2KFT_AUDIO)); // True Audio Lossless Audio File
 		ED2KFileTypesMap.insert(
 			SED2KFileTypeMapElement(".xm", ED2KFT_AUDIO)); // Fasttracker 2 Extended Module
 

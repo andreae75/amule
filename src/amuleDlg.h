@@ -57,6 +57,7 @@ class CSharedFilesWnd;
 class CSearchDlg;
 class CChatWnd;
 class CKadDlg;
+class CPlaylistImportDlg;
 class PrefsUnifiedDlg;
 
 class CMuleTrayIcon;
@@ -294,6 +295,8 @@ public:
 	CKadDlg *m_kademliawnd;
 	//! Pointer to the current preference dialog, if any.
 	PrefsUnifiedDlg *m_prefsDialog;
+	//! NeRvOuX: the playlist importer, created the first time it is asked for.
+	CPlaylistImportDlg *m_playlistImportDlg = nullptr;
 
 	int m_srv_split_pos;
 
@@ -307,6 +310,16 @@ public:
 
 protected:
 	void OnToolBarButton(wxCommandEvent &ev);
+	void OnImportPlaylist(wxCommandEvent &ev);
+
+public:
+	/**
+	 * NeRvOuX: brings a view in front of the user, used by the playlist importer to show the
+	 * search panel. Never hides anything.
+	 */
+	void RevealPane(DialogType type);
+
+protected:
 	void OnAboutButton(wxCommandEvent &ev);
 	void OnPrefButton(wxCommandEvent &ev);
 	void OnImportButton(wxCommandEvent &ev);

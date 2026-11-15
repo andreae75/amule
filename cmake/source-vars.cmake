@@ -135,6 +135,8 @@ if (BUILD_MONOLITHIC OR BUILD_REMOTEGUI)
 		# target's define, which a single shared object cannot provide.
 		muuli_wdr.cpp
 		OScopeCtrl.cpp
+		Playlist.cpp
+		PlaylistImportDlg.cpp
 		PrefsUnifiedDlg.cpp
 		SearchDlg.cpp
 		SearchMetadataPanel.cpp
