@@ -41,6 +41,7 @@
 #include <tags/FileTags.h>
 
 #include "SearchDlg.h" // Interface declarations.
+#include "PlaylistImportDlg.h" // Needed for CPlaylistImportDlg
 #include "SearchModeIcons.h"
 #include "SearchTypeChoices.h"
 #include "SearchMetadataPanel.h"
@@ -123,6 +124,7 @@ CSearchDlg::CSearchDlg(wxWindow *pParent)
 	// this style are sent idle events at all -- without it OnIdle() never runs and the
 	// coalesced hit-count flush never happens.
 	SetExtraStyle(GetExtraStyle() | wxWS_EX_PROCESS_IDLE);
+	m_playlistImport = nullptr;
 
 	m_filterTimer.SetOwner(this, ID_FILTER_DEBOUNCE_TIMER);
 
@@ -990,6 +992,12 @@ void CSearchDlg::OnExtendedSearchChange(wxCommandEvent &event)
 	s_search_sizer->Show(s_extended_sizer, event.IsChecked());
 
 	Layout();
+	// Showing or hiding a row moves everything below it, and the strip a
+	// control vacates is not repainted on its own: what was drawn there
+	// stays, so the group box caption and the row that moved down are left
+	// on screen beside their new selves. Invisible while every surface was
+	// the same system grey, glaring once the panel went dark.
+	Refresh();
 }
 
 void CSearchDlg::OnFilterCheckChange(wxCommandEvent &event)
@@ -997,6 +1005,7 @@ void CSearchDlg::OnFilterCheckChange(wxCommandEvent &event)
 	s_search_sizer->Show(s_filter_sizer, event.IsChecked());
 	ApplyFilterSeparator(event.IsChecked());
 	Layout();
+	Refresh();	// see OnExtendedSearchChange()
 
 	int nPages = m_notebook->GetPageCount();
 	for (int i = 0; i < nPages; i++) {
@@ -1310,7 +1319,10 @@ void CSearchDlg::OnFieldChanged(wxEvent &WXUNUSED(evt))
 
 void CSearchDlg::UpdateStartButtonState()
 {
-	FindWindow(IDC_STARTS)->Enable(!CastChild(IDC_SEARCHNAME, wxTextEntry)->GetValue().IsEmpty());
+	// NeRvOuX: a playlist import in progress owns the searches; starting one by hand would
+	// take its place halfway through.
+	FindWindow(IDC_STARTS)->Enable(m_playlistImport == nullptr &&
+		!CastChild(IDC_SEARCHNAME, wxTextEntry)->GetValue().IsEmpty());
 }
 
 void CSearchDlg::OnFilteringChange(wxCommandEvent &WXUNUSED(evt))
@@ -1583,12 +1595,52 @@ void CSearchDlg::OnBnClickedSearchMore(wxCommandEvent &WXUNUSED(evt))
 	}
 }
 
+
+void CSearchDlg::SetPlaylistImport(CPlaylistImportDlg* importer)
+{
+	m_playlistImport = importer;
+
+	// While an import owns the one search the network allows, starting
+	// another by hand would take it over halfway through.
+	FindWindow(IDC_STARTS)->Enable(importer == NULL);
+}
+
+
+void CSearchDlg::PrepareSearch(const wxString& keywords)
+{
+	wxTextCtrl* const name = CastChild(IDC_SEARCHNAME, wxTextCtrl);
+	if (name == NULL) {
+		return;
+	}
+
+	name->SetValue(keywords);
+	name->SetInsertionPointEnd();
+	name->SetFocus();
+
+	// Recomputed the way the panel does it for itself. Setting the Start
+	// button by hand was a second opinion about which controls the fields
+	// enable, and it lost: the button stayed dead until the user touched
+	// a dropdown, whose event ran this and got it right.
+	OnFieldChanged(nullEvent);
+
+	// One search at a time is all the network allows, and an import in
+	// progress is holding it.
+	if (m_playlistImport != NULL) {
+		FindWindow(IDC_STARTS)->Disable();
+	}
+}
+
+
 void CSearchDlg::ResetControls()
 {
 	m_progressbar->SetValue(0);
 
 	FindWindow(IDC_CANCELS)->Disable();
 	UpdateStartButtonState();
+
+	if (m_playlistImport != nullptr) {
+		m_playlistImport->OnSearchFinished();
+	}
 }
 
 void CSearchDlg::LocalSearchEnd()
@@ -1631,6 +1683,10 @@ void CSearchDlg::KadSearchEnd(uint32 id)
 		if (page) {
 			FindWindow(IDC_SEARCHMORE)->Enable(MoreAllowed((uint32_t)page->GetSearchId()));
 		}
+	}
+
+	if (m_playlistImport != NULL) {
+		m_playlistImport->OnSearchFinished();
 	}
 }
 

@@ -50,16 +50,19 @@ inline int FindSearchFormChoice(const Choices &choices, const Value &value)
 	return found == choices.end() ? wxNOT_FOUND : static_cast<int>(found - choices.begin());
 }
 
-inline const std::array<wxString, 8> &SearchFormFileTypes()
+// NeRvOuX: Audio (HD) and Videos (HD) follow their base type, matching the choice in muuli_wdr.cpp.
+inline const std::array<wxString, 10> &SearchFormFileTypes()
 {
-	static const std::array<wxString, 8> types = { wxString(),
+	static const std::array<wxString, 10> types = { wxString(),
 		ED2KFTSTR_ARCHIVE,
 		ED2KFTSTR_AUDIO,
+		ED2KFTSTR_AUDIO_HD,
 		ED2KFTSTR_CDIMAGE,
 		ED2KFTSTR_IMAGE,
 		ED2KFTSTR_PROGRAM,
 		ED2KFTSTR_DOCUMENT,
-		ED2KFTSTR_VIDEO };
+		ED2KFTSTR_VIDEO,
+		ED2KFTSTR_VIDEO_HD };
 	return types;
 }
 

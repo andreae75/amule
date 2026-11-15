@@ -1219,10 +1219,20 @@ bool CSearchList::AddToList(std::unique_ptr<CSearchFile> owned, bool clientRespo
 	// If the result was not the type the user wanted, drop it.
 	const auto filter = m_resultTypes.find(static_cast<uint32_t>(toadd->GetSearchID()));
 	if (!clientResponse && filter != m_resultTypes.end() && !filter->second.IsEmpty()) {
-		if (GetFileTypeByName(toadd->GetFileName()) != filter->second) {
+		const wxString &wanted = filter->second;
+		const wxString resultType = GetFileTypeByName(toadd->GetFileName());
+		bool typeMatches;
+		if (wanted == ED2KFTSTR_AUDIO_HD) {
+			// NeRvOuX: HD audio is an audio result in one of the lossless formats.
+			typeMatches = (resultType == ED2KFTSTR_AUDIO) && IsHDAudioFileName(toadd->GetFileName());
+		} else if (wanted == ED2KFTSTR_VIDEO_HD) {
+			typeMatches = (resultType == ED2KFTSTR_VIDEO) && IsHDVideoFileName(toadd->GetFileName());
+		} else {
+			typeMatches = (resultType == wanted);
+		}
+		if (!typeMatches) {
 			AddDebugLogLineN(logSearch,
-				CFormat("Dropped result type %s != %s, file %s") %
-					GetFileTypeByName(toadd->GetFileName()) % filter->second %
+				CFormat("Dropped result type %s != %s, file %s") % resultType % wanted %
 					toadd->GetFileName());
 
 			return false;

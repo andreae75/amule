@@ -83,6 +83,8 @@ src/PartFileConvert.cpp
 src/PartFileConvertDlg.cpp
 src/PartFile.cpp
 src/PeerCapabilities.h
+src/Playlist.cpp
+src/PlaylistImportDlg.cpp
 src/Preferences.cpp
 src/BandwidthLimitSlider.h
 src/PrefsUnifiedDlg.cpp
