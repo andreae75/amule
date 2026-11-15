@@ -35,6 +35,10 @@
 #include "Preferences.h" // Needed for AllCategoryFilter enumeration
 #include "MD4Hash.h"     // Needed for CMD4Hash
 
+// The HD audio / HD video predicates live in mulecommon, so that the playlist importer can reach
+// them without dragging in the application; included here so callers need not care.
+#include <common/MediaFormats.h>
+
 #include <algorithm> // Needed for std::for_each	// Do_not_auto_remove (mingw-gcc-3.4.5)
 
 class CPath;
