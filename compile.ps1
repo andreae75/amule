@@ -1,15 +1,15 @@
 <#
 .SYNOPSIS
-    Compila aMule su Windows tramite la toolchain MSYS2 MINGW64.
+    Compila aMule su Windows tramite la toolchain MSYS2 CLANG64.
 
 .DESCRIPTION
     Equivalente PowerShell di scripts/compile.sh, adattato a Windows.
 
-    aMule su Windows si compila con MSYS2/MINGW64 (e' la via usata dalla CI,
+    aMule su Windows si compila con MSYS2/CLANG64 (e' la via usata dalla CI,
     vedi .github/workflows/ccpp.yml): le dipendenze -- wxWidgets, Crypto++,
     Boost, libupnp, zlib -- arrivano dai pacchetti MSYS2. Questo script fa da
     ponte: rileva MSYS2, verifica il toolchain, e instrada cmake/ninja nella
-    shell MINGW64 corretta.
+    shell CLANG64 corretta.
 
     Di default compila il solo eseguibile monolitico amule.exe. Usa -All per
     costruire anche amuled, amulegui, amulecmd, amuleweb e le utility.
@@ -24,7 +24,7 @@
     Elimina la directory di build e riconfigura da zero.
 
 .PARAMETER All
-    Abilita tutti i target (daemon, remote GUI, webserver, utility, test).
+    Abilita tutti i target (daemon, remote GUI, amuleapi, utility, test).
 
 .PARAMETER Bootstrap
     Installa/aggiorna i pacchetti MSYS2 necessari prima di compilare.
@@ -109,7 +109,7 @@ Write-Host "Build type: $BuildType"
 Write-Host "Jobs:       $Jobs"
 
 # --------------------------------------------------------------------
-# Esecuzione comandi nella shell MINGW64
+# Esecuzione comandi nella shell CLANG64
 # --------------------------------------------------------------------
 
 # I comandi passano da un file .sh temporaneo anziche' da `bash -lc "..."`:
@@ -130,7 +130,7 @@ function Invoke-Mingw {
     try {
         $prevMsystem = $env:MSYSTEM
         $prevChere   = $env:CHERE_INVOKING
-        $env:MSYSTEM = 'MINGW64'
+        $env:MSYSTEM = 'CLANG64'
         $env:CHERE_INVOKING = '1'
 
         $msysTmp = ConvertTo-MsysPath $tmp
@@ -168,37 +168,20 @@ if ($Bootstrap) {
     Write-Host ''
     Write-Host '==> Installazione dipendenze MSYS2 (puo'' richiedere parecchi minuti)' -ForegroundColor Yellow
 
-    # Set minimo per amule.exe, derivato da cmake_mingw_w64_deps in
-    # .github/workflows/ccpp.yml. libgd / libmaxminddb / readline servono
-    # solo a cas, ENABLE_IP2COUNTRY e amulecmd/amuleweb: inclusi solo con
-    # -All per non scaricare inutilmente.
+    # Stesso set di cmake_mingw_w64_deps in .github/workflows/ccpp.yml
+    # (ambiente CLANG64, come la CI dell'upstream), piu' python per
+    # embed_icons.py e pupnp per ENABLE_UPNP, che upstream lascia acceso.
     $packages = @(
-        'mingw-w64-x86_64-toolchain'
-        'mingw-w64-x86_64-cmake'
-        'mingw-w64-x86_64-ninja'
-        'mingw-w64-x86_64-make'
-        'mingw-w64-x86_64-pkgconf'
-        'mingw-w64-x86_64-boost'
-        'mingw-w64-x86_64-crypto++'
-        'mingw-w64-x86_64-wxwidgets3.2-msw'
-        'mingw-w64-x86_64-zlib'
-        'mingw-w64-x86_64-gettext'
-        'mingw-w64-x86_64-pupnp'
-        'mingw-w64-x86_64-python'
-    )
-    if ($All) {
-        $packages += @(
-            'mingw-w64-x86_64-libgd'
-            'mingw-w64-x86_64-libmaxminddb'
-            'mingw-w64-x86_64-readline'
-        )
-    }
-
+        'toolchain', 'cmake', 'ninja', 'pkgconf', 'ccache'
+        'boost', 'crypto++', 'wxwidgets3.3-msw', 'zlib', 'gettext'
+        'libgd', 'libmaxminddb', 'ngtcp2', 'readline'
+        'pupnp', 'python'
+    ) | ForEach-Object { "mingw-w64-clang-x86_64-$_" }
     # Il primo -Syuu puo' terminare la shell dopo aver aggiornato il core
     # di MSYS2: e' il comportamento documentato di pacman. Si rilancia una
     # seconda volta, e solo il secondo esito conta.
     Write-Host '--> aggiornamento sistema MSYS2 (pass 1/2)'
-    $env:MSYSTEM = 'MINGW64'; $env:CHERE_INVOKING = '1'
+    $env:MSYSTEM = 'CLANG64'; $env:CHERE_INVOKING = '1'
     & $Bash -lc 'pacman -Syuu --noconfirm' | Out-Null
 
     Write-Host '--> aggiornamento sistema MSYS2 (pass 2/2)'
@@ -218,7 +201,7 @@ Write-Host ''
 Write-Host '==> Verifica toolchain' -ForegroundColor Cyan
 Invoke-Mingw -Activity 'Verifica toolchain' -Script @'
 missing=""
-for t in gcc g++ cmake ninja wx-config; do
+for t in clang clang++ cmake ninja wx-config; do
     command -v "$t" >/dev/null || missing="$missing $t"
 done
 if [ -n "$missing" ]; then
@@ -226,7 +209,7 @@ if [ -n "$missing" ]; then
     echo "Rilancia con -Bootstrap per installare le dipendenze." >&2
     exit 1
 fi
-printf '    %-10s %s\n' gcc "$(gcc -dumpversion)" cmake "$(cmake --version | head -1 | awk '{print $3}')" wx "$(wx-config --version)"
+printf '    %-10s %s\n' clang "$(clang -dumpversion)" cmake "$(cmake --version | head -1 | awk '{print $3}')" wx "$(wx-config --version)"
 '@
 
 # --------------------------------------------------------------------
@@ -251,13 +234,12 @@ if ($All) {
         '-DBUILD_DAEMON=YES'
         '-DBUILD_REMOTEGUI=YES'
         '-DBUILD_AMULECMD=YES'
-        '-DBUILD_WEBSERVER=YES'
+        '-DBUILD_AMULEAPI=YES'
         '-DBUILD_ED2K=YES'
         '-DBUILD_ALC=YES'
         '-DBUILD_ALCC=YES'
         '-DBUILD_WXCAS=YES'
         '-DBUILD_TESTING=YES'
-        '-DENABLE_IP2COUNTRY=YES'
     )
 } else {
     $cmakeFlags += '-DBUILD_TESTING=NO'
@@ -267,7 +249,7 @@ $needConfigure = -not (Test-Path (Join-Path $RepoRoot "$BuildDir\build.ninja"))
 if ($needConfigure) {
     Write-Host ''
     Write-Host '==> Configurazione CMake' -ForegroundColor Cyan
-    # Generatore Ninja: e' quello che usa la CI su MINGW64. Nota che
+    # Generatore Ninja: e' quello che usa la CI su CLANG64. Nota che
     # packaging/windows/build.sh usa "MinGW Makefiles", ma per un motivo
     # specifico di CLANGARM64 (crash di ninja in try_compile), non
     # applicabile qui.
@@ -324,8 +306,8 @@ Get-ChildItem (Join-Path $RepoRoot "$BuildDir\src") -Filter *.exe |
     Where-Object { $_.Name -ne 'amule.exe' } |
     ForEach-Object { Write-Host "     inoltre: $($_.FullName)" -ForegroundColor DarkGray }
 
-# L'eseguibile linka le DLL di MINGW64, che non sono nel PATH di Windows:
-# va avviato da una shell MINGW64, oppure da un albero installato in cui
+# L'eseguibile linka le DLL di CLANG64, che non sono nel PATH di Windows:
+# va avviato da una shell CLANG64, oppure da un albero installato in cui
 # cmake ha copiato le DLL accanto all'exe (vedi src/CMakeLists.txt,
 # blocco GET_RUNTIME_DEPENDENCIES).
 Write-Host ''
@@ -337,6 +319,6 @@ Write-Host "    cmake --install $BuildDir --prefix .\amule-portable-x64" -Foregr
 if ($Run) {
     Write-Host ''
     Write-Host '==> Avvio amule.exe' -ForegroundColor Cyan
-    $env:MSYSTEM = 'MINGW64'; $env:CHERE_INVOKING = '1'
+    $env:MSYSTEM = 'CLANG64'; $env:CHERE_INVOKING = '1'
     & $Bash -lc "cd '$RepoRootMsys' && ./$BuildDir/src/amule.exe &" | Out-Null
 }
