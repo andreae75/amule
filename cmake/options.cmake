@@ -274,7 +274,9 @@ if (WIN32)
 endif (WIN32)
 
 if (NEED_LIB_MULEAPPCOMMON)
-	option (ENABLE_UPNP "enable UPnP support in aMule" ON)
+	# NeRvOuX: off by default. UPnP lets software on the LAN open ports on the router, and
+	# libupnp has a long CVE history; the fork never builds it. Pass -DENABLE_UPNP=YES to opt in.
+	option (ENABLE_UPNP "enable UPnP support in aMule" OFF)
 endif()
 
 # IPv4 uTP in amule/amuled only: datagram framing, inbound streams and outbound

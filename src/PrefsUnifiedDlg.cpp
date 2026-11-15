@@ -534,6 +534,20 @@ static std::vector<int> OfferedDebugCategories()
 	return offered;
 }
 
+// NeRvOuX: removes the UPnP controls from the dialog when the core cannot forward ports, so a
+// build without ENABLE_UPNP shows no trace of it rather than dead, greyed toggles.
+static void HideUPnPControls(wxWindow *parent)
+{
+	for (int id : {IDC_UPNP_ENABLED, IDC_UPNPTCPPORTTEXT, IDC_UPNPTCPPORT, IDC_UPNP_EC_ENABLED}) {
+		if (wxWindow *control = parent->FindWindow(id)) {
+			control->Hide();
+			if (wxWindow *page = control->GetParent()) {
+				page->Layout();
+			}
+		}
+	}
+}
+
 /** Represents one config tab. */
 struct PrefsPage
 {
@@ -1509,6 +1523,11 @@ bool PrefsUnifiedDlg::TransferToWindow()
 	FindWindow(IDC_UPNP_ENABLED)->Enable(upnpAvailable || pcpAvailable);
 	FindWindow(IDC_UPNPTCPPORT)->Enable(upnpAvailable && thePrefs::GetUPnPEnabled());
 	FindWindow(IDC_UPNPTCPPORTTEXT)->Enable(upnpAvailable && thePrefs::GetUPnPEnabled());
+	// NeRvOuX: a core that cannot forward at all gets no router controls, not greyed ones -- the
+	// fork builds without UPnP and PCP on purpose (router port forwarding is an attack surface).
+	if (!upnpAvailable && !pcpAvailable) {
+		HideUPnPControls(this);
+	}
 #ifndef CLIENT_GUI
 #ifndef ENABLE_UPNP
 	FindWindow(IDC_UPNP_EC_ENABLED)->Enable(false);
