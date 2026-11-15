@@ -1247,9 +1247,31 @@ void CSearchDlg::OnFieldChanged(wxEvent &WXUNUSED(evt))
 void CSearchDlg::UpdateStartButtonState()
 {
 	// NeRvOuX: a playlist import in progress owns the searches; starting one by hand would
-	// take its place halfway through.
+	// take its place halfway through. Artist / Album / Title alone are enough to search with,
+	// see MediaKeywords().
 	FindWindow(IDC_STARTS)->Enable(m_playlistImport == nullptr &&
-		!CastChild(IDC_SEARCHNAME, wxTextEntry)->GetValue().IsEmpty());
+		(!CastChild(IDC_SEARCHNAME, wxTextEntry)->GetValue().IsEmpty() ||
+			!MediaKeywords().IsEmpty()));
+}
+
+wxString CSearchDlg::MediaKeywords() const
+{
+	// NeRvOuX: eD2k and Kad search by keywords; the media fields are only filters on the
+	// results. With the name field empty, the artist, album and title become the keywords,
+	// and stay filters as well.
+	if (!CastChild(IDC_EXTENDEDSEARCHCHECK, wxCheckBox)->GetValue()) {
+		return wxEmptyString;
+	}
+	CSearchList::CSearchParams media;
+	m_metadataFields->Read(media);
+	wxString words;
+	for (wxString part : { media.artist, media.album, media.title }) {
+		part.Trim(true).Trim(false);
+		if (!part.IsEmpty()) {
+			words += (words.IsEmpty() ? "" : " ") + part;
+		}
+	}
+	return words;
 }
 
 void CSearchDlg::OnFilteringChange(wxCommandEvent &WXUNUSED(evt))
@@ -1651,6 +1673,9 @@ CSearchList::CSearchParams CSearchDlg::ReadSearchParams(bool showWarning)
 	params.searchString.Trim(true);
 	params.searchString.Trim(false);
 
+	if (params.searchString.IsEmpty()) {
+		params.searchString = MediaKeywords(); // NeRvOuX: search by artist / album / title
+	}
 	if (params.searchString.IsEmpty()) {
 		return params;
 	}
