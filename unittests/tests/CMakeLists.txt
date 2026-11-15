@@ -2899,6 +2899,7 @@ if (TARGET wxWidgets::CORE)
             ${name}.cpp
             NativeListTestMain.cpp
             ${CMAKE_SOURCE_DIR}/src/MuleDataViewCtrl.cpp
+            ${CMAKE_SOURCE_DIR}/src/SelectionExport.cpp # NeRvOuX: MuleDataViewCtrl uses it
             ${CMAKE_SOURCE_DIR}/src/MuleVirtualDataViewCtrl.cpp
             ${CMAKE_SOURCE_DIR}/src/MuleBarRenderer.cpp
             ${CMAKE_SOURCE_DIR}/src/MuleIconTextRenderer.cpp

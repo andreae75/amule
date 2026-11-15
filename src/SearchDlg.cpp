@@ -41,7 +41,9 @@
 #include <tags/FileTags.h>
 
 #include "SearchDlg.h" // Interface declarations.
-#include "PlaylistImportDlg.h" // Needed for CPlaylistImportDlg
+#ifndef CLIENT_GUI
+#include "PlaylistImportDlg.h" // NeRvOuX: Needed for CPlaylistImportDlg (local core only)
+#endif
 #include "SearchModeIcons.h"
 #include "SearchTypeChoices.h"
 #include "SearchMetadataPanel.h"
@@ -1563,9 +1565,11 @@ void CSearchDlg::ResetControls()
 	FindWindow(IDC_CANCELS)->Disable();
 	UpdateStartButtonState();
 
+#ifndef CLIENT_GUI
 	if (m_playlistImport != nullptr) {
 		m_playlistImport->OnSearchFinished();
 	}
+#endif
 }
 
 void CSearchDlg::LocalSearchEnd()
@@ -1610,9 +1614,11 @@ void CSearchDlg::KadSearchEnd(uint32 id)
 		}
 	}
 
-	if (m_playlistImport != NULL) {
+#ifndef CLIENT_GUI
+	if (m_playlistImport != nullptr) {
 		m_playlistImport->OnSearchFinished();
 	}
+#endif
 }
 
 void CSearchDlg::OnBnClickedDownload(wxCommandEvent &WXUNUSED(evt))
