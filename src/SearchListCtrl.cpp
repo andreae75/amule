@@ -821,6 +821,7 @@ void CSearchListCtrl::OnRightClick(wxDataViewEvent &event)
 			MP_GETED2KLINK,
 			single ? _("Copy eD2k link to clipboard") : _("Copy eD2k links to clipboard"),
 			MenuIcon::Link);
+		AppendCopySelectionMenu(&menu); // NeRvOuX
 
 		// Comments stays single-only: it opens a modal dialog for one result.
 		menu.Enable(MP_GETCOMMENTS, single);
