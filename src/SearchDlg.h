@@ -331,6 +331,9 @@ private:
 	// the definition for why both callers go through it.
 	void UpdateDownloadButtonState();
 	void UpdateStartButtonState();
+	//! NeRvOuX: Artist, Album and Title joined into search words, for a search whose name field
+	//! is empty. Empty when the extended parameters are hidden or those fields are.
+	wxString MediaKeywords() const;
 	void OnListItemSelected(wxDataViewEvent &ev);
 	void OnBnClickedReset(wxCommandEvent &ev);
 	void OnBnClickedClear(wxCommandEvent &ev);
