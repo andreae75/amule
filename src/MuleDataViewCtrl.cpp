@@ -23,6 +23,7 @@
 //
 
 #include "MuleDataViewCtrl.h" // Interface declarations
+#include "SelectionExport.h"  // NeRvOuX: Needed for SelectionExport::Render, CopyToClipboard
 
 #include <wx/app.h>        // Needed for wxTheApp
 #include <wx/dcclient.h>   // Needed for wxClientDC
@@ -54,6 +55,7 @@ wxBEGIN_EVENT_TABLE(CMuleDataViewCtrl, wxDataViewCtrl)
 	EVT_DATAVIEW_COLUMN_HEADER_CLICK(wxID_ANY, CMuleDataViewCtrl::OnColumnHeaderClick)
 	EVT_DATAVIEW_COLUMN_HEADER_RIGHT_CLICK(wxID_ANY, CMuleDataViewCtrl::OnColumnHeaderRightClick)
 	EVT_MENU_RANGE(MP_LISTCOL_1, MP_LISTCOL_25, CMuleDataViewCtrl::OnColumnMenuSelected)
+	EVT_MENU_RANGE(MP_COPYSEL_TEXT, MP_COPYSEL_HTML, CMuleDataViewCtrl::OnCopySelection) // NeRvOuX
 	EVT_DPI_CHANGED(CMuleDataViewCtrl::OnDPIChanged)
 	EVT_IDLE(CMuleDataViewCtrl::OnIdle)
 	EVT_CHAR(CMuleDataViewCtrl::OnChar)
@@ -1005,6 +1007,11 @@ void CMuleDataViewCtrl::OnKeyDown(wxKeyEvent &evt)
 		ShowColumnMenu();
 		return;
 	}
+	// NeRvOuX: Ctrl+C (Command+C on macOS) copies the selected rows as plain text.
+	if (evt.GetModifiers() == wxMOD_CMD && evt.GetKeyCode() == 'C') {
+		CopySelection(SelectionExport::PlainText);
+		return;
+	}
 #ifdef __WXOSX__
 	// wx's Cocoa backend has no keyboard-triggered path to wxEVT_DATAVIEW_ITEM_CONTEXT_MENU. It
 	// does handle wxEVT_CONTEXT_MENU -- that is how a right-click becomes a dataview event
@@ -1130,3 +1137,114 @@ void CMuleDataViewCtrl::MoveByPage(PageMotion motion, bool extend)
 	EnsureVisible(targetItem);
 }
 #endif // __WXOSX__
+
+// --- NeRvOuX: copy selection to clipboard -----------------------------------
+
+void CMuleDataViewCtrl::AppendCopySelectionMenu(wxMenu *menu)
+{
+	auto *copymenu = new wxMenu();
+	copymenu->Append(MP_COPYSEL_TEXT, _("Plain text"));
+	copymenu->Append(MP_COPYSEL_CSV, _("CSV"));
+	copymenu->Append(MP_COPYSEL_JSON, _("JSON"));
+	copymenu->Append(MP_COPYSEL_HTML, _("HTML"));
+	menu->Append(MP_MENU_COPYSEL, _("Copy selection to clipboard"), copymenu);
+}
+
+wxString CMuleDataViewCtrl::GetCellExportText(const wxDataViewItem &item, unsigned modelColumn) const
+{
+	const wxDataViewModel *model = GetModel();
+	if (!model || !model->HasValue(item, modelColumn)) {
+		return wxEmptyString;
+	}
+	wxVariant value;
+	model->GetValue(value, item, modelColumn);
+	if (value.GetType() == "string") {
+		return value.GetString();
+	}
+	if (value.GetType() == "wxDataViewIconText") {
+		wxDataViewIconText cell;
+		cell << value;
+		return cell.GetText();
+	}
+	if (value.GetType() == "long" || value.GetType() == "double" || value.GetType() == "bool") {
+		return value.MakeString();
+	}
+	return wxEmptyString;
+}
+
+wxString CMuleDataViewCtrl::GetColumnExportKey(unsigned modelColumn) const
+{
+	for (unsigned i = 0; i < RealColumnCount(); ++i) {
+		if (GetColumn(i)->GetModelColumn() == modelColumn) {
+			return SelectionExport::KeyFromHeader(GetColumn(i)->GetTitle(), modelColumn);
+		}
+	}
+	return SelectionExport::KeyFromHeader(wxEmptyString, modelColumn);
+}
+
+void CMuleDataViewCtrl::CopySelection(int format)
+{
+	wxDataViewItemArray selected;
+	GetSelections(selected);
+	if (selected.empty()) {
+		return;
+	}
+
+	// Rows in display order, not selection order.
+	wxDataViewItemArray ordered;
+	GetDisplayOrder(ordered);
+	std::vector<wxDataViewItem> rows;
+	for (const wxDataViewItem &item : ordered) {
+		if (IsSelected(item)) {
+			rows.push_back(item);
+		}
+	}
+	if (rows.empty()) { // a tree list whose display order omits collapsed children
+		rows.assign(selected.begin(), selected.end());
+	}
+
+	// Every column, hidden ones included: an export that drops fields depending on how the
+	// list happens to be configured is worse than a wide one.
+	SelectionExport::Table table;
+	std::vector<unsigned> modelColumns;
+	for (unsigned i = 0; i < RealColumnCount(); ++i) {
+		const wxDataViewColumn *col = GetColumn(i);
+		if (col->GetTitle().IsEmpty()) {
+			continue;
+		}
+		modelColumns.push_back(col->GetModelColumn());
+		table.headers.push_back(col->GetTitle());
+		table.keys.push_back(GetColumnExportKey(col->GetModelColumn()));
+	}
+	for (const wxDataViewItem &item : rows) {
+		std::vector<wxString> cells;
+		cells.reserve(modelColumns.size());
+		for (unsigned modelColumn : modelColumns) {
+			cells.push_back(GetCellExportText(item, modelColumn));
+		}
+		table.rows.push_back(std::move(cells));
+	}
+
+	const auto fmt = static_cast<SelectionExport::Format>(format);
+	SelectionExport::CopyToClipboard(SelectionExport::Render(table, fmt), fmt);
+}
+
+void CMuleDataViewCtrl::OnCopySelection(wxCommandEvent &evt)
+{
+	switch (evt.GetId()) {
+	case MP_COPYSEL_TEXT:
+		CopySelection(SelectionExport::PlainText);
+		break;
+	case MP_COPYSEL_CSV:
+		CopySelection(SelectionExport::CSV);
+		break;
+	case MP_COPYSEL_JSON:
+		CopySelection(SelectionExport::JSON);
+		break;
+	case MP_COPYSEL_HTML:
+		CopySelection(SelectionExport::HTML);
+		break;
+	default:
+		wxFAIL;
+	}
+}

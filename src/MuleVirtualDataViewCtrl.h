@@ -182,6 +182,13 @@ protected:
 	//! Text for a cell. Called only for cells being drawn.
 	virtual wxString GetItemColumnText(wxUIntPtr data, unsigned column) const = 0;
 
+	//! NeRvOuX: the export reads the same text the cells are drawn from.
+	wxString GetCellExportText(const wxDataViewItem &item, unsigned modelColumn) const override
+	{
+		const wxUIntPtr data = ItemAt(GetModelRow(item));
+		return data ? GetItemColumnText(data, modelColumn) : wxString();
+	}
+
 	/**
 	 * Icon for a cell in a column appended as an icon+text column. Return false to draw text
 	 * alone.

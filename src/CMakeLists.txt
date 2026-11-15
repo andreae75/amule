@@ -1045,6 +1045,7 @@ if (NEED_LIB_MULEAPPGUI)
 		CellToolTipWindow.cpp
 		MuleDataViewCtrl.cpp
 		MuleVirtualDataViewCtrl.cpp
+		SelectionExport.cpp # NeRvOuX
 		MuleNotebook.cpp
 		MuleTextCtrl.cpp
 		MuleLogCtrl.cpp

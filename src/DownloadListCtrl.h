@@ -132,6 +132,9 @@ protected:
 	/// Text of one cell, pulled on demand for the cells being drawn.
 	wxString GetItemColumnText(wxUIntPtr item, unsigned column) const override;
 
+	/// NeRvOuX: the Progress bar exports as its percentage.
+	wxString GetCellExportText(const wxDataViewItem &item, unsigned modelColumn) const override;
+
 	/// Rating/comment smiley on the File Name column, nothing elsewhere.
 	bool GetItemIcon(wxUIntPtr item, unsigned column, wxBitmapBundle &icon) const override;
 
