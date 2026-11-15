@@ -1032,6 +1032,7 @@ if (NEED_LIB_MULEAPPGUI)
 		MuleGifCtrl.cpp
 		MuleDataViewCtrl.cpp
 		MuleVirtualDataViewCtrl.cpp
+		SelectionExport.cpp # NeRvOuX
 		MuleNotebook.cpp
 		MuleTextCtrl.cpp
 		MuleLogCtrl.cpp

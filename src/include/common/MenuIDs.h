@@ -168,7 +168,13 @@ enum
 	DOWNLOAD_ITEM3,
 	DOWNLOAD_ITEM4,
 	DOWNLOAD_ITEM5,
-	DOWNLOAD_ITEM6
+	DOWNLOAD_ITEM6,
+	// NeRvOuX: "Copy selection to clipboard" submenu of the lists (see SelectionExport.h).
+	MP_MENU_COPYSEL,
+	MP_COPYSEL_TEXT,
+	MP_COPYSEL_CSV,
+	MP_COPYSEL_JSON,
+	MP_COPYSEL_HTML
 };
 
 #endif // COMMONMENUIDS_H

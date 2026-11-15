@@ -487,6 +487,7 @@ void CDownloadListCtrl::OnItemRightClicked(wxDataViewEvent &event)
 	AppendMenuIcon(m_menu, MP_GETMAGNETLINK, _("Copy magnet URI to clipboard"), MenuIcon::Link);
 	AppendMenuIcon(m_menu, MP_GETED2KLINK, _("Copy eD2k &link to clipboard"), MenuIcon::Link);
 	m_menu->Append(MP_WS, _("Copy feedback to clipboard"));
+	AppendCopySelectionMenu(m_menu); // NeRvOuX
 	m_menu->AppendSeparator();
 
 	// Same entry the search list offers, on the same gate: a partfile's hash is the completed
@@ -897,6 +898,17 @@ bool CDownloadListCtrl::OnListKey(wxKeyEvent &event)
 	default:
 		return false;
 	}
+}
+
+wxString CDownloadListCtrl::GetCellExportText(const wxDataViewItem &item, unsigned modelColumn) const
+{
+	if (modelColumn == COLUMN_DL_PROGRESS) {
+		if (const wxUIntPtr data = ItemAt(GetModelRow(item))) {
+			return CFormat("%.1f%%") % reinterpret_cast<CPartFile *>(data)->GetPercentCompleted();
+		}
+		return wxEmptyString;
+	}
+	return CMuleVirtualDataViewCtrl::GetCellExportText(item, modelColumn);
 }
 
 wxString CDownloadListCtrl::GetItemColumnText(wxUIntPtr item, unsigned column) const

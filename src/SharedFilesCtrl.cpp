@@ -293,6 +293,7 @@ void CSharedFilesCtrl::OnItemRightClicked(wxDataViewEvent &event)
 			_("Copy eD2k link to clipboard (&AICH info + Source)"),
 			MenuIcon::Link);
 		m_menu->Append(MP_WS, _("Copy feedback to clipboard"));
+		AppendCopySelectionMenu(m_menu); // NeRvOuX
 		m_menu->AppendSeparator();
 
 		// Same entry the search list offers, on the same gate. Every row here has a hash,
