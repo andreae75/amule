@@ -1356,7 +1356,7 @@ msgstr "non leggibile"
 msgid "outside the folders the daemon allows (configured on the daemon)"
 msgstr "al di fuori delle cartelle che il demone autorizza (configurate sul demone stesso)"
 
-#: src/amule-remote-gui.cpp
+#: src/amule-remote-gui.cpp src/PlaylistImportDlg.cpp
 msgid "not found"
 msgstr "non trovato"
 
@@ -2121,8 +2121,8 @@ msgstr "Server locale"
 msgid "Remote Server"
 msgstr "Server remoto"
 
-#: src/DataToText.cpp src/KadDlg.cpp src/muuli_wdr.cpp src/SearchModeIcons.h
-#: src/TextClient.cpp
+#: src/DataToText.cpp src/KadDlg.cpp src/muuli_wdr.cpp
+#: src/PlaylistImportDlg.cpp src/SearchModeIcons.h src/TextClient.cpp
 msgid "Kad"
 msgstr "Kad"
 
@@ -2368,8 +2368,8 @@ msgstr "Impossibile modificare all'interno di una condivisione ricorsiva"
 msgid "Part"
 msgstr "Parte"
 
-#: src/DownloadListCtrl.cpp src/PartFileConvertDlg.cpp src/SearchListCtrl.cpp
-#: src/SharedFilesCtrl.cpp
+#: src/DownloadListCtrl.cpp src/PartFileConvertDlg.cpp
+#: src/PlaylistImportDlg.cpp src/SearchListCtrl.cpp src/SharedFilesCtrl.cpp
 msgid "Size"
 msgstr "Dimensione"
 
@@ -2387,7 +2387,7 @@ msgid "Progress"
 msgstr "Avanzamento"
 
 #: src/DownloadListCtrl.cpp src/FileDetailListCtrl.cpp src/PartFile.cpp
-#: src/SearchListCtrl.cpp
+#: src/PlaylistImportDlg.cpp src/SearchListCtrl.cpp
 msgid "Sources"
 msgstr "Fonti"
 
@@ -4529,7 +4529,7 @@ msgid_plural "%u further shared files are gone (not listed individually)"
 msgstr[0] "%u altro file condiviso non esiste più (non elencato singolarmente)"
 msgstr[1] "Altri %u file condivisi non esistono più (non elencati singolarmente)"
 
-#: src/MuleNotebook.cpp src/muuli_wdr.cpp
+#: src/MuleNotebook.cpp src/muuli_wdr.cpp src/PlaylistImportDlg.cpp
 msgid "Close"
 msgstr "Chiudi"
 
@@ -4548,6 +4548,26 @@ msgstr "Mostra tutte le colonne (mantieni le larghezze)"
 #: src/MuleDataViewCtrl.cpp
 msgid "Restore default columns and widths"
 msgstr "Ripristina colonne e larghezze predefinite"
+
+#: src/MuleDataViewCtrl.cpp
+msgid "Plain text"
+msgstr "Testo semplice"
+
+#: src/MuleDataViewCtrl.cpp
+msgid "CSV"
+msgstr "CSV"
+
+#: src/MuleDataViewCtrl.cpp
+msgid "JSON"
+msgstr "JSON"
+
+#: src/MuleDataViewCtrl.cpp
+msgid "HTML"
+msgstr "HTML"
+
+#: src/MuleDataViewCtrl.cpp
+msgid "Copy selection to clipboard"
+msgstr "Copia la selezione negli appunti"
 
 #: src/MuleTextCtrl.cpp
 msgid "Cut"
@@ -4823,7 +4843,8 @@ msgstr "Non connesso..."
 msgid "Search"
 msgstr "Cerca"
 
-#: src/muuli_wdr.cpp src/SearchListCtrl.cpp src/SharedFilesCtrl.cpp
+#: src/muuli_wdr.cpp src/PlaylistImportDlg.cpp src/SearchListCtrl.cpp
+#: src/SharedFilesCtrl.cpp
 msgid "Type"
 msgstr "Tipo"
 
@@ -4874,6 +4895,14 @@ msgstr "Testi"
 #: src/muuli_wdr.cpp src/OtherFunctions.cpp
 msgid "Videos"
 msgstr "Video"
+
+#: src/muuli_wdr.cpp
+msgid "Audio (HD)"
+msgstr "Audio (HD)"
+
+#: src/muuli_wdr.cpp
+msgid "Videos (HD)"
+msgstr "Video (HD)"
 
 #: src/muuli_wdr.cpp
 msgid "Extension"
@@ -4935,9 +4964,13 @@ msgstr "Estendi"
 msgid "Ask already-responded Kad peers to widen the search. Each click queries the next-closest peer for more contacts (KADEMLIA_FIND_VALUE_MORE), surfacing additional file matches that the search's initial alpha frontier missed."
 msgstr "Chiedi ai peer Kad che hanno già risposto di ampliare la ricerca. Ogni clic interroga il peer più vicino successivo per ottenere altri contatti (KADEMLIA_FIND_VALUE_MORE), facendo emergere ulteriori corrispondenze di file che la frontiera alfa iniziale della ricerca non ha rilevato."
 
-#: src/muuli_wdr.cpp
+#: src/muuli_wdr.cpp src/PlaylistImportDlg.cpp
 msgid "Stop"
 msgstr "Ferma"
+
+#: src/muuli_wdr.cpp
+msgid "Import a playlist..."
+msgstr "Importa una playlist..."
 
 #: src/muuli_wdr.cpp src/SearchListCtrl.cpp
 msgid "Download"
@@ -5096,8 +5129,8 @@ msgstr "Bitrate"
 msgid "Codec"
 msgstr "Codec"
 
-#: src/muuli_wdr.cpp src/SearchMetadataPanel.cpp src/SearchListCtrl.cpp
-#: src/SharedFilesCtrl.cpp
+#: src/muuli_wdr.cpp src/PlaylistImportDlg.cpp src/SearchMetadataPanel.cpp
+#: src/SearchListCtrl.cpp src/SharedFilesCtrl.cpp
 msgid "Artist"
 msgstr "Artista"
 
@@ -5106,8 +5139,8 @@ msgstr "Artista"
 msgid "Album"
 msgstr "Album"
 
-#: src/muuli_wdr.cpp src/SearchMetadataPanel.cpp src/SearchListCtrl.cpp
-#: src/SharedFilesCtrl.cpp
+#: src/muuli_wdr.cpp src/PlaylistImportDlg.cpp src/SearchMetadataPanel.cpp
+#: src/SearchListCtrl.cpp src/SharedFilesCtrl.cpp
 msgid "Title"
 msgstr "Titolo"
 
@@ -7074,7 +7107,7 @@ msgstr "Aggiunta download e salvataggio nuovo file parziale in corso"
 msgid "Import partfiles"
 msgstr "Importazione file parziale"
 
-#: src/PartFileConvertDlg.cpp
+#: src/PartFileConvertDlg.cpp src/PlaylistImportDlg.cpp
 msgid "State"
 msgstr "Stato"
 
@@ -7295,6 +7328,218 @@ msgstr "Attraversamento NAT (QUIC)"
 #: src/PeerCapabilities.h
 msgid "Skips unknown source exchange tags"
 msgstr "Salta i tag sconosciuti dello scambio fonti"
+
+#: src/Playlist.cpp
+msgid "No list of tracks was found in this file."
+msgstr "Nessun elenco di tracce trovato in questo file."
+
+#: src/Playlist.cpp
+msgid "This playlist holds no track with a title."
+msgstr "Questa playlist non contiene tracce con un titolo."
+
+#: src/Playlist.cpp
+msgid "The file could not be opened."
+msgstr "Impossibile aprire il file."
+
+#: src/Playlist.cpp
+msgid "The file could not be read as UTF-8 text."
+msgstr "Impossibile leggere il file come testo UTF-8."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Import a playlist"
+msgstr "Importa una playlist"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Choose a playlist file to begin."
+msgstr "Scegli un file di playlist per cominciare."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Choose a playlist file to begin. This build has no tick boxes, so the highlighted rows are the ones that get downloaded."
+msgstr "Scegli un file di playlist per cominciare. Questa build non ha le caselle di spunta: vengono scaricate le righe evidenziate."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Playlist:"
+msgstr "Playlist:"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Browse..."
+msgstr "Sfoglia..."
+
+#: src/PlaylistImportDlg.cpp
+msgid "#"
+msgstr "#"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Best match"
+msgstr "Miglior corrispondenza"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Local"
+msgstr "Locale"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Global"
+msgstr "Globale"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Seconds per track:"
+msgstr "Secondi per traccia:"
+
+#: src/PlaylistImportDlg.cpp
+msgid "A global search does not stop when it has found something: it asks every server it knows, one every 750 ms. This is how long a track is given before the queue moves on."
+msgstr "Una ricerca globale non si ferma quando ha trovato qualcosa: interroga tutti i server che conosce, uno ogni 750 ms. Questo e' il tempo concesso a una traccia prima di passare alla successiva."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Category:"
+msgstr "Categoria:"
+
+#: src/PlaylistImportDlg.cpp src/SearchDlg.cpp src/SearchListCtrl.cpp
+msgid "Main"
+msgstr "Principale"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Tick all found"
+msgstr "Seleziona tutte le trovate"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Start searching"
+msgstr "Avvia la ricerca"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Download ticked"
+msgstr "Scarica i selezionati"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Search for this track by hand..."
+msgstr "Cerca questa traccia a mano..."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Tick the highlighted rows"
+msgstr "Seleziona le righe evidenziate"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Untick the highlighted rows"
+msgstr "Deseleziona le righe evidenziate"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Tick all found\tCtrl+A"
+msgstr "Seleziona tutte le trovate\tCtrl+A"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Tick none"
+msgstr "Deseleziona tutte"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Invert the ticks"
+msgstr "Inverti la selezione"
+
+#: src/PlaylistImportDlg.cpp
+msgid "The search panel is ready, but this import is using the one search the network allows. Stop it to search by hand."
+msgstr "Il pannello di ricerca e' pronto, ma questa importazione sta usando l'unica ricerca consentita dalla rete. Fermala per cercare a mano."
+
+#: src/PlaylistImportDlg.cpp
+msgid "waiting"
+msgstr "in attesa"
+
+#: src/PlaylistImportDlg.cpp
+msgid "queued"
+msgstr "in coda"
+
+#: src/PlaylistImportDlg.cpp
+msgid "found"
+msgstr "trovata"
+
+#: src/PlaylistImportDlg.cpp
+msgid "already have"
+msgstr "gia' presente"
+
+#: src/PlaylistImportDlg.cpp
+msgid "searching..."
+msgstr "ricerca in corso..."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Choose a playlist"
+msgstr "Scegli una playlist"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Playlist files (*.json)|*.json|All files (*.*)|*.*"
+msgstr "File di playlist (*.json)|*.json|Tutti i file (*.*)|*.*"
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid ""
+"This playlist could not be read:\n"
+"\n"
+"%s"
+msgstr ""
+"Impossibile leggere questa playlist:\n"
+"\n"
+"%s"
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "\"%s\": %u track. Only lossless files will be kept."
+msgid_plural "\"%s\": %u tracks. Only lossless files will be kept."
+msgstr[0] "\"%s\": %u traccia. Verranno tenuti solo i file lossless."
+msgstr[1] "\"%s\": %u tracce. Verranno tenuti solo i file lossless."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Kad is not running."
+msgstr "Kad non e' in esecuzione."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Not connected to an eD2k server."
+msgstr "Non sei connesso a un server eD2k."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Done."
+msgstr "Fatto."
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "Playlist import: %s"
+msgstr "Importazione playlist: %s"
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "Searching %u of %u: %s"
+msgstr "Ricerca %u di %u: %s"
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "Searching %u of %u: %s (%ds of %ds)"
+msgstr "Ricerca %u di %u: %s (%ds di %ds)"
+
+#: src/PlaylistImportDlg.cpp
+msgid "Stopped."
+msgstr "Fermata."
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "%s %u of %u tracks have a lossless candidate."
+msgstr "%s %u tracce su %u hanno un candidato lossless."
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "%u was skipped: aMule already has it."
+msgid_plural "%u were skipped: aMule already has them."
+msgstr[0] "%u saltata: aMule ce l'ha gia'."
+msgstr[1] "%u saltate: aMule le ha gia'."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Nothing was ticked, so nothing was queued."
+msgstr "Non hai selezionato nulla, quindi non e' stato accodato nulla."
+
+#: src/PlaylistImportDlg.cpp
+#, c-format
+msgid "%u track sent to the download queue."
+msgid_plural "%u tracks sent to the download queue."
+msgstr[0] "%u traccia messa in coda di download."
+msgstr[1] "%u tracce messe in coda di download."
+
+#: src/PlaylistImportDlg.cpp
+msgid "Closed."
+msgstr "Chiusa."
 
 #: src/Preferences.cpp
 msgid "Media metadata: FFProbePath is obsolete; aMule now uses its bundled media parser. Removing the old setting."
@@ -8065,10 +8310,6 @@ msgstr "Inserisci dimensioni e disponibilità come numeri interi non negativi en
 #: src/SearchDlg.cpp
 msgid "Min size must be smaller than max size. Max size ignored."
 msgstr "Min size deve essere più piccola di max size. Ignoro max size."
-
-#: src/SearchDlg.cpp src/SearchListCtrl.cpp
-msgid "Main"
-msgstr "Principale"
 
 #: src/SearchMetadataPanel.cpp
 msgid "minutes"
@@ -11365,12 +11606,6 @@ msgstr "Migrazione di una vecchia ECPassword modificata dopo un downgrade; il ve
 #, fuzzy
 #~ msgid "Kad protocol version"
 #~ msgstr "Versione protocollo non valida."
-
-#~ msgid "Local"
-#~ msgstr "Locale"
-
-#~ msgid "Global"
-#~ msgstr "Globale"
 
 #~ msgid ""
 #~ "The number of a file from the last search has to be given.\n"
