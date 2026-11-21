@@ -14,6 +14,33 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.7.1 — 2026-11-21
+
+**Resync onto amule-org master (aMule 3.2.0 +393, 2026-11-21)** — the first one done as a plain
+`git rebase upstream/master`, with one conflict, in the translation catalogs. Upstream's 67 new
+commits are mostly reliability: sources kept after a corrupt part and requests budgeted per peer,
+peers in 39/8 and at IPs ending in .0 accepted, about twenty Kad fixes (publishing, buddies,
+firewall check, flood limits, hardened stored sources), better LowID callbacks, the client view
+showing how each connection was made with A4AF origins kept per file, a redesigned Preferences
+dialog, and IPv6 ranges and bare CIDR lines in the IP filter. EC passwords are no longer taken on
+the command line (`amuled --set-ec-pass-stdin`, `amulecmd --password-stdin`).
+
+### Added
+- **Search by artist, album or title alone.** With the name field empty, the Artist, Album and
+  Title fields become the search words and stay filters as well; Start enables as soon as any of
+  them has text. eD2k and Kad search by keywords only, so upstream left Start off.
+
+### Fixed
+- **`amulegui` builds again with the fork's features.** The playlist importer works on the local
+  core's search results, so it is now `amule` only; its button is not built into `amulegui`.
+- **Audio (HD) and Videos (HD) moved to the end of the File Type list**, after upstream's own
+  entries, so upstream's indices and its `SearchFormTest` stay unchanged.
+
+### Checked
+- UPnP stays out. Upstream added an IPv6 pinhole through IGD2 (#2466); it lives in
+  `UPnPBase.cpp` and the `ENABLE_UPNP` blocks of `amule.cpp`, so a build with UPnP off still has
+  none of it.
+
 ## 0.7.0 — 2026-11-15
 
 **Resync onto [amule-org/amule](https://github.com/amule-org/amule) master (aMule 3.2.0 +326,
