@@ -14,6 +14,7 @@ base). The fork is upstream taken as it is plus a thin layer of its own features
 - Resync with `git rebase upstream/master` (rerere is on). Don't commit regenerated `po/*.po` in
   feature commits; `scripts/update-po.sh` only rewrites `po/amule.pot`, Weblate does the rest.
 - UPnP stays out (`ENABLE_UPNP` defaults to `OFF` here, unlike upstream).
+- PCP stays out too (`ENABLE_PCP`, a fork option, defaults to `OFF`): same router port opening, IPv6 side.
 - The fork's home page is `.github/README.md` and its history `CHANGELOG-NeRvOuX.md`; upstream's
   `README.md` and `docs/CHANGELOG.md` are theirs.
 

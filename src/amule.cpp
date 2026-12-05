@@ -85,7 +85,9 @@
 #include "IPv6ChangeNotification.h" // Needed for ShouldMarkIPv6ChangeNotification
 #include "IPv6PinholePolicy.h"      // Needed for pinhole request and renewal policy
 #include "PCPApplicationPolicy.h"   // Needed for PCP target gating
+#ifdef ENABLE_PCP                   // NeRvOuX: PCP is opt-in
 #include "PCPManager.h"             // Needed for PCP gateway mapping lifecycle
+#endif
 #endif
 #include "HashListFile.h"
 #include "ClientCreditsList.h"    // Needed for CClientCreditsList
@@ -297,7 +299,7 @@ CamuleApp::CamuleApp()
 
 CamuleApp::~CamuleApp()
 {
-#ifdef ENABLE_IPV6
+#ifdef ENABLE_PCP
 	delete m_pcpManager;
 	m_pcpManager = nullptr;
 #endif
@@ -1785,7 +1787,7 @@ bool CamuleApp::ReinitializeNetwork(wxString *msg)
 		*msg << "*** Client UDP socket (extended eMule) disabled on preferences";
 	}
 
-#ifdef ENABLE_IPV6
+#ifdef ENABLE_PCP
 	// ReinitializeNetwork runs after the daemon fork; the manager owns its worker thread. It
 	// exists before StartUPnP's first pinhole pass, so that pass asks PCP first.
 	if (!m_pcpManager) {
@@ -2508,6 +2510,7 @@ void CamuleApp::RequestIPv6Pinholes()
 	// One owner per pinhole, decided here only: gateways such as miniupnpd keep one entry for
 	// both protocols and refuse the protocol that did not create it.
 	pcp::PinholeOwners owners;
+#ifdef ENABLE_PCP
 	if (m_pcpManager) {
 		const pcp::LeaseSnapshot lease = m_pcpManager->LeaseState();
 		owners.pcpLease = lease.active;
@@ -2515,6 +2518,9 @@ void CamuleApp::RequestIPv6Pinholes()
 	} else {
 		owners.pcpFailed = true;
 	}
+#else
+	owners.pcpFailed = true;
+#endif
 #ifdef ENABLE_UPNP
 	const bool igd2 = m_upnp != nullptr && thePrefs::GetUPnPEnabled();
 	owners.igd2Available = igd2;
@@ -2522,6 +2528,7 @@ void CamuleApp::RequestIPv6Pinholes()
 #endif
 	const pcp::PinholeRoute route = pcp::DecidePinholeRoute(target.has_value(), owners);
 
+#ifdef ENABLE_PCP
 	if (m_pcpManager) {
 		switch (route) {
 		case pcp::PinholeRoute::Close:
@@ -2536,6 +2543,7 @@ void CamuleApp::RequestIPv6Pinholes()
 			break;
 		}
 	}
+#endif
 
 #ifdef ENABLE_UPNP
 	if (!igd2) {
@@ -2585,6 +2593,7 @@ void CamuleApp::CheckIPv6PinholeSignals()
 {
 #ifdef ENABLE_IPV6
 	bool requestNow = false;
+#ifdef ENABLE_PCP
 	if (m_pcpManager) {
 		const pcp::LeaseSnapshot lease = m_pcpManager->LeaseState();
 		if (lease.active && !m_pcpLeaseSeen) {
@@ -2595,6 +2604,7 @@ void CamuleApp::CheckIPv6PinholeSignals()
 		m_pcpLeaseSeen = lease.active;
 		m_pcpFailedSeen = lease.failed;
 	}
+#endif
 #ifdef ENABLE_UPNP
 	if (m_upnp) {
 		if (m_upnp->TakeSettledGatewayChange()) {
@@ -3440,7 +3450,7 @@ void CamuleApp::ShutDown()
 
 	ReportShutdownStatus(_("Stopping network services..."));
 
-#ifdef ENABLE_IPV6
+#ifdef ENABLE_PCP
 	if (m_pcpManager) {
 		m_pcpManager->Stop();
 		delete m_pcpManager;

@@ -72,7 +72,7 @@ if (BUILD_MONOLITHIC OR BUILD_DAEMON)
 		ThreadTasks.cpp
 	)
 
-	if (ENABLE_IPV6)
+	if (ENABLE_IPV6 AND ENABLE_PCP) # NeRvOuX: PCP is opt-in
 		list (APPEND CORE_SOURCES PCPManager.cpp PCPClient.cpp PCPProtocol.cpp PCPGateway.cpp)
 	endif()
 	if (ENABLE_UTP)

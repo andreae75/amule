@@ -294,6 +294,10 @@ option (ENABLE_QUIC "compile QUIC transport support (needs ngtcp2 and GnuTLS)" O
 # AddressFamilies setting controls at runtime (dual stack by default).
 option (ENABLE_IPV6 "enable native IPv6: dual-stack ed2k TCP, IPv6 dials and our IPv6 address advertised" ON)
 
+# NeRvOuX: off by default. Like UPnP, PCP asks the router to open a port (the IPv6 firewall);
+# the fork never builds it. Pass -DENABLE_PCP=YES to opt in (needs ENABLE_IPV6).
+option (ENABLE_PCP "open an inbound IPv6 pinhole on the router through PCP" OFF)
+
 # NAT traversal between two LowID peers, over uTP or QUIC: the punches and dials
 # of ed2k-server's hole punch, the NAT callback and the Kad buddy rendezvous, and
 # the login flags and keepalives the server paths need. Needs ENABLE_UTP or
@@ -402,7 +406,7 @@ if (ENABLE_QUIC AND NOT (BUILD_MONOLITHIC OR BUILD_DAEMON))
 	set (ENABLE_QUIC OFF)
 endif()
 
-foreach (network_option ENABLE_UTP ENABLE_QUIC ENABLE_NAT_TRAVERSAL ENABLE_IPV6)
+foreach (network_option ENABLE_UTP ENABLE_QUIC ENABLE_NAT_TRAVERSAL ENABLE_IPV6 ENABLE_PCP)
 	if (${network_option})
 		add_compile_definitions (${network_option})
 	endif()

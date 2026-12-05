@@ -58,7 +58,8 @@ inline bool UpnpAvailable()
  */
 inline bool PcpAvailable()
 {
-#if defined(ENABLE_IPV6) && !defined(CLIENT_GUI) && \
+// NeRvOuX: and ENABLE_PCP, which the fork leaves off.
+#if defined(ENABLE_IPV6) && defined(ENABLE_PCP) && !defined(CLIENT_GUI) && \
 	(defined(__linux__) || defined(__APPLE__) || defined(_WIN32))
 	return true;
 #else

@@ -489,11 +489,13 @@ public:
 	UploadBandwidthThrottler *uploadBandwidthThrottler;
 	CUploadDiskIOThread *uploadDiskIOThread; // eMule ref: emule.h:92
 	CAsioService *m_AsioService;
-#ifdef ENABLE_IPV6
+#ifdef ENABLE_PCP
 	pcp::PCPManager *m_pcpManager = nullptr;
 	// LeaseState() at the last CheckIPv6PinholeSignals().
 	bool m_pcpLeaseSeen = false;
 	bool m_pcpFailedSeen = false;
+#endif
+#ifdef ENABLE_IPV6
 	void NoteIPv6PinholeOpened();
 #endif
 	//! Open the node's inbound IPv6 TCP pinhole through PCP or the gateway's IGD2 firewall
