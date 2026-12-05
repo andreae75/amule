@@ -14,6 +14,25 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.8.0 — 2026-12-05
+
+**Resync onto amule-org master (aMule 3.2.0 +566, 2026-12-05)** — 173 upstream commits, with one
+conflict, in the preferences dialog. The big change is the network: upstream now builds and turns
+on, by default, native IPv6, the uTP and QUIC transports and NAT traversal between two LowID
+peers, and the fork follows it. The rest is mostly fixes around these, plus shared folders that
+come back after going missing, a daemon that keeps answering while shares are reloaded, file names
+on two lines in the web UI on phones, Backspace removing list rows, and new Linux packaging.
+
+### Changed
+- **IPv6, uTP, QUIC and NAT traversal are on**, as upstream. Building needs ngtcp2 with GnuTLS
+  (`compile.ps1 -Bootstrap` installs it). An existing build folder keeps its old choices: configure
+  it again with `compile.ps1 -Clean`.
+
+### Added
+- **`ENABLE_PCP`, off by default.** Upstream added PCP to open an inbound IPv6 pinhole on the
+  router; like UPnP it stays out of the fork, sources and all, and the preferences show no router
+  controls.
+
 ## 0.7.1 — 2026-11-21
 
 **Resync onto amule-org master (aMule 3.2.0 +393, 2026-11-21)** — the first one done as a plain
