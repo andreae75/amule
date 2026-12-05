@@ -4,7 +4,7 @@
 
 # aMule — NeRvOuX Edition
 
-### version 0.7.1 · based on aMule 3.2.0 (amule-org master, 2026-11-21)
+### version 0.8.0 · based on aMule 3.2.0 (amule-org master, 2026-12-05)
 
 **A personal fork focused on the desktop experience — mostly on Windows.**
 
@@ -37,6 +37,7 @@ Nothing here changes the eD2k or Kad protocols.
 | **Downloads, shared, search** | Context menu → **Copy selection to clipboard**, as **Plain text**, **CSV**, **JSON** or **HTML** (Ctrl+C copies plain text on every list). Every column, every selected row; JSON keys are untranslated. | A selection goes straight into a spreadsheet, a report or a script. |
 | **Attack surface** | Geolocation is off and not built: `ENABLE_IP2COUNTRY` defaults to `OFF` and libmaxminddb is not installed, so there are no country flags and no MaxMind database to fetch. | A lookup per connecting peer and a database fetched under an account, for a flag that behind a VPN or relay shows the exit node's country and nobody's own. |
 | **Attack surface** | UPnP is off and not built: `ENABLE_UPNP` defaults to `OFF`, `compile.ps1` installs no libupnp, and the preferences show no UPnP controls at all. | UPnP lets anything on the LAN ask the router to open ports, and libupnp has a long CVE history. Forwarding the port by hand once costs less. |
+| **Attack surface** | PCP is off and not built either: the fork option `ENABLE_PCP` defaults to `OFF`, so nothing asks the router to open the IPv6 firewall. | PCP is the successor of the same idea as UPnP: software on the LAN opening ports on the router. |
 | **Identity** | `AMULE_FORK_NAME` / `AMULE_FORK_VERSION`, in the About box, the startup banner and the tray menu — and nowhere else. | Tells this binary apart from an upstream one without misreporting the client to the network. See [Network identity](#network-identity). |
 | **Build (Windows)** | [`compile.ps1`](../compile.ps1): one command from a fresh checkout to `amule.exe`, in the MSYS2 **CLANG64** environment upstream's CI uses. `-Bootstrap` installs the dependencies; `-All` adds the daemon, remote GUI, amuleapi and utilities. | `scripts/compile.sh` assumes a POSIX shell. |
 | **Docs** | [`CLAUDE.md`](../CLAUDE.md): build, tests and the architecture that spans several files. | |
