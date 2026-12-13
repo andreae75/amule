@@ -14,6 +14,20 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.8.1 — 2026-12-13
+
+**Resync onto amule-org master (aMule 3.2.0 +683, 2026-12-13)** — 117 upstream commits, with
+conflicts only where the fork had gated PCP. Mostly IPv6 and NAT traversal (client UDP now goes
+over IPv6 too), stability fixes around `known.met`, shared folders, the upload queue and Kad, a
+runtime log level in place of verbose logging, repeating a search in its own tab, and faster
+download-queue and shared-folder handling.
+
+### Changed
+- **PCP is kept out in a new way.** Upstream reworked it into one manager per port, so instead of
+  `#ifdef`s the fork now builds its own `NeRvOuXNoPCP.cpp`, a manager that does nothing, when
+  `ENABLE_PCP` is off. No PCP code is built into the programs, as before, and `amule.cpp` and
+  `amule.h` are upstream's again.
+
 ## 0.8.0 — 2026-12-05
 
 **Resync onto amule-org master (aMule 3.2.0 +566, 2026-12-05)** — 173 upstream commits, with one
