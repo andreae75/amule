@@ -73,7 +73,11 @@ if (BUILD_MONOLITHIC OR BUILD_DAEMON)
 	)
 
 	if (ENABLE_IPV6)
-		list (APPEND CORE_SOURCES PCPManager.cpp PCPClient.cpp PCPProtocol.cpp PCPGateway.cpp)
+		if (ENABLE_PCP) # NeRvOuX: PCP is opt-in, the fork builds a manager that does nothing
+			list (APPEND CORE_SOURCES PCPManager.cpp PCPClient.cpp PCPProtocol.cpp PCPGateway.cpp)
+		else()
+			list (APPEND CORE_SOURCES NeRvOuXNoPCP.cpp)
+		endif()
 	endif()
 	if (ENABLE_UTP)
 		list (APPEND CORE_SOURCES UtpLibraryAdapter.cpp UtpStreamAcceptor.cpp)
