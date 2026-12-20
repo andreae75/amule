@@ -77,7 +77,7 @@
 // network.
 // ---------------------------------------------------------------------
 #define	AMULE_FORK_NAME		"NeRvOuX Edition"
-#define	AMULE_FORK_VERSION	"0.8.2"
+#define	AMULE_FORK_VERSION	"0.8.3"
 #define	AMULE_FORK_TAG		" [" AMULE_FORK_NAME " " AMULE_FORK_VERSION "]"
 
 // MOD_VERSION_LONG is what BaseClient.cpp sends to other clients as the

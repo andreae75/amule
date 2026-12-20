@@ -14,6 +14,20 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.8.3 — 2026-12-20
+
+**Resync onto amule-org master (aMule 3.2.0 +760, 2026-12-20)** — 77 upstream commits, no
+conflicts. More IPv6 and NAT traversal (IPv6 server status, QUIC and handoff frames over IPv6),
+extra upload slots while the upload is below its limit, shares that skip links when following
+symlinks is off, `.part.met` files left alone at shutdown when unchanged, the remote GUI's first
+update sent in pages, and more in the web UI and API (media filters in search, banning a client
+for uploads).
+
+### Removed
+- **The fork's fix for an empty server message.** Upstream made the same change in #2909
+  (`if (size < 2)`), so the `NeRvOuX` hook in `ServerSocket.cpp` is gone and the file is
+  upstream's again.
+
 ## 0.8.2 — 2026-12-13
 
 ### Fixed
