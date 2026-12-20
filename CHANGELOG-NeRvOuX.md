@@ -14,6 +14,13 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.8.4 — 2026-12-20
+
+### Added
+- **The About box says when the fork was last resynced.** A line under the fork version gives the
+  date, the amule-org commit it was rebased onto and its `git describe`
+  (`AMULE_FORK_BASE` in `ClientVersion.h`, to update with every resync).
+
 ## 0.8.3 — 2026-12-20
 
 **Resync onto amule-org master (aMule 3.2.0 +760, 2026-12-20)** — 77 upstream commits, no
