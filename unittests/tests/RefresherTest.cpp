@@ -1184,6 +1184,36 @@ TEST(Refresher, A4afAutoAndSourcesDecode)
 	ASSERT_EQUALS(static_cast<std::uint32_t>(5678), it->second.download.a4af_sources[1]);
 }
 
+// NeRvOuX: the LowID sources by server decode by address, and an empty list clears them.
+TEST(Refresher, NeRvOuXLowIdServersDecode)
+{
+	FileMap cache;
+	std::map<std::uint32_t, PartFileEncoderData> rle_state;
+	const std::uint32_t ip = EC_IPv4_t(0x0100007f, 0).IP();
+	for (int round = 0; round < 2; ++round) {
+		CECPacket resp(EC_OP_SHARED_FILES);
+		CECTag pf(EC_TAG_PARTFILE, static_cast<std::uint32_t>(707));
+		CECEmptyTag servers(EC_TAG_NERVOUX_LOWID_SERVERS);
+		if (round == 0) {
+			CECTag server(EC_TAG_NERVOUX_LOWID_SERVER, EC_IPv4_t(ip, 4232));
+			server.AddTag(CECTag(EC_TAG_NERVOUX_LOWID_COUNT, static_cast<std::uint32_t>(2)));
+			servers.AddTag(server);
+		}
+		pf.AddTag(servers);
+		resp.AddTag(pf);
+		ApplyGetUpdateToDownloads(&resp, cache, rle_state);
+
+		const auto it = cache.find(707);
+		ASSERT_TRUE(it != cache.end());
+		const auto &found = it->second.download.lowid_sources_by_server;
+		ASSERT_EQUALS(static_cast<size_t>(round == 0 ? 1 : 0), found.size());
+		if (round == 0) {
+			ASSERT_EQUALS(std::string("127.0.0.1:4232"), found.begin()->first);
+			ASSERT_EQUALS(static_cast<std::uint32_t>(2), found.begin()->second);
+		}
+	}
+}
+
 // Media metadata (issue #418): the six FT_MEDIA_* EC tags decode into the `media` sub-struct and
 // set `has_media`; a file with no media tags keeps has_media=false, so the API omits the `media`
 // object.

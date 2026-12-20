@@ -1674,6 +1674,10 @@ uint32 CPartFile::Process(uint8 m_icounter)
 		m_ecTickState = ecTickState;
 		MarkECChanged();
 	}
+	// NeRvOuX: forget servers that stopped reporting LowID sources.
+	if (m_lowIdServers.Expire(::GetTickCount64())) {
+		MarkECChanged();
+	}
 
 	uint16 old_trans;
 	uint64 dwCurTick = ::GetTickCount64();
@@ -2137,6 +2141,7 @@ void CPartFile::AddSources(CMemFile &sources,
 		}
 	};
 
+	uint32 lowIdSources = 0; // NeRvOuX
 	for (int i = 0; i != count; ++i) {
 		const SServerSourceRecordParse parsed =
 			ParseServerSourceRecord(sources.GetRawBuffer() + sources.GetPosition(),
@@ -2196,6 +2201,10 @@ void CPartFile::AddSources(CMemFile &sources,
 		const uint32 hybridID = SourceHybridID(userid, isLink);
 		const uint16 port = parsed.record.port;
 		const uint8 byCryptOptions = parsed.record.cryptOptions;
+		// NeRvOuX: counted here, before any of them is dropped for having no route.
+		if (!isLink && userid != 0 && !IsSourceAddress(userid, isLink)) {
+			++lowIdSources;
+		}
 
 		if (bWithObfuscationAndHash) {
 			if ((thePrefs::IsClientCryptLayerRequested() &&
@@ -2265,6 +2274,11 @@ void CPartFile::AddSources(CMemFile &sources,
 			stopAtSourceCap(i);
 			break;
 		}
+	}
+	// NeRvOuX
+	if (!isLink && serverip != 0 &&
+		m_lowIdServers.Record(serverip, serverport, lowIdSources, ::GetTickCount64())) {
+		MarkECChanged();
 	}
 }
 

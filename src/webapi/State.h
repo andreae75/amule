@@ -182,6 +182,9 @@ struct FileSnapshot
 		bool a4af_auto = false;
 		std::vector<std::uint32_t> a4af_sources;
 
+		// NeRvOuX: LowID sources each server last reported, by server "ip:port".
+		std::map<std::string, std::uint32_t> lowid_sources_by_server;
+
 		// Decoded per-part state, populated by the refresher's RLE decoder pass on
 		// EC_TAG_PARTFILE_GAP_STATUS + EC_TAG_PARTFILE_PART_STATUS. Both arrays are sized
 		// to ceil(size / PARTSIZE) once a successful decode has landed; the detail

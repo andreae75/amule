@@ -710,6 +710,15 @@ void MergePartFileTag(const CEC_PartFile_Tag *pf, FileSnapshot &f, bool is_new)
 		for (const CECTag &src : *a4af)
 			f.download.a4af_sources.push_back(static_cast<std::uint32_t>(src.GetInt()));
 	}
+	// NeRvOuX: replaced whole when present, as the A4AF list.
+	if (const CECTag *servers = pf->GetTagByName(EC_TAG_NERVOUX_LOWID_SERVERS)) {
+		f.download.lowid_sources_by_server.clear();
+		for (const CECTag &server : *servers) {
+			if (const CECTag *count = server.GetTagByName(EC_TAG_NERVOUX_LOWID_COUNT))
+				f.download.lowid_sources_by_server[server.GetIPv4Data().StringIPSTL(false)] =
+					static_cast<std::uint32_t>(count->GetInt());
+		}
+	}
 	// Base CKnownFile detail tags (aich_hash, upload_queue_count, part_file_name).
 	MergeKnownFileDetail(pf, f);
 	// Recompute percent unconditionally -- both inputs may have moved.

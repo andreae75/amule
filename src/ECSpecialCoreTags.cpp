@@ -264,6 +264,16 @@ CEC_PartFile_Tag::CEC_PartFile_Tag(const CPartFile *file, EC_DETAIL_LEVEL detail
 		a4afTag.AddTag(CECTag(EC_TAG_ECID, it->ECID()));
 	}
 	AddTag(a4afTag, valuemap);
+
+	// NeRvOuX: LowID sources by server, the whole list each time it changes.
+	CECEmptyTag lowIdTag(EC_TAG_NERVOUX_LOWID_SERVERS);
+	for (const auto &entry : file->GetLowIdServers().GetAll()) {
+		CECTag serverTag(
+			EC_TAG_NERVOUX_LOWID_SERVER, EC_IPv4_t(entry.first.first, entry.first.second));
+		serverTag.AddTag(CECTag(EC_TAG_NERVOUX_LOWID_COUNT, entry.second.count));
+		lowIdTag.AddTag(serverTag);
+	}
+	AddTag(lowIdTag, valuemap);
 }
 
 namespace
