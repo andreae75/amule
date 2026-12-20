@@ -4,7 +4,7 @@
 
 # aMule — NeRvOuX Edition
 
-### version 0.8.1 · based on aMule 3.2.0 (amule-org master, 2026-12-13)
+### version 0.8.2 · based on aMule 3.2.0 (amule-org master, 2026-12-13)
 
 **A personal fork focused on the desktop experience — mostly on Windows.**
 
