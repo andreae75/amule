@@ -23,6 +23,11 @@ date of the version bump commit.
   connect to it. In the API: `lowid_sources_by_server` in `GET /downloads/{hash}`.
 - **The fork version in the API and in the web UI's About page.** `GET /version` has a `fork` object
   with the name, the version and the last resync; the version beside it is upstream's, "GIT".
+- **"Check" in the web UI's search results.** The source count of a result may be days old. The
+  button asks every server and Kad who has the file right now and says how many sources can be
+  reached, or on which other servers they are, without downloading anything. It works on the
+  selected results too, three at a time. In the API: `POST` and `GET
+  /search/results/{hash}/sources`.
 - **Docker.** `packaging/docker` has a Dockerfile for the daemon, the API and the command line
   client on top of the `ngosang/amule` image, with an example `docker-compose.yml`. It also adapts
   that image's start-up script to the current password format: without it the web UI stays down

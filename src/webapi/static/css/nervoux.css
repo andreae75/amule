@@ -10,3 +10,8 @@
 .why-stalled { border-left: 3px solid var(--accent); padding-left: 12px; }
 .why-stalled p { margin: 6px 0 0; }
 .why-stalled .btn { margin-left: 8px; }
+
+/* NeRvOuX: who has a search result right now (js/nervoux-check.js). */
+.check-busy, .check-none { color: var(--text-dim); }
+.check-good { color: var(--ok, #3fb950); }
+.check-some { color: var(--warn, #d29922); }
