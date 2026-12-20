@@ -14,6 +14,13 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## 0.8.2 — 2026-12-13
+
+### Fixed
+- **No more reconnect loop on an empty server message.** A server that sends an empty line as its
+  own `OP_SERVERMESSAGE` (2 bytes) was dropped as sending a corrupt packet, and aMule reconnected
+  at once, several times a second. Seen with Nordic-Server. The check comes from upstream.
+
 ## 0.8.1 — 2026-12-13
 
 **Resync onto amule-org master (aMule 3.2.0 +683, 2026-12-13)** — 117 upstream commits, with
