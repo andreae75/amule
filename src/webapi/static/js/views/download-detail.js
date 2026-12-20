@@ -14,6 +14,7 @@ import { Icon } from "../icons.js";
 import { FileClients, HIDDEN_EVERYWHERE } from "./client-table.js";
 import { categoryName, categoryOptions } from "./categories.js";
 import { t, tn, terr } from "../i18n.js";
+import { WhyStalled } from "../nervoux-stalled.js"; // NeRvOuX
 
 // Peers of a download: show the download-side columns, keep the upload ones
 // (and the redundant per-row file name) one click away in the column picker.
@@ -116,6 +117,7 @@ export function DownloadDetail({ hash, isGuest, categories = [], onPatch, onDele
             <${PiecesBar} parts=${parts} />
             <${PiecesLegend} parts=${parts} />` : null}
         </div>
+        <${WhyStalled} d=${d} />
         ${Section([
           statRow("downloads_status_label", t("downloads_status_" + d.status), "downloads_detail_tip_status"),
           statRow("downloads_detail_completed", formatBytes(d.completed_bytes) + " (" + formatPercent(d.progress && d.progress.percent) + ")", "downloads_detail_tip_completed"),

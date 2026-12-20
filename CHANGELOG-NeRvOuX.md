@@ -14,6 +14,14 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
+## Unreleased
+
+### Added
+- **"Why is it stuck?" in the web UI.** The detail of a download that is not moving says why: no
+  source, sources that are not sending yet, no connection, no disk space, or sources with a LowID
+  on another server, which aMule finds and then drops. For those it names the server and offers to
+  connect to it. In the API: `lowid_sources_by_server` in `GET /downloads/{hash}`.
+
 ## 0.8.4 — 2026-12-20
 
 ### Added

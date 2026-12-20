@@ -40,6 +40,7 @@
 #include "OtherStructs.h"   // Needed for Requested_Block_Struct
 #include "DeadSourceList.h" // Needed for CDeadSourceList
 #include "GapList.h"
+#include "NeRvOuXLowIdServers.h" // NeRvOuX
 #include <vector>
 
 class CSearchFile;
@@ -196,6 +197,8 @@ public:
 		unsigned origin,
 		bool bWithObfuscationAndHash,
 		const std::vector<CNetworkAddress> *ownIPv6 = nullptr);
+	// NeRvOuX: LowID sources each server last reported.
+	const CNeRvOuXLowIdServers &GetLowIdServers() const { return m_lowIdServers; }
 #ifdef CLIENT_GUI
 	uint8 GetStatus() const { return status; }
 	uint8 GetStatus(bool /*ignorepause = false*/) const { return status; }
@@ -563,6 +566,9 @@ private:
 	/// Ordered to match the capture there; the values only exist to be compared, so a plain
 	/// array avoids naming ten fields twice.
 	std::array<uint64, 13> m_ecTickState{};
+
+	// NeRvOuX: LowID sources by server, for "why is it stuck?".
+	CNeRvOuXLowIdServers m_lowIdServers;
 
 	uint8 m_category;
 	uint32 m_nDlActiveTime;

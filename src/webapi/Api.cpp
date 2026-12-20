@@ -2617,6 +2617,18 @@ void WriteDownloadObject(
 		w.ValueInt(static_cast<int64_t>(f.rating));
 		w.Key("a4af_auto");
 		w.ValueBool(f.download.a4af_auto);
+		// NeRvOuX: why a download with no sources may still have some, on other servers.
+		w.Key("lowid_sources_by_server");
+		w.BeginArray();
+		for (const auto &server : f.download.lowid_sources_by_server) {
+			w.BeginObject();
+			w.Key("address");
+			w.ValueString(wxString::FromUTF8(server.first.c_str()));
+			w.Key("count");
+			w.ValueInt(static_cast<int64_t>(server.second));
+			w.EndObject();
+		}
+		w.EndArray();
 		WriteMediaIfPresent(w, f);
 	}
 	w.EndObject();

@@ -429,7 +429,9 @@ bool EqualDownload(const FileSnapshot &a, const FileSnapshot &b)
 	       a.download.hashed_part_count == b.download.hashed_part_count &&
 	       // The membership, not the `sources_a4af` count beside it: a swap moves
 	       // one client out and another in, so the count never budges.
-	       a.download.a4af_sources == b.download.a4af_sources;
+	       a.download.a4af_sources == b.download.a4af_sources &&
+	       // NeRvOuX: detail-only, but the open detail re-reads on this event.
+	       a.download.lowid_sources_by_server == b.download.lowid_sources_by_server;
 }
 
 // Comment list equality (deliberately NOT part of EqualDownload -- a comment

@@ -5,3 +5,8 @@
 }
 .brand-fork small { color: var(--text-dim); font-size: 10px; font-weight: 500; }
 .brand-fork-login { align-items: center; margin: 0; font-size: 16px; }
+
+/* NeRvOuX: why a download is stuck (js/nervoux-stalled.js). */
+.why-stalled { border-left: 3px solid var(--accent); padding-left: 12px; }
+.why-stalled p { margin: 6px 0 0; }
+.why-stalled .btn { margin-left: 8px; }

@@ -1006,6 +1006,7 @@ Same envelope as the list item, plus the detail-only fields below (all omitted f
 | `lost_to_corruption_bytes` | int | Bytes discarded to corruption. |
 | `gained_by_compression_bytes` | int | Bytes saved by on-the-wire compression. |
 | `ich_recovered_packet_count` | int | Packets recovered by **I.C.H.** (Intelligent Corruption Handling), the recovery pass aMule's own UI names. Packets, not bytes -- unlike its two byte-valued neighbours above. |
+| `lowid_sources_by_server` | array | NeRvOuX Edition only. `{ "address": "ip:port", "count": int }` per eD2k server that lately reported LowID sources for this file. On a server other than the connected one they can usually not be reached, so `sources.total` does not count them. |
 | `aich_hash` | string\|null | AICH master hash (base32), or `null` until the hashset exists. |
 | `part_file_name` | string | The partfile's `.part` control-file basename (e.g. `001.part`). **Omitted entirely** once the download has completed (status `completed`, before `clear_completed`): a completed file structurally has no partfile, so the key is absent rather than `null`. Branch on key existence, or read `status`. |
 | `directory` | string | Directory the file lives in on disk — the Temp directory while downloading, the destination directory once completed. |
