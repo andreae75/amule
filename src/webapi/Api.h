@@ -266,6 +266,8 @@ private:
 	CHttpServer::Response HandleSearchComments(const CHttpServer::Request &, const std::string &hash);
 	CHttpServer::Response HandleSearchCommentsKadSearch(
 		const CHttpServer::Request &, const std::string &hash);
+	// NeRvOuX: GET reads a source check, POST starts one.
+	CHttpServer::Response HandleSearchSources(const CHttpServer::Request &, const std::string &hash);
 	CHttpServer::Response HandleClients(const CHttpServer::Request &);
 	// Both per-file peer routes; `require_downloading` picks which collection
 	// the hash must belong to (downloads vs shared).

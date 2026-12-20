@@ -66,6 +66,7 @@ there client on the eMule forum..
 #include "../../AdvertisedIPv6.h"
 #endif
 #include "../../SharedFileList.h"
+#include "../../NeRvOuXSourceCheck.h" // NeRvOuX
 #include "../../Statistics.h"       // Needed for theStats
 #include "../../KadPublishPolicy.h" // Needed for DecideKadSourcePublish, InvitesDirectNatTDial
 #include "../../DownloadQueue.h"
@@ -946,10 +947,13 @@ void CSearch::StorePacket()
 			uint8_t fileid[16];
 			m_target.ToByteArray(fileid);
 			CKnownFile *file = theApp->downloadqueue->GetFileByID(CMD4Hash(fileid));
-			if (file) {
+			// NeRvOuX: or a file being checked, which is not in the queue.
+			const uint64 fileSize =
+				file ? file->GetFileSize() : NeRvOuXSourceCheck::GetSize(CMD4Hash(fileid));
+			if (file || fileSize != 0) {
 				// Start position range (0x0 to 0x7FFF)
 				searchTerms.WriteUInt16(0);
-				searchTerms.WriteUInt64(file->GetFileSize());
+				searchTerms.WriteUInt64(fileSize);
 				DebugSend(Kad2SearchSourceReq, from->GetIPAddress(), from->GetUDPPort());
 				if (from->GetVersion() >= 6) {
 					CUInt128 clientID = from->GetClientID();

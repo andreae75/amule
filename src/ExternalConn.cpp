@@ -56,6 +56,7 @@
 #include "BrowseManager.h"
 #include "amule.h"      // Needed for theApp
 #include "SearchList.h" // Needed for GetSearchResults
+#include "NeRvOuXSourceCheck.h" // NeRvOuX
 #include "ClientVersionString.h"
 #include "MuleVersion.h" // Needed for GetShortMuleVersion()
 #include "ClientList.h"
@@ -4045,6 +4046,38 @@ CECPacket *CECServerSocket::ProcessRequest2(const CECPacket *request)
 		}
 		theApp->downloadqueue->ClearCompleted(toClear);
 		response = new CECPacket(EC_OP_NOOP);
+		break;
+	}
+	// NeRvOuX: who has a file right now.
+	case EC_OP_NERVOUX_SOURCE_CHECK: {
+		const CECTag *fileTag = request->GetTagByNameSafe(EC_TAG_KNOWNFILE);
+		const CMD4Hash hash = fileTag->GetMD4Data();
+		response = new CECPacket(EC_OP_NERVOUX_SOURCE_CHECK);
+		if (const CECTag *size = fileTag->GetTagByName(EC_TAG_PARTFILE_SIZE_FULL)) {
+			response->AddTag(CECTag(EC_TAG_NERVOUX_CHECK_START,
+				static_cast<uint8>(NeRvOuXSourceCheck::Start(hash, size->GetInt()))));
+		}
+		if (const NeRvOuXSourceCheck::Check *check = NeRvOuXSourceCheck::Find(hash)) {
+			const CNeRvOuXSourceTally &tally = check->tally;
+			const auto addCount = [response](ec_tagname_t name, std::size_t count) {
+				response->AddTag(CECTag(name, static_cast<uint32>(count)));
+			};
+			addCount(EC_TAG_NERVOUX_CHECK_RUNNING, NeRvOuXSourceCheck::IsRunning(*check));
+			addCount(EC_TAG_NERVOUX_CHECK_AGE, (::GetTickCount64() - check->startedAt) / 1000);
+			addCount(EC_TAG_NERVOUX_CHECK_ASKED, check->asked);
+			addCount(EC_TAG_NERVOUX_CHECK_ANSWERED, tally.Answered());
+			addCount(EC_TAG_NERVOUX_CHECK_KAD_ASKED, check->kadSearchID != 0);
+			addCount(EC_TAG_NERVOUX_CHECK_DIRECT, tally.Direct());
+			addCount(EC_TAG_NERVOUX_CHECK_KAD_CALLBACK, tally.KadCallback());
+			CECEmptyTag servers(EC_TAG_NERVOUX_LOWID_SERVERS);
+			for (const auto &entry : tally.LowIds()) {
+				CECTag server(EC_TAG_NERVOUX_LOWID_SERVER,
+					EC_IPv4_t(entry.first.first, entry.first.second));
+				server.AddTag(CECTag(EC_TAG_NERVOUX_LOWID_COUNT, entry.second));
+				servers.AddTag(server);
+			}
+			response->AddTag(servers);
+		}
 		break;
 	}
 	case EC_OP_CLIENT_BAN:

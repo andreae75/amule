@@ -47,6 +47,7 @@
 #include "ServerConnect.h"   // Needed for CServerConnect
 #include "ED2KLink.h"        // Needed for CED2KFileLink
 #include "SearchList.h"      // Needed for CSearchFile
+#include "NeRvOuXSourceCheck.h" // NeRvOuX
 #include "SharedFileList.h"  // Needed for CSharedFileList
 #include "PartFile.h"        // Needed for CPartFile
 #include "Preferences.h"     // Needed for thePrefs
@@ -1734,6 +1735,7 @@ void CDownloadQueue::KademliaSearchFile(uint32_t searchID,
 
 	// Safety measure to make sure we are looking for these sources
 	CPartFile *temp = GetFileByKadFileSearchID(searchID);
+	NeRvOuXSourceCheck::OnKadSource(searchID, type, ip, tcp); // NeRvOuX
 	if (!temp) {
 		AddDebugLogLineN(logKadSearch, "This is not the file we're looking for...");
 		return;

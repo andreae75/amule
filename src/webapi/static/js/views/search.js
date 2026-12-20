@@ -13,6 +13,7 @@ import { Icon } from "../icons.js";
 import { searches } from "../searches.js";
 import { categoryOptions } from "./categories.js";
 import { t, tn, terr } from "../i18n.js";
+import { checkColumn, CheckSelected } from "../nervoux-check.js"; // NeRvOuX
 
 // The file_type tokens the API rows report and accept as a filter; amuleapi
 // maps them to the ed2k terms. "" = any type.
@@ -355,6 +356,7 @@ function ResultsPane({ tab, categories }) {
         const text = complete ? total + " (" + complete + ")" : String(total);
         return html`<span title=${tip}>${text}</span>`;
       } },
+    ...(browse ? [] : [checkColumn()]), // NeRvOuX
     { key: "rating", label: t("search_rating"), num: true, width: "90px", sortable: true,
       sortVal: (r) => r.rating || 0,
       // 0 means "nobody rated this", not "rated zero", so it renders as "—"
@@ -433,6 +435,7 @@ function ResultsPane({ tab, categories }) {
       <button class="btn btn-sm admin-only" type="button" onClick=${downloadSelected}>${t("search_download")}</button>
       <button class="btn btn-sm admin-only" type="button" onClick=${relatedSearch}
               title=${t("search_related_title")}>${t("search_related")}</button>
+      ${browse ? null : html`<${CheckSelected} hashes=${Array.from(ui.selection)} />`}
       <span class="selected-count admin-only">${t("search_selected")} ${selectedCount}</span>
       <span class="vsep admin-only" aria-hidden="true"></span>
       <button class="btn btn-sm admin-only" type="button" disabled=${!running}

@@ -197,6 +197,7 @@ if (BUILD_MONOLITHIC OR BUILD_DAEMON OR BUILD_REMOTEGUI)
 		Logger.cpp
 		MediaProbe.cpp
 		PartFile.cpp
+		NeRvOuXSourceCheck.cpp
 		Preferences.cpp
 		Proxy.cpp
 		ShareExclude.cpp

@@ -1421,6 +1421,21 @@ CHttpServer::Response CApiDispatcher::DispatchToHandler(const CHttpServer::Reque
 		}
 	}
 
+	// NeRvOuX: who has a search result right now.
+	{
+		static const auto search_sources =
+			web_api_path::ParsePattern("/api/v1/search/results/{hash}/sources");
+		const auto path_segs = web_api_path::SplitPath(path);
+		std::map<std::string, std::string> caps;
+		if (web_api_path::Match(search_sources, path_segs, caps)) {
+			if (req.method != "GET" && req.method != "HEAD" && req.method != "POST") {
+				return MethodNotAllowed("GET, HEAD, POST",
+					"only GET / HEAD / POST on /search/results/{hash}/sources");
+			}
+			return HandleSearchSources(req, caps["hash"]);
+		}
+	}
+
 	// /search/{id} -- DELETE stops the search AND frees it (results included).
 	{
 		static const auto search_one = web_api_path::ParsePattern("/api/v1/search/{id}");
@@ -11461,6 +11476,110 @@ CHttpServer::Response CApiDispatcher::HandleSearchCommentsKadSearch(
 	// so it would say nothing the status code has not already said.
 	r.status = 202;
 	r.content_type.clear();
+	return r;
+}
+
+// NeRvOuX: /search/results/{hash}/sources. POST asks every server and Kad who has the file, GET
+// reads what has been found so far. The daemon holds the check, so nothing is cached here.
+CHttpServer::Response CApiDispatcher::HandleSearchSources(
+	const CHttpServer::Request &req, const std::string &hash)
+{
+	const bool start = req.method == "POST";
+	auto a = Authenticate(req);
+	if (!a.ok)
+		return a.rejection;
+	if (start) {
+		if (auto r = RequireAdmin(a))
+			return *r;
+	}
+	if (auto r = RequireSnapshot(m_state))
+		return *r;
+
+	const std::string needle = LowerHexKey(hash);
+	CMD4Hash file_hash;
+	if (!HashFromHex(needle, file_hash)) {
+		return *RequireHashPath(needle);
+	}
+
+	CECTag file_tag(EC_TAG_KNOWNFILE, file_hash);
+	if (start) {
+		webapi::SearchResult hit;
+		if (!m_state.FindSearchResultByHash(needle, hit, nullptr)) {
+			return ErrorResponse(404, "not_found", "no search result with that hash");
+		}
+		file_tag.AddTag(CECTag(EC_TAG_PARTFILE_SIZE_FULL, static_cast<std::uint64_t>(hit.size)));
+	}
+	CECPacket ec_req(EC_OP_NERVOUX_SOURCE_CHECK);
+	ec_req.AddTag(file_tag);
+	const std::unique_ptr<const CECPacket> ec_resp(m_app.SendRecvSerialized(&ec_req));
+	if (!ec_resp) {
+		return ErrorResponse(503, "ec_unavailable", "EC roundtrip failed for SOURCE_CHECK");
+	}
+	std::string ec_err;
+	if (IsEcFailedResponse(ec_resp.get(), ec_err)) {
+		return ErrorResponse(400, "amuled_rejected", ec_err.c_str());
+	}
+
+	if (start) {
+		const CECTag *started = ec_resp->GetTagByName(EC_TAG_NERVOUX_CHECK_START);
+		switch (started ? started->GetInt() : 3) {
+		case 0:
+		case 1:
+			break;
+		case 2:
+			return ErrorResponse(
+				409, "source_check_busy", "too many source checks at once, retry in a moment");
+		default:
+			return ErrorResponse(409, "not_connected", "aMule is not connected to eD2k or Kad");
+		}
+		CHttpServer::Response r;
+		r.status = 202;
+		r.content_type.clear();
+		return r;
+	}
+
+	const CECTag *running = ec_resp->GetTagByName(EC_TAG_NERVOUX_CHECK_RUNNING);
+	if (!running) {
+		return ErrorResponse(404, "not_found", "the sources of that file were not checked lately");
+	}
+	const auto count = [&ec_resp](ec_tagname_t name) {
+		return static_cast<int64_t>(ec_resp->GetTagByNameSafe(name)->GetInt());
+	};
+	CHttpServer::Response r;
+	r.status = 200;
+	r.content_type = "application/json";
+	CJsonWriter w;
+	w.BeginObject();
+	w.Key("running");
+	w.ValueBool(running->GetInt() != 0);
+	w.Key("age_seconds");
+	w.ValueInt(count(EC_TAG_NERVOUX_CHECK_AGE));
+	w.Key("servers_asked_count");
+	w.ValueInt(count(EC_TAG_NERVOUX_CHECK_ASKED));
+	w.Key("servers_answered_count");
+	w.ValueInt(count(EC_TAG_NERVOUX_CHECK_ANSWERED));
+	w.Key("kad_asked");
+	w.ValueBool(count(EC_TAG_NERVOUX_CHECK_KAD_ASKED) != 0);
+	w.Key("direct_source_count");
+	w.ValueInt(count(EC_TAG_NERVOUX_CHECK_DIRECT));
+	w.Key("kad_callback_source_count");
+	w.ValueInt(count(EC_TAG_NERVOUX_CHECK_KAD_CALLBACK));
+	w.Key("lowid_sources_by_server");
+	w.BeginArray();
+	if (const CECTag *servers = ec_resp->GetTagByName(EC_TAG_NERVOUX_LOWID_SERVERS)) {
+		for (const CECTag &server : *servers) {
+			w.BeginObject();
+			w.Key("address");
+			w.ValueString(server.GetIPv4Data().StringIP(false));
+			w.Key("count");
+			w.ValueInt(static_cast<int64_t>(
+				server.GetTagByNameSafe(EC_TAG_NERVOUX_LOWID_COUNT)->GetInt()));
+			w.EndObject();
+		}
+	}
+	w.EndArray();
+	w.EndObject();
+	FinalizeJsonBody(w, r);
 	return r;
 }
 

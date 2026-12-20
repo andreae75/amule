@@ -32,6 +32,7 @@
 #include "Packet.h"        // Needed for CPacket
 #include "PartFile.h"      // Needed for CPartFile
 #include "SearchList.h"    // Needed for CSearchList
+#include "NeRvOuXSourceCheck.h" // NeRvOuX
 #include "MemFile.h"       // Needed for CMemFile
 #include "DownloadQueue.h" // Needed for CDownloadQueue
 #include "ServerList.h"    // Needed for CServerList
@@ -233,6 +234,9 @@ void CServerUDPSocket::ProcessPacket(CMemFile &packet, uint8 opcode, uint32 ip, 
 			// process all source packets
 			do {
 				CMD4Hash fileid = packet.ReadHash();
+				// NeRvOuX
+				NeRvOuXSourceCheck::OnServerSources(
+					fileid, packet, ip, serverTcpPort, false, false);
 				if (CPartFile *file = theApp->downloadqueue->GetFileByID(fileid)) {
 					file->AddSources(packet, ip, serverTcpPort, SF_REMOTE_SERVER, false);
 				} else {

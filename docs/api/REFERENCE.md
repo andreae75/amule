@@ -125,6 +125,8 @@ The API is versioned in the path. **`/api/v1/` is frozen**: anything that could 
 - [`POST /api/v1/search/results/{hash}/download`](#post-apiv1searchresultshashdownload) — promote a result into the download queue
 - [`GET /api/v1/search/results/{hash}/comments`](#get-apiv1searchresultshashcomments) — Kad ratings/comments for a result
 - [`POST /api/v1/search/results/{hash}/comments`](#post-apiv1searchresultshashcomments) — trigger a Kad notes lookup for a result
+- [`POST /api/v1/search/results/{hash}/sources`](#post-apiv1searchresultshashsources) — NeRvOuX Edition only: check who has a result right now
+- [`GET /api/v1/search/results/{hash}/sources`](#get-apiv1searchresultshashsources) — NeRvOuX Edition only: what the check has found
 
 **Assets**
 - [`GET /flags/{code}.png`](#get-flagscodepng) — country-flag artwork for a `country_code`
@@ -3529,6 +3531,33 @@ Trigger an on-demand Kad notes lookup for a search result you have not downloade
 **Response:** `202 Accepted`, with no body.
 
 **Errors:** `400 bad_request` (malformed hash), `403 forbidden` (guest token — the lookup makes the daemon do network work, so it is `ADMIN`-only), `404 not_found` (no live search result with that hash), `400 amuled_rejected` (Kad down, or a search is already using this hash — retry shortly), `503 ec_unavailable`.
+
+#### `POST /api/v1/search/results/{hash}/sources`
+
+NeRvOuX Edition only. **Auth:** `ADMIN`
+
+Ask every eD2k server and Kad who has the file right now. The source count of a search result is what a server or a Kad node remembers, and may be days old. The sources are counted, not contacted, and nothing is added to the downloads. Servers get 10 seconds to answer, Kad about 45. A check that is running, or less than a minute old, is kept instead of starting another.
+
+**Response:** `202 Accepted`, with no body. Read the outcome with the `GET` below.
+
+**Errors:** `400 bad_request` (malformed hash), `403 forbidden` (guest token), `404 not_found` (no live search result with that hash), `409 source_check_busy` (5 checks are running), `409 not_connected` (neither eD2k nor Kad), `503 ec_unavailable`.
+
+#### `GET /api/v1/search/results/{hash}/sources`
+
+NeRvOuX Edition only. **Auth:** `GUEST`
+
+```json
+{
+  "running": false, "age_seconds": 48,
+  "servers_asked_count": 15, "servers_answered_count": 12, "kad_asked": true,
+  "direct_source_count": 2, "kad_callback_source_count": 1,
+  "lowid_sources_by_server": [ { "address": "77.42.68.79:4232", "count": 2 } ]
+}
+```
+
+The counts grow while `running` is `true`. A client reported more than once counts once in `direct_source_count` (it accepts connections) or `kad_callback_source_count` (firewalled, called through Kad). Firewalled clients of a server are in `lowid_sources_by_server`, and can usually be reached only from there; one of them may also be a Kad one. A server that does not answer may have no source or be silent: the two cannot be told apart.
+
+**Errors:** `400 bad_request` (malformed hash), `404 not_found` (not checked in the last half hour), `503 ec_unavailable`.
 
 ---
 

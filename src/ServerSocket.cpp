@@ -37,6 +37,7 @@
 #include "MemFile.h"       // Needed for CMemFile
 #include "PartFile.h"      // Needed for CPartFile
 #include "SearchList.h"    // Needed for CSearchList
+#include "NeRvOuXSourceCheck.h" // NeRvOuX
 #include "Preferences.h"   // Needed for CPreferences
 #include "DownloadQueue.h" // Needed for CDownloadQueue
 #include "ServerList.h"    // Needed for CServerList
@@ -722,6 +723,17 @@ bool CServerSocket::ProcessPacket(const uint8_t *packet, uint32 size, int8 opcod
 			theStats::AddDownOverheadServer(size);
 			CMemFile sources(packet, size);
 			CMD4Hash fileid = sources.ReadHash();
+			// NeRvOuX
+			bool ipv6Records = false;
+#ifdef ENABLE_IPV6
+			ipv6Records = IsIPv6SentinelParsingOn();
+#endif
+			NeRvOuXSourceCheck::OnServerSources(fileid,
+				sources,
+				cur_server->GetIP(),
+				cur_server->GetPort(),
+				(opcode == OP_FOUNDSOURCES_OBFU),
+				ipv6Records);
 			if (CPartFile *file = theApp->downloadqueue->GetFileByID(fileid)) {
 				const std::vector<CNetworkAddress> *ownIPv6 = nullptr;
 #ifdef ENABLE_IPV6

@@ -1598,6 +1598,9 @@ add_muleunit_test (SourceRoutePolicyTest)
 # NeRvOuX: LowID sources by server.
 add_muleunit_test (NeRvOuXLowIdServersTest)
 
+# NeRvOuX: the count of a source check.
+add_muleunit_test (NeRvOuXSourceCheckTest)
+
 # The steps of a LowID-to-LowID contact: the round's first step and the retry. Built in every
 # build, as NatCallbackTest is: its timers come from NatCallback.h.
 add_muleunit_test (LowToLowContactPlanTest)
