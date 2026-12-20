@@ -70,3 +70,21 @@ TEST(NeRvOuXLowIdServers, OldEntriesExpireAndRenewedOnesStay)
 	ASSERT_EQUALS(static_cast<size_t>(1), servers.GetAll().size());
 	ASSERT_EQUALS(2u, servers.GetAll().begin()->first.first);
 }
+
+TEST(NeRvOuXLowIdServers, SourcesAlreadyReachedAreNotCountedAgain)
+{
+	CNeRvOuXLowIdServers servers;
+	servers.Record(1, 4232, 1, 1000);
+	servers.Record(2, 4232, 3, 1000);
+	servers.Record(3, 4232, 2, 1000);
+	CNeRvOuXLowIdServers::Counts reached;
+	reached[std::make_pair(1u, static_cast<std::uint16_t>(4232))] = 2; // more than it reported
+	reached[std::make_pair(2u, static_cast<std::uint16_t>(4232))] = 1;
+	reached[std::make_pair(3u, static_cast<std::uint16_t>(4661))] = 2; // another server there
+
+	const CNeRvOuXLowIdServers::Counts left = servers.GetUnreached(reached);
+	ASSERT_EQUALS(static_cast<size_t>(2), left.size());
+	ASSERT_EQUALS(2u, left.begin()->second);
+	ASSERT_EQUALS(3u, left.rbegin()->first.first);
+	ASSERT_EQUALS(2u, left.rbegin()->second);
+}
