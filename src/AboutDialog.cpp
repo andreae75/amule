@@ -26,7 +26,7 @@
 
 #include "config.h" // Needed for VERSION, GITDATE
 
-#include <common/ClientVersion.h> // Needed for AMULE_FORK_NAME, AMULE_FORK_VERSION
+#include <common/ClientVersion.h> // Needed for AMULE_FORK_NAME, AMULE_FORK_VERSION, AMULE_FORK_BASE
 #include <common/Format.h>        // Needed for CFormat
 
 #include <wx/artprov.h>
@@ -80,6 +80,7 @@ CAboutDlg::CAboutDlg(wxWindow *parent)
 	// Fork identity, on its own line under the upstream version this build is based on. Display
 	// only: it never goes out on the wire, see ClientVersion.h.
 	head << wxT("\n") << AMULE_FORK_NAME " " AMULE_FORK_VERSION;
+	head << wxT("\n") << AMULE_FORK_BASE;
 #ifdef GITDATE
 	head << wxT("\n") << _("Snapshot:") << wxT(" ") << GITDATE;
 #endif
