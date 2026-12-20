@@ -20,6 +20,8 @@ date of the version bump commit.
 - **The About box says when the fork was last resynced.** A line under the fork version gives the
   date, the amule-org commit it was rebased onto and its `git describe`
   (`AMULE_FORK_BASE` in `ClientVersion.h`, to update with every resync).
+- **The web UI says it is the fork.** The window title, the toolbar and the sign-in page show
+  "NeRvOuX Edition" and the version, read from `AMULE_FORK_VERSION` at build time.
 
 ## 0.8.3 — 2026-12-20
 

@@ -5,6 +5,7 @@
 import { api, ApiError } from "../api.js";
 import { html, useState, useRef, useEffect } from "../dom.js";
 import { t } from "../i18n.js";
+import { ForkBrand } from "../nervoux.js"; // NeRvOuX
 
 // Map the backend's /auth/login error codes (the {error:{code}} envelope) to
 // our own translated strings — the raw server message is English-only. Unknown
@@ -42,6 +43,7 @@ export function Login({ onSuccess, notice }) {
     <div class="login">
       <form class="login-form" onSubmit=${submit}>
         <img class="login-logo" src="img/logo.png" alt="aMule" />
+        <${ForkBrand} login />
         <h1 class="login-title">${t("login_title")}</h1>
         ${notice && !error ? html`<p class="login-notice" role="status">${notice}</p>` : null}
         <label class="sr-only" for="login-password">${t("login_password")}</label>
