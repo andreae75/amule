@@ -17,6 +17,7 @@ import { formatSpeed, formatInt } from "./format.js";
 import { t, terr } from "./i18n.js";
 import { Icon } from "./icons.js";
 import { Login } from "./views/login.js";
+import { ForkBrand } from "./nervoux.js"; // NeRvOuX
 
 // Toolbar pages, ordered like the aMule desktop ("Networks" folds the ED2K
 // server list, Kad, and the log panels together).
@@ -279,6 +280,7 @@ function Toolbar({ route, onLogout }) {
       </button>
       <div class="brand">
         <img class="brand-logo" src="img/logo.png" alt="aMule" />
+        <${ForkBrand} />
       </div>
       <span class="route-title">${t("app_nav_" + route)}</span>
       ${menuOpen ? html`<div class="nav-backdrop" onClick=${() => setMenuOpen(false)} />` : null}

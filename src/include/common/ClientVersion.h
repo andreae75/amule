@@ -69,7 +69,8 @@
 //     exactly as upstream shipped them, so on the eD2k network this
 //     build is indistinguishable from stock aMule.
 //   * The fork version -- AMULE_FORK_* below. Local identity only:
-//     About box, startup banner, tray menu. Never transmitted.
+//     About box, startup banner, tray menu, web UI. Never transmitted to
+//     servers or peers.
 //
 // So bump AMULE_FORK_VERSION for changes made in this fork, and leave
 // the upstream macros alone -- they track what this tree was forked

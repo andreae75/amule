@@ -153,3 +153,16 @@ install (TARGETS amuleapi
 install (DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/static/
 	DESTINATION ${CMAKE_INSTALL_DATADIR}/amule/amuleapi-static
 )
+
+# NeRvOuX: put the fork version in the installed web UI, over the copy with the placeholder.
+set (_fork_header "${CMAKE_SOURCE_DIR}/src/include/common/ClientVersion.h")
+set_property (DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_fork_header}")
+file (STRINGS "${_fork_header}" _fork_line REGEX "^#define[ \t]+AMULE_FORK_VERSION[ \t]")
+if (NOT _fork_line MATCHES "\"([^\"]+)\"")
+	message (FATAL_ERROR "AMULE_FORK_VERSION not found in ${_fork_header}")
+endif()
+set (AMULE_FORK_VERSION "${CMAKE_MATCH_1}")
+configure_file (static/js/nervoux.js "${CMAKE_CURRENT_BINARY_DIR}/nervoux.js" @ONLY)
+install (FILES "${CMAKE_CURRENT_BINARY_DIR}/nervoux.js"
+	DESTINATION ${CMAKE_INSTALL_DATADIR}/amule/amuleapi-static/js
+)
