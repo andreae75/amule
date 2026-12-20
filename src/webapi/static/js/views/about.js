@@ -7,6 +7,7 @@ import { html, useState, useEffect } from "../dom.js";
 import { Placeholder, toast } from "../components.js";
 import { t, terr } from "../i18n.js";
 import { Icon } from "../icons.js";
+import { ForkAbout } from "../nervoux.js"; // NeRvOuX
 
 const LINKS = [
   { key: "about_website", href: "https://amule-org.github.io", text: "amule-org.github.io" },
@@ -72,6 +73,7 @@ export default function About() {
         <div class="field"><label>${t("about_amuleapi_version")}</label><span>${info.amuleapi_version}</span></div>
         <div class="field"><label>${t("about_daemon_version")}</label><span>${daemon}</span></div>
         <div class="field"><label>${t("about_api_version")}</label><span>${info.api_version}</span></div>
+        <${ForkAbout} fork=${info.fork} />
       </div>
     </div>
     ${u.check_enabled ? html`

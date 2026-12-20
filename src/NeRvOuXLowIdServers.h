@@ -84,6 +84,22 @@ public:
 
 	const Map &GetAll() const { return m_servers; }
 
+	// GetAll() less the LowID sources we are already in touch with, by server: one found through
+	// Kad or source exchange is most likely the one its server reports.
+	typedef std::map<Map::key_type, std::uint32_t> Counts;
+	Counts GetUnreached(const Counts &reached) const
+	{
+		Counts left;
+		for (const Map::value_type &server : m_servers) {
+			const Counts::const_iterator it = reached.find(server.first);
+			const std::uint32_t known = it != reached.end() ? it->second : 0;
+			if (server.second.count > known) {
+				left[server.first] = server.second.count - known;
+			}
+		}
+		return left;
+	}
+
 private:
 	Map m_servers;
 };

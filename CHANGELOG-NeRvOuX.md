@@ -18,9 +18,15 @@ date of the version bump commit.
 
 ### Added
 - **"Why is it stuck?" in the web UI.** The detail of a download that is not moving says why: no
-  source, sources that are not sending yet, no connection, no disk space, or sources with a LowID
-  on another server, which aMule finds and then drops. For those it names the server and offers to
+  source, the place in the sources' queues, sources without the missing parts, no connection, no
+  disk space, or sources with a LowID on another server, which aMule finds and then drops. For those it names the server and offers to
   connect to it. In the API: `lowid_sources_by_server` in `GET /downloads/{hash}`.
+- **The fork version in the API and in the web UI's About page.** `GET /version` has a `fork` object
+  with the name, the version and the last resync; the version beside it is upstream's, "GIT".
+- **Docker.** `packaging/docker` has a Dockerfile for the daemon, the API and the command line
+  client on top of the `ngosang/amule` image, with an example `docker-compose.yml`. It also adapts
+  that image's start-up script to the current password format: without it the web UI stays down
+  from the second start on.
 
 ## 0.8.4 — 2026-12-20
 

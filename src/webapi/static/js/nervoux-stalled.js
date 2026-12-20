@@ -12,7 +12,10 @@ const TEXT = {
     title: "Why is it stuck?",
     disk: "There is not enough disk space.",
     offline: "aMule is not connected to eD2k or Kad, so it cannot look for sources.",
-    waiting: "Sources found: {n}. None is sending right now: aMule is contacting them or waiting in their queues.",
+    queued_at: "In the queue of sources: {n}. Best place: {place}. It starts by itself when its turn comes.",
+    queued: "In the queue of sources: {n}. It starts by itself when its turn comes.",
+    no_parts: "Sources that do not have the parts you are missing: {n}.",
+    unreached: "Sources not reached yet: {n}.",
     none: "No source found: nobody online seems to have this file right now.",
     lowid: "LowID sources on {server}: {n}. They can usually be reached only from that server.",
     own_lowid: "aMule has a LowID too, so it cannot reach LowID sources even from their server: check that its TCP port is open.",
@@ -22,7 +25,10 @@ const TEXT = {
     title: "Perché è fermo?",
     disk: "Non c'è abbastanza spazio su disco.",
     offline: "aMule non è collegato né a eD2k né a Kad, quindi non può cercare fonti.",
-    waiting: "Fonti trovate: {n}. Nessuna sta inviando adesso: aMule le sta contattando o è in coda da loro.",
+    queued_at: "In coda da fonti: {n}. Posto migliore: {place}. Parte da solo quando arriva il turno.",
+    queued: "In coda da fonti: {n}. Parte da solo quando arriva il turno.",
+    no_parts: "Fonti che non hanno le parti che ti mancano: {n}.",
+    unreached: "Fonti non ancora raggiunte: {n}.",
     none: "Nessuna fonte trovata: al momento nessuno in rete sembra avere questo file.",
     lowid: "Fonti con ID basso su {server}: {n}. Di solito si raggiungono solo da quel server.",
     own_lowid: "Anche aMule ha un ID basso, quindi non può raggiungere le fonti con ID basso nemmeno dal loro server: controlla che la sua porta TCP sia aperta.",
@@ -35,9 +41,25 @@ function text(key, params = {}) {
   return Object.entries(params).reduce((out, [k, v]) => out.replaceAll("{" + k + "}", v), s);
 }
 
+// What the sources of a download are doing, as [text key, params] lines. `clients` is null until
+// loaded; the total is the download's own, so a source not listed yet counts as not reached.
+export function sourceLines(total, clients) {
+  const mine = (clients || []).filter((c) => !c.a4af);
+  const queued = mine.filter((c) => c.download_state === "queued");
+  const noParts = mine.filter((c) => c.download_state === "no_needed_parts").length;
+  const places = queued.map((c) => c.remote_queue_position).filter((p) => p > 0);
+  const rest = total - queued.length - noParts;
+  const lines = [];
+  if (places.length) lines.push(["queued_at", { n: queued.length, place: Math.min(...places) }]);
+  else if (queued.length) lines.push(["queued", { n: queued.length }]);
+  if (noParts) lines.push(["no_parts", { n: noParts }]);
+  if (clients && rest > 0) lines.push(["unreached", { n: rest }]);
+  return lines;
+}
+
 // What to show for download `d`, or null when it is moving or not meant to.
-export function stallReasons(d, status) {
-  if (d.status === "insufficient_disk") return { lines: ["disk"], servers: [] };
+export function stallReasons(d, status, clients) {
+  if (d.status === "insufficient_disk") return { lines: [["disk"]], servers: [] };
   if (d.status !== "downloading") return null;
   const src = d.sources || {};
   if (src.transferring > 0 || d.speed_bytes_per_second > 0) return null;
@@ -45,16 +67,16 @@ export function stallReasons(d, status) {
   const ed2k = (status && status.ed2k) || {};
   const kad = (status && status.kad) || {};
   const onEd2k = ed2k.state === "connected";
-  if (status && !onEd2k && kad.state !== "connected") return { lines: ["offline"], servers: [] };
+  if (status && !onEd2k && kad.state !== "connected") return { lines: [["offline"]], servers: [] };
 
   // Those of the server we are on are asked for a callback like any other source.
   const here = onEd2k ? ed2k.server_ip + ":" + ed2k.server_port : "";
   const servers = (d.lowid_sources_by_server || [])
     .filter((s) => s.address !== here)
     .sort((a, b) => b.count - a.count);
-  const lines = src.total > 0 ? ["waiting"] : servers.length ? [] : ["none"];
+  const lines = src.total > 0 ? sourceLines(src.total, clients) : servers.length ? [] : [["none"]];
   const ownLowId = onEd2k && !ed2k.high_id;
-  if (servers.length && ownLowId) lines.push("own_lowid");
+  if (servers.length && ownLowId) lines.push(["own_lowid"]);
   return { lines, servers, canConnect: !ownLowId };
 }
 
@@ -62,7 +84,21 @@ export function WhyStalled({ d }) {
   const status = useStore("status");
   const [known, setKnown] = useState([]);
   const [busy, setBusy] = useState(false);
-  const why = stallReasons(d, status);
+  const [clients, setClients] = useState(null);
+  const why = stallReasons(d, status, clients);
+  const total = why ? (d.sources || {}).total || 0 : 0;
+
+  // The place in a queue moves without any event for the file, hence the timer.
+  useEffect(() => {
+    setClients(null);
+    if (!total) return undefined;
+    let alive = true;
+    const load = () => api.get("downloads/" + d.hash + "/clients")
+      .then((r) => { if (alive) setClients(r.clients || []); }).catch(() => {});
+    load();
+    const timer = setInterval(load, 15000);
+    return () => { alive = false; clearInterval(timer); };
+  }, [d.hash, total]);
   const addresses = why ? why.servers.map((s) => s.address).join() : "";
 
   // Only for the names, and to offer no button for a server no longer in the list.
@@ -90,7 +126,7 @@ export function WhyStalled({ d }) {
   return html`
     <div class="why-stalled">
       <h5 class="detail-group-title">${text("title")}</h5>
-      ${why.lines.map((key) => html`<p key=${key}>${text(key, { n: (d.sources || {}).total })}</p>`)}
+      ${why.lines.map(([key, params]) => html`<p key=${key}>${text(key, params)}</p>`)}
       ${why.servers.map((s) => {
         const server = known.find((k) => k.address === s.address);
         return html`

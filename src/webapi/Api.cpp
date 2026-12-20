@@ -25,6 +25,7 @@
 #include "Api.h"
 #include "ServerListSources.h"
 #include "Metrics.h"
+#include <common/ClientVersion.h> // NeRvOuX: AMULE_FORK_*
 #include <ConstantTime.h>
 #include "Ed2kFileLink.h"
 #include "JsonInteger.h"
@@ -1861,6 +1862,16 @@ CHttpServer::Response CApiDispatcher::HandleVersion(const CHttpServer::Request &
 	// The short form the daemon reports for itself, so the two stay comparable:
 	// bare VERSION is the literal "GIT" on a development build.
 	w.ValueString(GetShortMuleVersion());
+	// NeRvOuX: which fork this is. Its absence means upstream's amuleapi.
+	w.Key("fork");
+	w.BeginObject();
+	w.Key("name");
+	w.ValueString(AMULE_FORK_NAME);
+	w.Key("version");
+	w.ValueString(AMULE_FORK_VERSION);
+	w.Key("base");
+	w.ValueString(AMULE_FORK_BASE);
+	w.EndObject();
 	// Version of the connected amuled from the EC handshake; empty when EC is not
 	// connected or the daemon predates EC_TAG_SERVER_VERSION.
 	w.Key("daemon_version");

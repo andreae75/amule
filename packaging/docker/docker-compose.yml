@@ -1,0 +1,26 @@
+# NeRvOuX: an example. Set the two passwords in an .env file beside this one, then, from here:
+#   docker compose up -d --build
+services:
+  amule:
+    image: amule-nervoux
+    build:
+      context: ../..
+      dockerfile: packaging/docker/Dockerfile
+    container_name: amule
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Rome
+      - GUI_PWD=${GUI_PWD:?password of the remote GUI}
+      - WEBUI_PWD=${WEBUI_PWD:?password of the web UI}
+    volumes:
+      - ./config:/home/amule/.aMule
+      - ./incoming:/incoming
+      - ./temp:/temp
+    ports:
+      - "4711:4711"     # web UI and API
+      - "4712:4712"     # remote GUI
+      - "4662:4662"     # eD2k, to forward on the router
+      - "4665:4665/udp" # eD2k, to forward on the router
+      - "4672:4672/udp" # Kad, to forward on the router
+    restart: unless-stopped

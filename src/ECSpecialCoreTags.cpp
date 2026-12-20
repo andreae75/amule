@@ -266,11 +266,22 @@ CEC_PartFile_Tag::CEC_PartFile_Tag(const CPartFile *file, EC_DETAIL_LEVEL detail
 	AddTag(a4afTag, valuemap);
 
 	// NeRvOuX: LowID sources by server, the whole list each time it changes.
+	CNeRvOuXLowIdServers::Counts reached;
+	for (const CClientRef &ref : file->GetSourceList()) {
+		const CUpDownClient *source = ref.GetClient();
+		const uint8 state = source->GetDownloadState();
+		// Only the states that follow an answer: a source on trial may be dropped in a moment.
+		if (source->HasLowID() &&
+			(state == DS_DOWNLOADING || state == DS_ONQUEUE || state == DS_CONNECTED ||
+				state == DS_REQHASHSET || state == DS_NONEEDEDPARTS)) {
+			++reached[std::make_pair(source->GetServerIP(), source->GetServerPort())];
+		}
+	}
 	CECEmptyTag lowIdTag(EC_TAG_NERVOUX_LOWID_SERVERS);
-	for (const auto &entry : file->GetLowIdServers().GetAll()) {
+	for (const auto &entry : file->GetLowIdServers().GetUnreached(reached)) {
 		CECTag serverTag(
 			EC_TAG_NERVOUX_LOWID_SERVER, EC_IPv4_t(entry.first.first, entry.first.second));
-		serverTag.AddTag(CECTag(EC_TAG_NERVOUX_LOWID_COUNT, entry.second.count));
+		serverTag.AddTag(CECTag(EC_TAG_NERVOUX_LOWID_COUNT, entry.second));
 		lowIdTag.AddTag(serverTag);
 	}
 	AddTag(lowIdTag, valuemap);
