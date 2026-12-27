@@ -4,7 +4,7 @@
 
 # aMule — NeRvOuX Edition
 
-### version 0.8.4 · based on aMule 3.2.0 (amule-org master, 2026-12-20)
+### version 0.8.5 · based on aMule 3.2.0 (amule-org master, 2026-12-27)
 
 **A personal fork focused on the desktop experience — mostly on Windows.**
 
@@ -43,7 +43,7 @@ Nothing here changes the eD2k or Kad protocols.
 | **Identity** | `AMULE_FORK_NAME` / `AMULE_FORK_VERSION`, in the About box, the startup banner, the tray menu and the web UI — and nowhere else. | Tells this binary apart from an upstream one without misreporting the client to the network. See [Network identity](#network-identity). |
 | **Build (Windows)** | [`compile.ps1`](../compile.ps1): one command from a fresh checkout to `amule.exe`, in the MSYS2 **CLANG64** environment upstream's CI uses. `-Bootstrap` installs the dependencies; `-All` adds the daemon, remote GUI, amuleapi and utilities. | `scripts/compile.sh` assumes a POSIX shell. |
 | **Build (Docker)** | [`packaging/docker`](../packaging/docker): a Dockerfile for amuled, amuleapi and amulecmd on top of the `ngosang/amule` image, and an example `docker-compose.yml`. | The daemon on a server, built from this source with one command. |
-| **Docs** | [`CLAUDE.md`](../CLAUDE.md): build, tests and the architecture that spans several files. | |
+| **Docs** | [`CLAUDE-NeRvOuX.md`](../CLAUDE-NeRvOuX.md): build, tests and the architecture that spans several files, loaded through upstream's `AGENTS.md`. | |
 
 ## Building
 

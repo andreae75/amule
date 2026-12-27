@@ -14,7 +14,7 @@ The fork version (`AMULE_FORK_VERSION`) is display-only and never goes out on
 the network — see [Network identity](.github/README.md#network-identity). Dates are the
 date of the version bump commit.
 
-## Unreleased
+## 0.8.5 — 2026-12-27
 
 **Resync onto amule-org master (aMule 3.2.0 +907, 2026-12-27)** — 147 upstream commits. Up to
 2000 categories, reachable from every GUI, an upload queue view in the desktop GUI and the web UI,
