@@ -16,6 +16,19 @@ date of the version bump commit.
 
 ## Unreleased
 
+**Resync onto amule-org master (aMule 3.2.0 +907, 2026-12-27)** — 147 upstream commits. Up to
+2000 categories, reachable from every GUI, an upload queue view in the desktop GUI and the web UI,
+more result pages from the connected eD2k server, filters for canceled and fake search results,
+quoted phrases in searches, the license texts in the About pages, a dead server connection noticed
+with TCP keepalive, and more uTP and NAT traversal over IPv6. Conflicts: upstream's `CLAUDE.md` is
+now a link to its `AGENTS.md`, so the fork's notes moved to `CLAUDE-NeRvOuX.md` (imported by a
+one-line `NeRvOuX` hook at the end of `AGENTS.md`); `AboutDialog.cpp` and `PartFile.h` includes and
+fields; the Italian translation.
+
+### Fixed
+- **The playlist import keeps the category as `uint32`**, like the rest of upstream, so categories
+  above 255 are not cut.
+
 ### Added
 - **"Why is it stuck?" in the web UI.** The detail of a download that is not moving says why: no
   source, the place in the sources' queues, sources without the missing parts, no connection, no
