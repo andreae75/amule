@@ -81,7 +81,7 @@
 #define	AMULE_FORK_VERSION	"0.8.4"
 // The last resync, for the About box: the date, the upstream commit it landed on and its
 // `git describe`. Update it with every `git rebase upstream/master`.
-#define	AMULE_FORK_BASE		"Last resync: 2026-12-20, onto amule-org 1245bd0cd (3.2.0+760)"
+#define	AMULE_FORK_BASE		"Last resync: 2026-12-27, onto amule-org d57befe7e (3.2.0+907)"
 #define	AMULE_FORK_TAG		" [" AMULE_FORK_NAME " " AMULE_FORK_VERSION "]"
 
 // MOD_VERSION_LONG is what BaseClient.cpp sends to other clients as the
