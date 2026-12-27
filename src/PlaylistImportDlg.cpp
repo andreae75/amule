@@ -908,7 +908,7 @@ void CPlaylistImportDlg::StopImport(const wxString& reason)
 
 void CPlaylistImportDlg::OnDownload(wxCommandEvent& WXUNUSED(event))
 {
-	const uint8 category = static_cast<uint8>(m_category->GetSelection());
+	const uint32 category = static_cast<uint32>(m_category->GetSelection());
 
 	size_t queued = 0;
 	for (size_t i = 0; i < m_rows.size(); ++i) {
